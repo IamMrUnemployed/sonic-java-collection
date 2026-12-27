@@ -1,20 +1,45 @@
 # Sonic Java Collection
 
-**Developed by MrUnemployed**
+**A Windows port project developed by MrUnemployed.**
 
-An unofficial Windows project that brings together a collection of classic Sonic mobile game ports in a unified desktop launcher. The launcher supports windowed and fullscreen display, resolution and scaling options, title-bar frame-rate statistics, keyboard and controller configuration, and one-time game import.
+Sonic Java Collection brings 15 classic Sonic mobile titles together in a single Windows x64 launcher. The project focuses on modern PC controls, display improvements, convenient installation and preserving the original gameplay experience.
 
-The collection catalog covers 15 titles, including Sonic Unleashed, Sonic Jump and Jump 2, Sonic Runners Adventure, Sonic & All-Stars Racing, Sonic Racing Kart, Sonic Tennis, Sonic Golf, Sonic Golf DX, Sonic Hopping and Hopping 2, Shadow Shoot, Sonic Advance, Sonic Cricket and Sonic Olympics.
+## Features
 
-## Source status
+- Unified game library with individual game profiles and artwork
+- Fullscreen and windowed modes, resolution selection and upscaling
+- Widescreen or ambient display modes, depending on the game
+- Keyboard and controller support, configurable controls and live FPS statistics
+- Persistent settings and save data
+- One-time game import in the Import edition
 
-This repository contains the recovered launcher, installer front end, build recipes and catalog metadata. It is an initial source snapshot. It does not include the individual game runtimes or original game files, audio, art, generated game code, resource archives or release binaries. The build recipes refer to local assets and private packaging inputs that are not provided.
+## Games
 
-- Launcher.cs and Launcher.xaml: Windows launcher and interface (historically in src/).
-- Wizard.cs, Wizard.xaml and setup20.cs: installer code and interface.
-- build-launcher.ps1 and finalbuild.ps1: original development build recipes.
-- catalog.json and import-catalog.json: collection metadata and game-file validation mappings.
+| | | |
+| --- | --- | --- |
+| Sonic Unleashed | Sonic Jump | Sonic Jump 2 |
+| Sonic Runners Adventure | Sonic & All-Stars Racing | Sonic Racing Kart |
+| Sonic Tennis | Sonic Golf | Sonic Golf DX |
+| Sonic Hopping | Sonic Hopping 2 | Shadow Shoot |
+| Sonic Advance | Sonic Cricket | Sonic Olympics |
 
-There are no downloadable game builds on this repository yet. A distribution audit and reproducibility check are required before a public release.
+## Developer source
 
-The original Sonic games are the property of their respective rights holders. This is an independent, non-commercial project and is not endorsed by SEGA or the original developers.
+This repository contains the Sonic Java Collection desktop launcher, installer, build scripts and game catalog maintained by MrUnemployed. The individual game runtime sources and packaging inputs are not included in this initial source publication.
+
+- `Launcher.cs` and `Launcher.xaml` — Windows launcher and interface.
+- `Wizard.cs`, `Wizard.xaml` and `setup20.cs` — Windows installer.
+- `build-launcher.ps1` and `finalbuild.ps1` — build scripts.
+- `catalog.json` and `import-catalog.json` — game catalog and import validation.
+
+## Releases
+
+Downloadable builds have not yet been published to this repository.
+
+## Credits
+
+Windows development and desktop port enhancements: **MrUnemployed**.
+
+The original Sonic titles and their associated intellectual property belong to SEGA and their respective rights holders. This is an unofficial, independent, non-commercial fan project.
+
+If you enjoy the project, feel free to star the repository and share your feedback. Your support helps keep these projects going!
