@@ -1,0 +1,107 @@
+[
+  {
+    "id": "unleashed",
+    "title": "Sonic Unleashed",
+    "executable": "SonicUnleashedPC.exe",
+    "genre": "Adventure",
+    "tagline": "Daylight speed. Moonlit strength."
+  },
+  {
+    "id": "jump",
+    "title": "Sonic Jump",
+    "executable": "SonicJumpPC.exe",
+    "genre": "Platformer",
+    "tagline": "Keep climbing. Find your rhythm."
+  },
+  {
+    "id": "jump2",
+    "title": "Sonic Jump 2",
+    "executable": "SonicJump2PC.exe",
+    "genre": "Platformer",
+    "tagline": "Take the next leap."
+  },
+  {
+    "id": "runners",
+    "title": "Sonic Runners Adventure",
+    "executable": "SonicRunnersPC.exe",
+    "genre": "Runner",
+    "tagline": "A little momentum goes a long way."
+  },
+  {
+    "id": "allstars",
+    "title": "Sonic & All-Stars Racing",
+    "executable": "SonicAllStarsRacingPC.exe",
+    "genre": "Racing",
+    "tagline": "The starting grid is waiting."
+  },
+  {
+    "id": "kart",
+    "title": "Sonic Racing Kart",
+    "executable": "SonicRacingKartPC.exe",
+    "genre": "Racing",
+    "tagline": "Pick your line. Own the corner."
+  },
+  {
+    "id": "tennis",
+    "title": "Sonic Tennis",
+    "executable": "SonicTennisPC.exe",
+    "genre": "Sport",
+    "tagline": "Game. Set. Sonic."
+  },
+  {
+    "id": "golf",
+    "title": "Sonic Golf",
+    "executable": "SonicGolfPC.exe",
+    "genre": "Sport",
+    "tagline": "A different kind of spin."
+  },
+  {
+    "id": "hopping",
+    "title": "Sonic Hopping",
+    "executable": "SonicHoppingPC.exe",
+    "genre": "Arcade",
+    "tagline": "One more perfect landing."
+  },
+  {
+    "id": "shadow",
+    "title": "Shadow Shoot",
+    "executable": "ShadowShootPC.exe",
+    "genre": "Action",
+    "tagline": "Make every shot count."
+  },
+  {
+    "id": "advance",
+    "title": "Sonic Advance",
+    "genre": "Platformer",
+    "executable": "NativePreview.exe",
+    "tagline": "Race through Neo Green Hill."
+  },
+  {
+    "id": "cricket",
+    "title": "Sonic Cricket",
+    "genre": "Sports",
+    "executable": "NativePreview.exe",
+    "tagline": "Take the crease."
+  },
+  {
+    "id": "olympic",
+    "title": "Sonic at the Olympic Games",
+    "genre": "Sports",
+    "executable": "NativePreview.exe",
+    "tagline": "Compete in Beijing."
+  },
+  {
+    "id": "hopping2",
+    "title": "Sonic Hopping 2",
+    "genre": "Arcade",
+    "executable": "NativePreview.exe",
+    "tagline": "Hop from platform to platform."
+  },
+  {
+    "id": "golfdx",
+    "title": "Sonic Golf 3D DX",
+    "genre": "Sports",
+    "executable": "NativePreview.exe",
+    "tagline": "Windows adaptation  /  Nine holes in 2D and 3D."
+  }
+]
