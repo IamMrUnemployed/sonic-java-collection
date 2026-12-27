@@ -11,7 +11,6 @@ Sonic Java Collection brings 15 classic Sonic mobile titles together in a single
 - Widescreen or ambient display modes, depending on the game
 - Keyboard and controller support, configurable controls and live FPS statistics
 - Persistent settings and save data
-- One-time game import in the Import edition
 
 ## Games
 
