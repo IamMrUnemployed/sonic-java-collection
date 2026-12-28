@@ -1,3 +1,5 @@
+![Sonic Java Collection, featuring all 15 games](https://github.com/user-attachments/assets/2e84c7c2-39ad-4b3e-8ef6-1633cafa8fa1)
+
 # Sonic Java Collection
 
 **A Windows port project developed by MrUnemployed.**
@@ -33,7 +35,7 @@ This repository contains the Sonic Java Collection desktop launcher, installer, 
 
 ## Releases
 
-Downloadable builds have not yet been published to this repository.
+Version 1.0 is available for Windows x64 in two editions. Each release includes a portable ZIP and a setup executable. Choose the Import Edition to add your own compatible game files once per title.
 
 ## Credits
 
@@ -42,3 +44,4 @@ Windows development and desktop port enhancements: **MrUnemployed**.
 The original Sonic titles and their associated intellectual property belong to SEGA and their respective rights holders. This is an unofficial, independent, non-commercial fan project.
 
 If you enjoy the project, feel free to star the repository and share your feedback. Your support helps keep these projects going!
+
