@@ -1,4 +1,4 @@
-![Sonic Java Collection, featuring all 15 games](https://github.com/user-attachments/assets/2e84c7c2-39ad-4b3e-8ef6-1633cafa8fa1)
+![Sonic Java Collection, featuring all 15 games](https://github.com/user-attachments/assets/b17386bf-a469-458c-9f8a-064007d64df8)
 
 # Sonic Java Collection
 
