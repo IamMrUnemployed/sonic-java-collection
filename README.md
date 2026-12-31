@@ -30,7 +30,7 @@ This repository contains everything needed to build the collection from your own
 
 ## Releases
 
-Version 1.0 is available for Windows x64 in two editions. Each release includes a portable ZIP and a setup executable. Choose the Import Edition to add your own compatible game files once per title.
+Version 1.0 is available for Windows x64 as the Import Edition, as a portable ZIP or a setup executable. Add your own compatible game files once per title.
 
 ## Credits
 
