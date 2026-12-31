@@ -26,12 +26,7 @@ Sonic Java Collection brings 15 classic Sonic mobile titles together in a single
 
 ## Developer source
 
-This repository contains the Sonic Java Collection desktop launcher, installer, build scripts and game catalog maintained by MrUnemployed. The individual game runtime sources and packaging inputs are not included in this initial source publication.
-
-- `Launcher.cs` and `Launcher.xaml` — Windows launcher and interface.
-- `Wizard.cs`, `Wizard.xaml` and `setup20.cs` — Windows installer.
-- `build-launcher.ps1` and `finalbuild.ps1` — build scripts.
-- `catalog.json` and `import-catalog.json` — game catalog and import validation.
+This repository contains everything needed to build the collection from your own game files: the converter, the runtime, the Windows hosts of all 15 games, the launcher and the installer. See [SOURCE-NOTES.md](SOURCE-NOTES.md) for the build steps. No game files are included.
 
 ## Releases
 

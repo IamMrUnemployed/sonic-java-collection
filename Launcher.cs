@@ -58,6 +58,20 @@ public sealed class CollectionApp {
         public string alternate { get; set; }
         public string file { get; set; }
         public Dictionary<string,string> entries { get; set; }
+        public List<TextEdit> texts { get; set; }
+        public CompanionFile companion { get; set; }
+    }
+    public sealed class TextEdit {
+        public string game { get; set; }
+        public string source { get; set; }
+        public List<string> targets { get; set; }
+        public object[] ops { get; set; }
+    }
+    public sealed class CompanionFile {
+        public string extension { get; set; }
+        public string sha256 { get; set; }
+        public string target { get; set; }
+        public int skip { get; set; }
     }
     bool Installed(Game g) {
         return File.Exists(Path.Combine(GamePath(g),g.executable)) &&
@@ -113,7 +127,37 @@ public sealed class CollectionApp {
         File.Copy(course,Path.Combine(target,"3D.dat"));
     }
 
-    void InstallGame(Game g,string jar) {
+    static void WriteTexts(TextEdit edit,byte[] source,string folder) {
+        byte[] text=GameData.Rebuild(source,edit.ops);
+        foreach(string name in edit.targets) {
+            string path=Within(folder,name);
+            Directory.CreateDirectory(Path.GetDirectoryName(path));
+            File.WriteAllBytes(path,text);
+        }
+    }
+    // Jump 2 only shipped in Portuguese and Spanish; its English text comes from the player's own Sonic Jump.
+    void ShareTexts() {
+        foreach(Game g in games.Where(Installed))
+            foreach(TextEdit edit in (importSpecs[g.id].texts??new List<TextEdit>()).Where(t=>t.game!=null)) {
+                string source=Path.Combine(Root,"games",edit.game,edit.source);
+                if(File.Exists(source))WriteTexts(edit,File.ReadAllBytes(source),GamePath(g));
+            }
+    }
+    static bool Matches(CompanionFile want,string path) {
+        using(var file=File.OpenRead(path))return Sha256(file)==want.sha256;
+    }
+    string FindCompanion(Game g,string jar) {
+        CompanionFile want=importSpecs[g.id].companion;
+        if(want==null)return null;
+        foreach(string path in Directory.GetFiles(Path.GetDirectoryName(Path.GetFullPath(jar)),"*"+want.extension))
+            if(Matches(want,path))return path;
+        var dialog=new OpenFileDialog{Title="Choose the "+want.extension+" file that belongs to "+g.title,Filter="Game data (*"+want.extension+")|*"+want.extension,CheckFileExists=true};
+        if(dialog.ShowDialog(window)!=true)throw new InvalidDataException(g.title+" also needs its "+want.extension+" file.");
+        if(!Matches(want,dialog.FileName))throw new InvalidDataException("This is not the supported "+want.extension+" file of "+g.title+".");
+        return dialog.FileName;
+    }
+
+    void InstallGame(Game g,string jar,string companion) {
         ImportSpec spec=importSpecs[g.id];
         using(var file=File.OpenRead(jar)) {
             string actual=Sha256(file);
@@ -130,7 +174,11 @@ public sealed class CollectionApp {
             try {
                 using(var archive=new ZipArchive(file,ZipArchiveMode.Read,true)) {
                     if(g.id=="golfdx")GolfData(archive,stage);
+                    GameData.Convert(g.id,archive,stage,Path.Combine(Root,"installers",g.id));
+                    foreach(TextEdit edit in (spec.texts??new List<TextEdit>()).Where(t=>t.game==null))
+                        WriteTexts(edit,GameData.Read(archive,edit.source),stage);
                     foreach(var item in spec.entries) {
+                        if(spec.texts!=null&&spec.texts.Any(t=>t.targets.Contains(item.Key)))continue;
                         var entry=archive.GetEntry(item.Value);
                         if(entry==null)throw new InvalidDataException("Missing resource "+item.Value);
                         string path=Within(stage,item.Key);
@@ -138,6 +186,7 @@ public sealed class CollectionApp {
                         using(var input=entry.Open())using(var output=File.Create(path))input.CopyTo(output);
                     }
                 }
+                if(companion!=null)File.WriteAllBytes(Within(stage,spec.companion.target),File.ReadAllBytes(companion).Skip(spec.companion.skip).ToArray());
                 string runtime=Path.Combine(Root,"installers",g.id);
                 foreach(string path in Directory.GetFiles(runtime,"*",SearchOption.AllDirectories)) {
                     string dest=Within(stage,path.Substring(runtime.Length+1));
@@ -161,8 +210,9 @@ public sealed class CollectionApp {
         if(dialog.ShowDialog(window)!=true)return;
         importing=true;Find<Button>("Play").IsEnabled=false;
         try{
-            InstallGame(g,dialog.FileName);
-            RefreshSelection();SetStatus("Ready to play.");
+            InstallGame(g,dialog.FileName,FindCompanion(g,dialog.FileName));
+            ShareTexts();
+            RefreshSelection();SetStatus(g.id=="jump2"&&!File.Exists(Path.Combine(GamePath(g),"mods","lang.dat"))?"Ready to play. Import Sonic Jump too for English text.":"Ready to play.");
         }catch(Exception e){SetStatus(e.Message);}
         finally{importing=false;Find<Button>("Play").IsEnabled=child==null;}
     }

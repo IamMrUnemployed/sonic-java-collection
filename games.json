@@ -1,0 +1,17 @@
+{
+ "unleashed": {"exe": "SonicUnleashedPC.exe", "host": "wide/unleashed.cpp", "opt": "-O2"},
+ "jump": {"exe": "SonicJumpPC.exe", "host": "wide/jump.cpp", "opt": "-O2"},
+ "jump2": {"exe": "SonicJump2PC.exe", "host": "wide/jump2.cpp", "opt": "-O2"},
+ "runners": {"exe": "SonicRunnersPC.exe", "host": "wide/runners.cpp", "opt": "-O2"},
+ "allstars": {"exe": "SonicAllStarsRacingPC.exe", "host": "wide/allstars.cpp", "opt": "-O2"},
+ "kart": {"exe": "SonicRacingKartPC.exe", "host": "wide/kart.cpp", "opt": "-O2"},
+ "tennis": {"exe": "SonicTennisPC.exe", "host": "wide/tennis.cpp", "opt": "-O2"},
+ "golf": {"exe": "SonicGolfPC.exe", "host": "wide/golf.cpp", "opt": "-O2"},
+ "hopping": {"exe": "SonicHoppingPC.exe", "host": "wide/hopping.cpp", "opt": "-O2"},
+ "shadow": {"exe": "ShadowShootPC.exe", "host": "wide/shadow.cpp", "opt": "-O2"},
+ "advance": {"exe": "NativePreview.exe", "host": "later/advance.cpp", "opt": "-O1"},
+ "cricket": {"exe": "NativePreview.exe", "host": "later/cricket.cpp", "opt": "-O1"},
+ "olympic": {"exe": "NativePreview.exe", "host": "later/olympic.cpp", "opt": "-O1"},
+ "hopping2": {"exe": "NativePreview.exe", "host": "later/hopping2.cpp", "opt": "-O1"},
+ "golfdx": {"exe": "NativePreview.exe", "host": "golfdx/golfdx.cpp", "opt": "-O2"}
+}

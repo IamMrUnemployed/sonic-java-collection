@@ -1,1 +1,1922 @@
-{"unleashed": {"file": "unleashed.jar", "sha256": "b46bff296395d38aafd659474d839eddd37a9b1a28a510ccf53e5b988f221874", "entries": {"res/0": "0", "res/1": "1", "res/10": "10", "res/11": "11", "res/11.1": "11.1", "res/12": "12", "res/13": "13", "res/14": "14", "res/15": "15", "res/16": "16", "res/17": "17", "res/18": "18", "res/19": "19", "res/2": "2", "res/20": "20", "res/21": "21", "res/22": "22", "res/3": "3", "res/4": "4", "res/5": "5", "res/5.1": "5.1", "res/6": "6", "res/7": "7", "res/7.1": "7.1", "res/7.2": "7.2", "res/7.3": "7.3", "res/7.4": "7.4", "res/7.5": "7.5", "res/8": "8", "res/9": "9", "res/999": "999", "res/dataIGP": "dataIGP", "res/EN": "EN", "res/icon.png": "icon.png", "res/new.png": "new.png"}}, "jump": {"file": "sonicforno_ja9diknl.jar", "sha256": "54ba274e78aa449442019c2d3a61fd2a2a8fc8f69d932f7d98dd5b66cc3891b6", "entries": {"extracted_assets/0.res": "0.res", "extracted_assets/1.pak": "1.pak", "extracted_assets/1.res": "1.res", "extracted_assets/10.res": "10.res", "extracted_assets/11.res": "11.res", "extracted_assets/12.res": "12.res", "extracted_assets/13.res": "13.res", "extracted_assets/14.res": "14.res", "extracted_assets/15.res": "15.res", "extracted_assets/16.res": "16.res", "extracted_assets/17.res": "17.res", "extracted_assets/2.pak": "2.pak", "extracted_assets/2.res": "2.res", "extracted_assets/3.pak": "3.pak", "extracted_assets/3.res": "3.res", "extracted_assets/4.res": "4.res", "extracted_assets/5.res": "5.res", "extracted_assets/6.res": "6.res", "extracted_assets/7.res": "7.res", "extracted_assets/8.res": "8.res", "extracted_assets/9.res": "9.res", "extracted_assets/font.png": "font.png", "extracted_assets/icon.png": "icon.png", "extracted_assets/lang.dat": "lang.dat", "extracted_assets/leftkey_0.png": "leftkey_0.png", "extracted_assets/leftkey_1.png": "leftkey_1.png", "extracted_assets/map.bin": "map.bin", "extracted_assets/ok_key_0.png": "ok_key_0.png", "extracted_assets/ok_key_1.png": "ok_key_1.png", "extracted_assets/pause_0.png": "pause_0.png", "extracted_assets/pause_1.png": "pause_1.png"}}, "jump2": {"file": "sonic_jump_2_240x320_164217.jar", "sha256": "3ab664e5016bdc0460ac472635bbf6899799fd7ca303726eebf7a67d20be3171", "entries": {"extracted_assets/0.res": "0.res", "extracted_assets/1.pak": "1.pak", "extracted_assets/1.res": "1.res", "extracted_assets/10.res": "10.res", "extracted_assets/11.res": "11.res", "extracted_assets/12.res": "12.res", "extracted_assets/13.res": "13.res", "extracted_assets/14.res": "14.res", "extracted_assets/15.res": "15.res", "extracted_assets/16.res": "16.res", "extracted_assets/17.res": "17.res", "extracted_assets/2.pak": "2.pak", "extracted_assets/2.res": "2.res", "extracted_assets/3.pak": "3.pak", "extracted_assets/3.res": "3.res", "extracted_assets/4.res": "4.res", "extracted_assets/5.res": "5.res", "extracted_assets/6.res": "6.res", "extracted_assets/7.res": "7.res", "extracted_assets/8.res": "8.res", "extracted_assets/9.res": "9.res", "extracted_assets/cs27.png": "cs27.png", "extracted_assets/es.dat": "es.dat", "extracted_assets/font.png": "font.png", "extracted_assets/icon.png": "icon.png", "extracted_assets/map.bin": "map.bin", "extracted_assets/pt.dat": "pt.dat"}}, "runners": {"file": "sonic_runners_advent_256925.jar", "sha256": "d913d62032f1e588a332eaae2eb1aa40bd0fadd269e440c78cd81efc1135d744", "entries": {"extracted_assets/0": "0", "extracted_assets/1": "1", "extracted_assets/1.1": "1.1", "extracted_assets/1.10": "1.10", "extracted_assets/1.11": "1.11", "extracted_assets/1.12": "1.12", "extracted_assets/1.13": "1.13", "extracted_assets/1.2": "1.2", "extracted_assets/1.3": "1.3", "extracted_assets/1.4": "1.4", "extracted_assets/1.5": "1.5", "extracted_assets/1.6": "1.6", "extracted_assets/1.7": "1.7", "extracted_assets/1.8": "1.8", "extracted_assets/1.9": "1.9", "extracted_assets/10": "10", "extracted_assets/100": "100", "extracted_assets/101": "101", "extracted_assets/102": "102", "extracted_assets/103": "103", "extracted_assets/104": "104", "extracted_assets/105": "105", "extracted_assets/106": "106", "extracted_assets/107": "107", "extracted_assets/108": "108", "extracted_assets/109": "109", "extracted_assets/11": "11", "extracted_assets/110": "110", "extracted_assets/111": "111", "extracted_assets/112": "112", "extracted_assets/113": "113", "extracted_assets/114": "114", "extracted_assets/115": "115", "extracted_assets/116": "116", "extracted_assets/117": "117", "extracted_assets/118": "118", "extracted_assets/119": "119", "extracted_assets/12": "12", "extracted_assets/120": "120", "extracted_assets/121": "121", "extracted_assets/122": "122", "extracted_assets/123": "123", "extracted_assets/124": "124", "extracted_assets/125": "125", "extracted_assets/126": "126", "extracted_assets/127": "127", "extracted_assets/128": "128", "extracted_assets/129": "129", "extracted_assets/13": "13", "extracted_assets/14": "14", "extracted_assets/15": "15", "extracted_assets/16": "16", "extracted_assets/17": "17", "extracted_assets/18": "18", "extracted_assets/19": "19", "extracted_assets/2": "2", "extracted_assets/20": "20", "extracted_assets/21": "21", "extracted_assets/22": "22", "extracted_assets/23": "23", "extracted_assets/24": "24", "extracted_assets/25": "25", "extracted_assets/26": "26", "extracted_assets/27": "27", "extracted_assets/28": "28", "extracted_assets/29": "29", "extracted_assets/3": "3", "extracted_assets/30": "30", "extracted_assets/31": "31", "extracted_assets/32": "32", "extracted_assets/33": "33", "extracted_assets/34": "34", "extracted_assets/35": "35", "extracted_assets/36": "36", "extracted_assets/37": "37", "extracted_assets/38": "38", "extracted_assets/39": "39", "extracted_assets/4": "4", "extracted_assets/40": "40", "extracted_assets/41": "41", "extracted_assets/42": "42", "extracted_assets/43": "43", "extracted_assets/44": "44", "extracted_assets/45": "45", "extracted_assets/46": "46", "extracted_assets/47": "47", "extracted_assets/48": "48", "extracted_assets/49": "49", "extracted_assets/5": "5", "extracted_assets/50": "50", "extracted_assets/51": "51", "extracted_assets/52": "52", "extracted_assets/53": "53", "extracted_assets/54": "54", "extracted_assets/55": "55", "extracted_assets/56": "56", "extracted_assets/57": "57", "extracted_assets/58": "58", "extracted_assets/59": "59", "extracted_assets/6": "6", "extracted_assets/6.1": "6.1", "extracted_assets/60": "60", "extracted_assets/61": "61", "extracted_assets/62": "62", "extracted_assets/63": "63", "extracted_assets/64": "64", "extracted_assets/65": "65", "extracted_assets/66": "66", "extracted_assets/67": "67", "extracted_assets/68": "68", "extracted_assets/69": "69", "extracted_assets/7": "7", "extracted_assets/70": "70", "extracted_assets/71": "71", "extracted_assets/72": "72", "extracted_assets/73": "73", "extracted_assets/74": "74", "extracted_assets/75": "75", "extracted_assets/76": "76", "extracted_assets/77": "77", "extracted_assets/78": "78", "extracted_assets/79": "79", "extracted_assets/8": "8", "extracted_assets/80": "80", "extracted_assets/81": "81", "extracted_assets/82": "82", "extracted_assets/83": "83", "extracted_assets/84": "84", "extracted_assets/85": "85", "extracted_assets/86": "86", "extracted_assets/87": "87", "extracted_assets/88": "88", "extracted_assets/888": "888", "extracted_assets/89": "89", "extracted_assets/9": "9", "extracted_assets/90": "90", "extracted_assets/91": "91", "extracted_assets/92": "92", "extracted_assets/93": "93", "extracted_assets/94": "94", "extracted_assets/95": "95", "extracted_assets/96": "96", "extracted_assets/97": "97", "extracted_assets/98": "98", "extracted_assets/99": "99", "extracted_assets/dataIGP": "dataIGP", "extracted_assets/dataIGPSprites": "dataIGPSprites", "extracted_assets/icon.png": "icon.png"}}, "allstars": {"file": "sonic_amp_sega_all_261109.jar", "sha256": "7dbb8b5cdf159f9623dcb5901ef9c30f0dbb0bcd629e73d9cf38606a5298630c", "entries": {"extracted_assets/0": "0", "extracted_assets/1": "1", "extracted_assets/10": "10", "extracted_assets/12": "12", "extracted_assets/12.1": "12.1", "extracted_assets/13": "13", "extracted_assets/14": "14", "extracted_assets/2": "5", "extracted_assets/3": "3", "extracted_assets/4": "4", "extracted_assets/5": "5", "extracted_assets/6": "6", "extracted_assets/7": "7", "extracted_assets/8": "8", "extracted_assets/9": "9", "extracted_assets/9.1": "9.1", "extracted_assets/9.2": "9.2", "extracted_assets/9.3": "9.3", "extracted_assets/9.4": "9.4", "extracted_assets/9.5": "9.5", "extracted_assets/9.6": "9.6", "extracted_assets/9.7": "9.7", "extracted_assets/999": "999", "extracted_assets/dataIGP": "dataIGP", "extracted_assets/EN": "EN", "extracted_assets/icon.png": "icon.png"}}, "kart": {"file": "sonic_racing_kart_240x320_148163.jar", "sha256": "46a971e0dbbc13db66346f312b68d6c6f01046a842bebd6636cbfd437bc3fcb0", "entries": {"extracted_assets/0.png": "0.png", "extracted_assets/1.png": "1.png", "extracted_assets/2.png": "2.png", "extracted_assets/3.png": "3.png", "extracted_assets/4.png": "4.png", "extracted_assets/5.png": "5.png", "extracted_assets/6.png": "6.png", "extracted_assets/7.png": "7.png", "extracted_assets/8.png": "8.png", "extracted_assets/9.png": "9.png", "extracted_assets/back_es.png": "back_es.png", "extracted_assets/back_pt.png": "back_pt.png", "extracted_assets/banner.png": "banner.png", "extracted_assets/bgm1_full_wo_intro.mid": "bgm1_full_wo_intro.mid", "extracted_assets/bigtree.png": "bigtree.png", "extracted_assets/bin.png": "bin.png", "extracted_assets/bunker.png": "bunker.png", "extracted_assets/car0.png": "car0.png", "extracted_assets/car1.png": "car1.png", "extracted_assets/car10.png": "car10.png", "extracted_assets/car11.png": "car11.png", "extracted_assets/car12.png": "car12.png", "extracted_assets/car13.png": "car13.png", "extracted_assets/car14.png": "car14.png", "extracted_assets/car15.png": "car15.png", "extracted_assets/car2.png": "car2.png", "extracted_assets/car3.png": "car3.png", "extracted_assets/car4.png": "car4.png", "extracted_assets/car5.png": "car5.png", "extracted_assets/car6.png": "car6.png", "extracted_assets/car7.png": "car7.png", "extracted_assets/car8.png": "car8.png", "extracted_assets/car9.png": "car9.png", "extracted_assets/copy.png": "copy.png", "extracted_assets/dot.png": "dot.png", "extracted_assets/exit_es.png": "exit_es.png", "extracted_assets/exit_pt.png": "exit_pt.png", "extracted_assets/icon.png": "icon.png", "extracted_assets/intro.mid": "intro.mid", "extracted_assets/intro_long.mid": "intro_long.mid", "extracted_assets/jingle1.mid": "jingle1.mid", "extracted_assets/kart0.scr": "kart0.scr", "extracted_assets/load_es.png": "load_es.png", "extracted_assets/load_pt.png": "load_pt.png", "extracted_assets/logo.png": "logo.png", "extracted_assets/low_kart0.scr": "low_kart0.scr", "extracted_assets/MAP.DAT": "MAP.DAT", "extracted_assets/non.png": "non.png", "extracted_assets/OBJECT.DAT": "OBJECT.DAT", "extracted_assets/pause_es.png": "pause_pt.png", "extracted_assets/pause_pt.png": "pause_pt.png", "extracted_assets/press_start_es.png": "press_start_es.png", "extracted_assets/press_start_es_touch.png": "press_start_es_touch.png", "extracted_assets/press_start_pt.png": "press_start_pt.png", "extracted_assets/press_start_pt_touch.png": "press_start_pt_touch.png", "extracted_assets/resume_es.png": "resume_pt.png", "extracted_assets/resume_pt.png": "resume_pt.png", "extracted_assets/scale.png": "scale.png", "extracted_assets/se01.mid": "se01.mid", "extracted_assets/se02.mid": "se02.mid", "extracted_assets/se03.mid": "se03.mid", "extracted_assets/se04.mid": "se04.mid", "extracted_assets/select_es.png": "select_pt.png", "extracted_assets/select_pt.png": "select_pt.png", "extracted_assets/sonicgo.png": "sonicgo.png", "extracted_assets/splashTectoy.png": "splashTectoy.png", "extracted_assets/standR.png": "standR.png", "extracted_assets/start_es.png": "start_pt.png", "extracted_assets/start_pt.png": "start_pt.png", "extracted_assets/tail.png": "tail.png", "extracted_assets/time_es.png": "time_es.png", "extracted_assets/time_pt.png": "time_pt.png", "extracted_assets/tire.png": "tire.png", "extracted_assets/tire2.png": "tire2.png", "extracted_assets/title.png": "title.png", "extracted_assets/title_t_es.png": "title_t_pt.png", "extracted_assets/title_t_pt.png": "title_t_pt.png", "extracted_assets/tree.png": "tree.png", "extracted_assets/t_goal_es.png": "t_goal_es.png", "extracted_assets/t_goal_pt.png": "t_goal_pt.png", "extracted_assets/t_go_es.png": "t_go_es.png", "extracted_assets/t_go_pt.png": "t_go_pt.png", "extracted_assets/t_start_es.png": "t_start_es.png", "extracted_assets/t_start_pt.png": "t_start_pt.png"}}, "tennis": {"file": "sonic_tennis.jar", "sha256": "fad57757fb4949508451a55066bfb003c290e8f700e19149925765d127c86ac3", "entries": {"extracted_assets/0.mid": "0.mid", "extracted_assets/1.mid": "1.mid", "extracted_assets/2.mid": "2.mid", "extracted_assets/3.mid": "4.mid", "extracted_assets/4.mid": "4.mid", "extracted_assets/a_b.png": "a_b.png", "extracted_assets/a_m.png": "a_m.png", "extracted_assets/a_s.png": "a_s.png", "extracted_assets/banner.png": "sega.png", "extracted_assets/bar.png": "bar.png", "extracted_assets/court5.png": "court5.png", "extracted_assets/d_off.png": "d_off.png", "extracted_assets/d_on.png": "d_on.png", "extracted_assets/face_a.png": "face_a.png", "extracted_assets/face_k.png": "face_k.png", "extracted_assets/face_s.png": "face_s.png", "extracted_assets/face_t.png": "face_t.png", "extracted_assets/font8px.png": "font8px.png", "extracted_assets/font8pxMap.dat": "font8pxMap.dat", "extracted_assets/header_p.dat": "header_p.dat", "extracted_assets/icon.png": "icon.png", "extracted_assets/k_b.png": "k_b.png", "extracted_assets/k_m.png": "k_m.png", "extracted_assets/k_s.png": "k_s.png", "extracted_assets/lose.png": "pt/lose.png", "extracted_assets/lose_es.png": "lose_es.png", "extracted_assets/net.png": "net.png", "extracted_assets/off.png": "off.png", "extracted_assets/on.png": "on.png", "extracted_assets/p_left.png": "p_left.png", "extracted_assets/p_left1.png": "p_left1.png", "extracted_assets/p_lspin.png": "p_lspin.png", "extracted_assets/p_lstop.png": "p_lstop.png", "extracted_assets/p_lstop1.png": "p_lstop1.png", "extracted_assets/p_right.png": "p_right.png", "extracted_assets/p_right1.png": "p_right1.png", "extracted_assets/p_rspin.png": "p_rspin.png", "extracted_assets/p_rstop.png": "p_rstop.png", "extracted_assets/p_rstop1.png": "p_rstop1.png", "extracted_assets/rake_b.png": "rake_b.png", "extracted_assets/rake_b1.png": "rake_b1.png", "extracted_assets/rake_b2.png": "rake_b2.png", "extracted_assets/rake_m.png": "rake_m.png", "extracted_assets/rake_m1.png": "rake_m1.png", "extracted_assets/rake_m2.png": "rake_m2.png", "extracted_assets/rake_s.png": "rake_s.png", "extracted_assets/rake_s1.png": "rake_s1.png", "extracted_assets/rake_s2.png": "rake_s2.png", "extracted_assets/sega.png": "sega.png", "extracted_assets/smash_s.png": "smash_s.png", "extracted_assets/sonictennis.png": "sonictennis.png", "extracted_assets/ttmobile.png": "ttmobile.png", "extracted_assets/t_b.png": "t_b.png", "extracted_assets/t_m.png": "t_m.png", "extracted_assets/t_s.png": "t_s.png", "extracted_assets/victory.png": "victory.png", "extracted_assets/victory_es.png": "victory_es.png", "extracted_assets/vs.png": "vs.png", "extracted_assets/win.png": "win.png", "extracted_assets/win_es.png": "win_es.png", "extracted_assets/es/lose_es.png": "lose_es.png", "extracted_assets/es/victory_es.png": "victory_es.png", "extracted_assets/es/win_es.png": "win_es.png", "extracted_assets/pt/lose.png": "pt/lose.png", "extracted_assets/pt/victory.png": "victory.png", "extracted_assets/pt/win.png": "win.png"}}, "golf": {"file": "sonicgolf1_o2zod9sr.jar", "sha256": "e98e150186aca9d6568c702f9eab909a00d90253af8c9dea2aa6afe5d018aee2", "entries": {"res/cUItext_de.bin": "res/cUItext_de.bin", "res/cUItext_en.bin": "res/cUItext_en.bin", "res/cUItext_es.bin": "res/cUItext_es.bin", "res/cUItext_fr.bin": "res/cUItext_fr.bin", "res/cUItext_it.bin": "res/cUItext_it.bin", "res/data.spg": "res/data.spg", "res/icon.png": "res/icon.png", "extracted_assets/res/cUItext_de.bin": "res/cUItext_de.bin", "extracted_assets/res/cUItext_en.bin": "res/cUItext_en.bin", "extracted_assets/res/cUItext_es.bin": "res/cUItext_es.bin", "extracted_assets/res/cUItext_fr.bin": "res/cUItext_fr.bin", "extracted_assets/res/cUItext_it.bin": "res/cUItext_it.bin", "extracted_assets/res/data.spg": "res/data.spg", "extracted_assets/res/icon.png": "res/icon.png"}}, "hopping": {"file": "sonic_hopping_240x320-135672.jar", "sha256": "343207e75a233af3167ae9201eaaec4ef5ce6d2ab55577eeb52c4e0f325eeef3", "entries": {"extracted_assets/0.png": "0.png", "extracted_assets/1.png": "1.png", "extracted_assets/10.png": "10.png", "extracted_assets/11.png": "11.png", "extracted_assets/12.png": "12.png", "extracted_assets/13.png": "13.png", "extracted_assets/14.png": "14.png", "extracted_assets/15.png": "15.png", "extracted_assets/16.png": "16.png", "extracted_assets/17.png": "17.png", "extracted_assets/18.png": "18.png", "extracted_assets/19.png": "19.png", "extracted_assets/1st.png": "1st.png", "extracted_assets/2.png": "2.png", "extracted_assets/20.png": "20.png", "extracted_assets/21.png": "21.png", "extracted_assets/22.png": "22.png", "extracted_assets/23.png": "23.png", "extracted_assets/24.png": "24.png", "extracted_assets/25.png": "25.png", "extracted_assets/26.png": "26.png", "extracted_assets/27.png": "27.png", "extracted_assets/28.png": "28.png", "extracted_assets/29.png": "29.png", "extracted_assets/2nd.png": "2nd.png", "extracted_assets/3.png": "3.png", "extracted_assets/30.png": "30.png", "extracted_assets/31.png": "31.png", "extracted_assets/32.png": "32.png", "extracted_assets/33.png": "33.png", "extracted_assets/34.png": "34.png", "extracted_assets/35.png": "35.png", "extracted_assets/36.png": "36.png", "extracted_assets/37.png": "37.png", "extracted_assets/38.png": "38.png", "extracted_assets/39.png": "39.png", "extracted_assets/3rd.png": "3rd.png", "extracted_assets/4.png": "4.png", "extracted_assets/40.png": "40.png", "extracted_assets/41.png": "41.png", "extracted_assets/42.png": "42.png", "extracted_assets/43.png": "43.png", "extracted_assets/44.png": "44.png", "extracted_assets/45.png": "45.png", "extracted_assets/46.png": "46.png", "extracted_assets/47.png": "47.png", "extracted_assets/48.png": "48.png", "extracted_assets/49.png": "49.png", "extracted_assets/4th.png": "4th.png", "extracted_assets/5.png": "5.png", "extracted_assets/50.png": "50.png", "extracted_assets/51.png": "51.png", "extracted_assets/52.png": "52.png", "extracted_assets/53.png": "53.png", "extracted_assets/54.png": "54.png", "extracted_assets/55.png": "55.png", "extracted_assets/56.png": "56.png", "extracted_assets/57.png": "57.png", "extracted_assets/58.png": "58.png", "extracted_assets/59.png": "59.png", "extracted_assets/5th.png": "5th.png", "extracted_assets/6.png": "6.png", "extracted_assets/60.png": "60.png", "extracted_assets/61.png": "61.png", "extracted_assets/62.png": "62.png", "extracted_assets/63.png": "63.png", "extracted_assets/64.png": "64.png", "extracted_assets/65.png": "65.png", "extracted_assets/66.png": "66.png", "extracted_assets/67.png": "67.png", "extracted_assets/68.png": "68.png", "extracted_assets/69.png": "69.png", "extracted_assets/7.png": "7.png", "extracted_assets/70.png": "70.png", "extracted_assets/8.png": "8.png", "extracted_assets/9.png": "9.png", "extracted_assets/background.png": "background.png", "extracted_assets/bgm.mid": "bgm.mid", "extracted_assets/clear.mid": "clear.mid", "extracted_assets/copy.png": "copy.png", "extracted_assets/ending.mid": "ending.mid", "extracted_assets/exit.png": "exit.png", "extracted_assets/gameover.mid": "gameover.mid", "extracted_assets/gametitle.png": "gametitle.png", "extracted_assets/hopping.scr": "hopping.scr", "extracted_assets/logo.png": "logo.png", "extracted_assets/no_hiscore.png": "no_hiscore.png", "extracted_assets/pause.png": "pause.png", "extracted_assets/pause2.png": "pause2.png", "extracted_assets/pause_x.png": "pause_x.png", "extracted_assets/rank.png": "rank.png", "extracted_assets/resume.png": "resume.png", "extracted_assets/se01.mid": "se01.mid", "extracted_assets/se02.mid": "se02.mid", "extracted_assets/se03.mid": "se03.mid", "extracted_assets/se04.mid": "se04.mid", "extracted_assets/se05.mid": "se05.mid", "extracted_assets/se06.mid": "se06.mid", "extracted_assets/se07.mid": "se07.mid", "extracted_assets/se08.mid": "se08.mid", "extracted_assets/se09.mid": "se09.mid", "extracted_assets/se10.mid": "se10.mid", "extracted_assets/se11.mid": "se11.mid", "extracted_assets/se12.mid": "se12.mid", "extracted_assets/se13.mid": "se13.mid", "extracted_assets/se14.mid": "se14.mid", "extracted_assets/segalogo.png": "segalogo.png", "extracted_assets/start.png": "start.png", "extracted_assets/tile.png": "tile.png", "extracted_assets/title.mid": "title.mid", "extracted_assets/title.png": "title.png"}}, "shadow": {"file": "sonicshado_yj53k9tz.jar", "sha256": "b67d6d32a47d59304a0470087e75454cf9ac4e058ceb7fcc3a3ee898db5f967f", "entries": {"extracted_assets/data.pak": "data.pak", "extracted_assets/icon.png": "icon.png", "extracted_assets/image.pak": "image.pak", "extracted_assets/sound.pak": "sound.pak", "extracted_assets/str.pak": "str.pak", "extracted_assets/Supplied by harpreet.txt": "Supplied by harpreet.txt", "extracted_assets/standard/cp.png": "standard/cp.png"}}, "advance": {"file": "SonicAdvance_Samsung_S8000_EN_IGP_EU_TS_135.jar", "sha256": "6cda295532321406b44568f534d630270c8b65713d074de8e709bc735f1ab1ee", "entries": {"extracted_assets/about": "about", "extracted_assets/all_strings": "all_strings", "extracted_assets/dataIGP": "dataIGP", "extracted_assets/icon.png": "icon.png", "extracted_assets/SA_system_font.bmf": "SA_system_font.bmf", "extracted_assets/staff": "staff", "extracted_assets/animation/1up_effect.dat": "animation/1up_effect.dat", "extracted_assets/animation/1up_effect.png": "animation/1up_effect.png", "extracted_assets/animation/accelerate.dat": "animation/accelerate.dat", "extracted_assets/animation/accelerate.png": "animation/accelerate.png", "extracted_assets/animation/accelerate2.dat": "animation/accelerate2.dat", "extracted_assets/animation/accelerate2.png": "animation/accelerate2.png", "extracted_assets/animation/all_status.dat": "animation/all_status.dat", "extracted_assets/animation/all_status.png": "animation/all_status.png", "extracted_assets/animation/animal.dat": "animation/animal.dat", "extracted_assets/animation/animal.png": "animation/animal.png", "extracted_assets/animation/balloon.dat": "animation/balloon.dat", "extracted_assets/animation/balloon.png": "animation/balloon.png", "extracted_assets/animation/baria.dat": "animation/baria.dat", "extracted_assets/animation/baria.png": "animation/baria.png", "extracted_assets/animation/bat.dat": "animation/bat.dat", "extracted_assets/animation/bat.png": "animation/bat.png", "extracted_assets/animation/bat_bullet.dat": "animation/bat_bullet.dat", "extracted_assets/animation/bat_bullet.png": "animation/bat_bullet.png", "extracted_assets/animation/bee.dat": "animation/bee.dat", "extracted_assets/animation/bee.png": "animation/bee.png", "extracted_assets/animation/bee_bullet.dat": "animation/bee_bullet.dat", "extracted_assets/animation/bee_bullet.png": "animation/bee_bullet.png", "extracted_assets/animation/boom.dat": "animation/boom.dat", "extracted_assets/animation/boom.png": "animation/boom.png", "extracted_assets/animation/boss1_arm.dat": "animation/boss1_arm.dat", "extracted_assets/animation/boss1_arm.png": "animation/boss1_arm.png", "extracted_assets/animation/boss1_body.dat": "animation/boss1_body.dat", "extracted_assets/animation/boss1_body.png": "animation/boss1_body.png", "extracted_assets/animation/boss1_car.dat": "animation/boss1_car.dat", "extracted_assets/animation/boss1_car.png": "animation/boss1_car.png", "extracted_assets/animation/boss1_egg.dat": "animation/boss1_egg.dat", "extracted_assets/animation/boss1_egg.png": "animation/boss1_egg.png", "extracted_assets/animation/boss2_boat.dat": "animation/boss2_boat.dat", "extracted_assets/animation/boss2_boat.png": "animation/boss2_boat.png", "extracted_assets/animation/boss2_face.dat": "animation/boss2_face.dat", "extracted_assets/animation/boss2_face.png": "animation/boss2_face.png", "extracted_assets/animation/boss2_parts.dat": "animation/boss2_parts.dat", "extracted_assets/animation/boss2_parts.png": "animation/boss2_parts.png", "extracted_assets/animation/boss2_spring.dat": "animation/boss2_spring.dat", "extracted_assets/animation/boss2_spring.png": "animation/boss2_spring.png", "extracted_assets/animation/boss3_face.dat": "animation/boss3_face.dat", "extracted_assets/animation/boss3_face.png": "animation/boss3_face.png", "extracted_assets/animation/boss3_part.dat": "animation/boss3_part.dat", "extracted_assets/animation/boss3_part.png": "animation/boss3_part.png", "extracted_assets/animation/boss3_pipe.dat": "animation/boss3_pipe.dat", "extracted_assets/animation/boss3_pipe.png": "animation/boss3_pipe.png", "extracted_assets/animation/boss3_real.dat": "animation/boss3_real.dat", "extracted_assets/animation/boss3_real.png": "animation/boss3_real.png", "extracted_assets/animation/boss3_shadow.dat": "animation/boss3_shadow.dat", "extracted_assets/animation/boss3_shadow.png": "animation/boss3_shadow.png", "extracted_assets/animation/boss5.dat": "animation/boss5.dat", "extracted_assets/animation/boss5.png": "animation/boss5.png", "extracted_assets/animation/caterpillar.dat": "animation/caterpillar.dat", "extracted_assets/animation/caterpillar.png": "animation/caterpillar.png", "extracted_assets/animation/cave.dat": "animation/cave.dat", "extracted_assets/animation/cave.png": "animation/cave.png", "extracted_assets/animation/chameleon.dat": "animation/chameleon.dat", "extracted_assets/animation/chameleon.png": "animation/chameleon.png", "extracted_assets/animation/clown.dat": "animation/clown.dat", "extracted_assets/animation/clown.png": "animation/clown.png", "extracted_assets/animation/conveyor_2.dat": "animation/conveyor_2.dat", "extracted_assets/animation/conveyor_2.png": "animation/conveyor_2.png", "extracted_assets/animation/conveyor_3.dat": "animation/conveyor_3.dat", "extracted_assets/animation/conveyor_3.png": "animation/conveyor_3.png", "extracted_assets/animation/crab.dat": "animation/crab.dat", "extracted_assets/animation/crab.png": "animation/crab.png", "extracted_assets/animation/cursor_jia.dat": "animation/cursor_jia.dat", "extracted_assets/animation/cursor_jia.png": "animation/cursor_jia.png", "extracted_assets/animation/destroy_effect.dat": "animation/destroy_effect.dat", "extracted_assets/animation/destroy_effect.png": "animation/destroy_effect.png", "extracted_assets/animation/dgfa_bullet.dat": "animation/dgfa_bullet.dat", "extracted_assets/animation/dgfa_bullet.png": "animation/dgfa_bullet.png", "extracted_assets/animation/dgfn_bullet.dat": "animation/dgfn_bullet.dat", "extracted_assets/animation/dgfn_bullet.png": "animation/dgfn_bullet.png", "extracted_assets/animation/door.dat": "animation/door.dat", "extracted_assets/animation/door.png": "animation/door.png", "extracted_assets/animation/effect.dat": "animation/effect.dat", "extracted_assets/animation/effect.png": "animation/effect.png", "extracted_assets/animation/ending_bird.dat": "animation/ending_bird.dat", "extracted_assets/animation/ending_bird.png": "animation/ending_bird.png", "extracted_assets/animation/ending_cloud.dat": "animation/ending_cloud.dat", "extracted_assets/animation/ending_cloud.png": "animation/ending_cloud.png", "extracted_assets/animation/ending_plane.dat": "animation/ending_plane.dat", "extracted_assets/animation/ending_plane.png": "animation/ending_plane.png", "extracted_assets/animation/fall_flush.dat": "animation/fall_flush.dat", "extracted_assets/animation/fall_flush.png": "animation/fall_flush.png", "extracted_assets/animation/flip.dat": "animation/flip.dat", "extracted_assets/animation/flip.png": "animation/flip.png", "extracted_assets/animation/frog.dat": "animation/frog.dat", "extracted_assets/animation/frog.png": "animation/frog.png", "extracted_assets/animation/g_baria.dat": "animation/g_baria.dat", "extracted_assets/animation/g_baria.png": "animation/g_baria.png", "extracted_assets/animation/iwa_patch.dat": "animation/iwa_patch.dat", "extracted_assets/animation/iwa_patch.png": "animation/iwa_patch.png", "extracted_assets/animation/ladybug.dat": "animation/ladybug.dat", "extracted_assets/animation/ladybug.png": "animation/ladybug.png", "extracted_assets/animation/light_font.dat": "animation/light_font.dat", "extracted_assets/animation/light_font_0.png": "animation/light_font_0.png", "extracted_assets/animation/light_font_1.png": "animation/light_font_1.png", "extracted_assets/animation/light_font_2.png": "animation/light_font_2.png", "extracted_assets/animation/light_font_3.png": "animation/light_font_3.png", "extracted_assets/animation/light_font_4.png": "animation/light_font_4.png", "extracted_assets/animation/light_font_5.png": "animation/light_font_5.png", "extracted_assets/animation/light_font_6.png": "animation/light_font_6.png", "extracted_assets/animation/light_font_7.png": "animation/light_font_7.png", "extracted_assets/animation/lizard.dat": "animation/lizard.dat", "extracted_assets/animation/lizard.png": "animation/lizard.png", "extracted_assets/animation/lizard_bullet.dat": "animation/lizard_bullet.dat", "extracted_assets/animation/lizard_bullet.png": "animation/lizard_bullet.png", "extracted_assets/animation/magma.dat": "animation/magma.dat", "extracted_assets/animation/magma.png": "animation/magma.png", "extracted_assets/animation/magma_bg.dat": "animation/magma_bg.dat", "extracted_assets/animation/magma_bg.png": "animation/magma_bg.png", "extracted_assets/animation/menu_bg_act.dat": "animation/menu_bg_act.dat", "extracted_assets/animation/menu_bg_act.png": "animation/menu_bg_act.png", "extracted_assets/animation/missile.dat": "animation/missile.dat", "extracted_assets/animation/missile.png": "animation/missile.png", "extracted_assets/animation/mole.dat": "animation/mole.dat", "extracted_assets/animation/mole.png": "animation/mole.png", "extracted_assets/animation/monkey.dat": "animation/monkey.dat", "extracted_assets/animation/monkey.png": "animation/monkey.png", "extracted_assets/animation/monkey_bullet.dat": "animation/monkey_bullet.dat", "extracted_assets/animation/monkey_bullet.png": "animation/monkey_bullet.png", "extracted_assets/animation/motor.dat": "animation/motor.dat", "extracted_assets/animation/motor.png": "animation/motor.png", "extracted_assets/animation/muteki.dat": "animation/muteki.dat", "extracted_assets/animation/muteki.png": "animation/muteki.png", "extracted_assets/animation/parts.dat": "animation/parts.dat", "extracted_assets/animation/parts.png": "animation/parts.png", "extracted_assets/animation/pipe_in.dat": "animation/pipe_in.dat", "extracted_assets/animation/pipe_in.png": "animation/pipe_in.png", "extracted_assets/animation/poal_1.dat": "animation/poal_1.dat", "extracted_assets/animation/poal_1.png": "animation/poal_1.png", "extracted_assets/animation/poal_3.dat": "animation/poal_3.dat", "extracted_assets/animation/poal_3.png": "animation/poal_3.png", "extracted_assets/animation/pod_boat.dat": "animation/pod_boat.dat", "extracted_assets/animation/pod_boat.png": "animation/pod_boat.png", "extracted_assets/animation/pod_face.dat": "animation/pod_face.dat", "extracted_assets/animation/pod_face.png": "animation/pod_face.png", "extracted_assets/animation/rabbit_fish.dat": "animation/rabbit_fish.dat", "extracted_assets/animation/rabbit_fish.png": "animation/rabbit_fish.png", "extracted_assets/animation/rail_flipper.dat": "animation/rail_flipper.dat", "extracted_assets/animation/rail_flipper.png": "animation/rail_flipper.png", "extracted_assets/animation/ring.dat": "animation/ring.dat", "extracted_assets/animation/ring.png": "animation/ring.png", "extracted_assets/animation/roll_island.dat": "animation/roll_island.dat", "extracted_assets/animation/roll_island.png": "animation/roll_island.png", "extracted_assets/animation/sand_01.dat": "animation/sand_01.dat", "extracted_assets/animation/sand_01.png": "animation/sand_01.png", "extracted_assets/animation/sand_03.dat": "animation/sand_03.dat", "extracted_assets/animation/sand_03.png": "animation/sand_03.png", "extracted_assets/animation/sand_04.dat": "animation/sand_04.dat", "extracted_assets/animation/sand_04.png": "animation/sand_04.png", "extracted_assets/animation/sand_06.dat": "animation/sand_06.dat", "extracted_assets/animation/sand_06.png": "animation/sand_06.png", "extracted_assets/animation/se_bane_kiro.dat": "animation/se_bane_kiro.dat", "extracted_assets/animation/se_bane_kiro.png": "animation/se_bane_kiro.png", "extracted_assets/animation/se_hari.dat": "animation/se_hari.dat", "extracted_assets/animation/se_hari.png": "animation/se_hari.png", "extracted_assets/animation/se_marker.dat": "animation/se_marker.dat", "extracted_assets/animation/se_marker.png": "animation/se_marker.png", "extracted_assets/animation/se_toramporin_1.dat": "animation/se_toramporin_1.dat", "extracted_assets/animation/se_toramporin_1.png": "animation/se_toramporin_1.png", "extracted_assets/animation/se_toramporin_2.dat": "animation/se_toramporin_2.dat", "extracted_assets/animation/se_toramporin_2.png": "animation/se_toramporin_2.png", "extracted_assets/animation/sonic_look.dat": "animation/sonic_look.dat", "extracted_assets/animation/sonic_look.png": "animation/sonic_look.png", "extracted_assets/animation/sonic_test.dat": "animation/sonic_test.dat", "extracted_assets/animation/sonic_test.png": "animation/sonic_test.png", "extracted_assets/animation/spring_00.dat": "animation/spring_00.dat", "extracted_assets/animation/spring_00.png": "animation/spring_00.png", "extracted_assets/animation/spring_01.dat": "animation/spring_01.dat", "extracted_assets/animation/spring_01.png": "animation/spring_01.png", "extracted_assets/animation/spring_02.dat": "animation/spring_02.dat", "extracted_assets/animation/spring_02.png": "animation/spring_02.png", "extracted_assets/animation/spring_03.dat": "animation/spring_03.dat", "extracted_assets/animation/spring_03.png": "animation/spring_03.png", "extracted_assets/animation/spring_04.dat": "animation/spring_04.dat", "extracted_assets/animation/spring_04.png": "animation/spring_04.png", "extracted_assets/animation/spring_island.dat": "animation/spring_island.dat", "extracted_assets/animation/spring_island.png": "animation/spring_island.png", "extracted_assets/animation/steam.dat": "animation/steam.dat", "extracted_assets/animation/steam.png": "animation/steam.png", "extracted_assets/animation/stone_ball.dat": "animation/stone_ball.dat", "extracted_assets/animation/stone_ball.png": "animation/stone_ball.png", "extracted_assets/animation/terminal.dat": "animation/terminal.dat", "extracted_assets/animation/terminal.png": "animation/terminal.png", "extracted_assets/animation/torch_fire.dat": "animation/torch_fire.dat", "extracted_assets/animation/torch_fire.png": "animation/torch_fire.png", "extracted_assets/animation/tutorial_icon.dat": "animation/tutorial_icon.dat", "extracted_assets/animation/tutorial_icon.png": "animation/tutorial_icon.png", "extracted_assets/animation/water_fall.dat": "animation/water_fall.dat", "extracted_assets/animation/water_fall.png": "animation/water_fall.png", "extracted_assets/animation/water_fall_01.dat": "animation/water_fall_01.dat", "extracted_assets/animation/water_fall_01.png": "animation/water_fall_01.png", "extracted_assets/animation/water_fall_02.dat": "animation/water_fall_02.dat", "extracted_assets/animation/water_fall_02.png": "animation/water_fall_02.png", "extracted_assets/animation/water_fall_03.dat": "animation/water_fall_03.dat", "extracted_assets/animation/water_fall_03.png": "animation/water_fall_03.png", "extracted_assets/animation/water_fall_5.png": "animation/water_fall_5.png", "extracted_assets/animation/water_flush.dat": "animation/water_flush.dat", "extracted_assets/animation/water_flush.png": "animation/water_flush.png", "extracted_assets/animation/water_flush_5.png": "animation/water_flush_5.png", "extracted_assets/animation/wind_parts.dat": "animation/wind_parts.dat", "extracted_assets/animation/wind_parts.png": "animation/wind_parts.png", "extracted_assets/gimmick/arm.png": "gimmick/arm.png", "extracted_assets/gimmick/arm_bar.png": "gimmick/arm_bar.png", "extracted_assets/gimmick/ball_hobin.png": "gimmick/ball_hobin.png", "extracted_assets/gimmick/bar.png": "gimmick/bar.png", "extracted_assets/gimmick/barCorner.png": "gimmick/barCorner.png", "extracted_assets/gimmick/breakWall_3.png": "gimmick/breakWall_3.png", "extracted_assets/gimmick/breakWall_5.png": "gimmick/breakWall_5.png", "extracted_assets/gimmick/break_platform_1.png": "gimmick/break_platform_1.png", "extracted_assets/gimmick/break_platform_2.png": "gimmick/break_platform_2.png", "extracted_assets/gimmick/cage.png": "gimmick/cage.png", "extracted_assets/gimmick/cage_button.png": "gimmick/cage_button.png", "extracted_assets/gimmick/cage_door.png": "gimmick/cage_door.png", "extracted_assets/gimmick/caper_block_1.png": "gimmick/caper_block_1.png", "extracted_assets/gimmick/caper_block_2.png": "gimmick/caper_block_2.png", "extracted_assets/gimmick/caper_block_5.png": "gimmick/caper_block_5.png", "extracted_assets/gimmick/deka_platform_3.png": "gimmick/deka_platform_3.png", "extracted_assets/gimmick/deka_platform_5.png": "gimmick/deka_platform_5.png", "extracted_assets/gimmick/deka_platform_5_2.png": "gimmick/deka_platform_5_2.png", "extracted_assets/gimmick/down_island.png": "gimmick/down_island.png", "extracted_assets/gimmick/freefall_bar.png": "gimmick/freefall_bar.png", "extracted_assets/gimmick/freefall_platform.png": "gimmick/freefall_platform.png", "extracted_assets/gimmick/hari_island_down_5.png": "gimmick/hari_island_down_5.png", "extracted_assets/gimmick/hari_island_up_3.png": "gimmick/hari_island_up_3.png", "extracted_assets/gimmick/hari_island_up_5.png": "gimmick/hari_island_up_5.png", "extracted_assets/gimmick/hex_hobin.png": "gimmick/hex_hobin.png", "extracted_assets/gimmick/hook.png": "gimmick/hook.png", "extracted_assets/gimmick/iron_ball.png": "gimmick/iron_ball.png", "extracted_assets/gimmick/part_1_2.png": "gimmick/part_1_2.png", "extracted_assets/gimmick/platform1.png": "gimmick/platform1.png", "extracted_assets/gimmick/platform2.png": "gimmick/platform2.png", "extracted_assets/gimmick/platform3.png": "gimmick/platform3.png", "extracted_assets/gimmick/platform5.png": "gimmick/platform5.png", "extracted_assets/gimmick/shatter.png": "gimmick/shatter.png", "extracted_assets/gimmick/ship.png": "gimmick/ship.png", "extracted_assets/gimmick/ship_base.png": "gimmick/ship_base.png", "extracted_assets/gimmick/ship_ring.png": "gimmick/ship_ring.png", "extracted_assets/gimmick/spring_platform.png": "gimmick/spring_platform.png", "extracted_assets/gimmick/steam_platform.png": "gimmick/steam_platform.png", "extracted_assets/gimmick/stone.png": "gimmick/stone.png", "extracted_assets/gimmick/subeyuka_5.png": "gimmick/subeyuka_5.png", "extracted_assets/gimmick/teacup_3.png": "gimmick/teacup_3.png", "extracted_assets/gimmick/teacup_5.png": "gimmick/teacup_5.png", "extracted_assets/gimmick/up_arm.png": "gimmick/up_arm.png", "extracted_assets/item/item_box.png": "item/item_box.png", "extracted_assets/item/item_content.png": "item/item_content.png", "extracted_assets/map/1_1.ci": "map/1_1.ci", "extracted_assets/map/1_1.co": "map/1_1.co", "extracted_assets/map/1_1.en": "map/1_1.en", "extracted_assets/map/1_1.gi": "map/1_1.gi", "extracted_assets/map/1_1.it": "map/1_1.it", "extracted_assets/map/1_1.pm": "map/1_1.pm", "extracted_assets/map/1_1.ri": "map/1_1.ri", "extracted_assets/map/1_2.ci": "map/1_2.ci", "extracted_assets/map/1_2.co": "map/1_2.co", "extracted_assets/map/1_2.en": "map/1_2.en", "extracted_assets/map/1_2.gi": "map/1_2.gi", "extracted_assets/map/1_2.it": "map/1_2.it", "extracted_assets/map/1_2.pm": "map/1_2.pm", "extracted_assets/map/1_2.ri": "map/1_2.ri", "extracted_assets/map/2_1.ci": "map/2_1.ci", "extracted_assets/map/2_1.co": "map/2_2.co", "extracted_assets/map/2_1.en": "map/2_1.en", "extracted_assets/map/2_1.gi": "map/2_1.gi", "extracted_assets/map/2_1.it": "map/2_1.it", "extracted_assets/map/2_1.pm": "map/2_1.pm", "extracted_assets/map/2_1.ri": "map/2_1.ri", "extracted_assets/map/2_2.ci": "map/2_2.ci", "extracted_assets/map/2_2.co": "map/2_2.co", "extracted_assets/map/2_2.en": "map/2_2.en", "extracted_assets/map/2_2.gi": "map/2_2.gi", "extracted_assets/map/2_2.it": "map/2_2.it", "extracted_assets/map/2_2.pm": "map/2_2.pm", "extracted_assets/map/2_2.ri": "map/2_2.ri", "extracted_assets/map/3_1.ci": "map/3_1.ci", "extracted_assets/map/3_1.co": "map/3_1.co", "extracted_assets/map/3_1.en": "map/3_1.en", "extracted_assets/map/3_1.gi": "map/3_1.gi", "extracted_assets/map/3_1.it": "map/3_1.it", "extracted_assets/map/3_1.pm": "map/3_1.pm", "extracted_assets/map/3_1.ri": "map/3_1.ri", "extracted_assets/map/3_2.ci": "map/3_2.ci", "extracted_assets/map/3_2.co": "map/3_2.co", "extracted_assets/map/3_2.en": "map/3_2.en", "extracted_assets/map/3_2.gi": "map/3_2.gi", "extracted_assets/map/3_2.it": "map/3_2.it", "extracted_assets/map/3_2.pm": "map/3_2.pm", "extracted_assets/map/3_2.ri": "map/3_2.ri", "extracted_assets/map/5_1.ci": "map/5_1.ci", "extracted_assets/map/5_1.co": "map/5_1.co", "extracted_assets/map/5_1.en": "map/5_1.en", "extracted_assets/map/5_1.gi": "map/5_1.gi", "extracted_assets/map/5_1.it": "map/5_1.it", "extracted_assets/map/5_1.pm": "map/5_1.pm", "extracted_assets/map/5_1.ri": "map/5_1.ri", "extracted_assets/map/5_2.ci": "map/5_2.ci", "extracted_assets/map/5_2.co": "map/5_2.co", "extracted_assets/map/5_2.en": "map/5_2.en", "extracted_assets/map/5_2.gi": "map/5_2.gi", "extracted_assets/map/5_2.it": "map/5_2.it", "extracted_assets/map/5_2.pm": "map/5_2.pm", "extracted_assets/map/5_2.ri": "map/5_2.ri", "extracted_assets/map/stage1_1.png": "map/stage1_1.png", "extracted_assets/map/stage1_2.png": "map/stage1_2.png", "extracted_assets/map/stage1_bg.png": "map/stage1_bg.png", "extracted_assets/map/stage2_1.png": "map/stage2_1.png", "extracted_assets/map/stage2_2.png": "map/stage2_2.png", "extracted_assets/map/stage2_bg_0.png": "map/stage2_bg_0.png", "extracted_assets/map/stage2_bg_1.png": "map/stage2_bg_1.png", "extracted_assets/map/stage3_1.png": "map/stage3_1.png", "extracted_assets/map/stage3_2.png": "map/stage3_2.png", "extracted_assets/map/stage3_bg.png": "map/stage3_bg.png", "extracted_assets/map/stage4_bg_0.png": "map/stage4_bg_0.png", "extracted_assets/map/stage4_bg_1.png": "map/stage4_bg_1.png", "extracted_assets/map/stage5_1.png": "map/stage5_1.png", "extracted_assets/map/stage5_2.png": "map/stage5_2.png", "extracted_assets/mid/bgm_02_title.mid": "mid/bgm_02_title.mid", "extracted_assets/mid/bgm_04_zoneselect.mid": "mid/bgm_04_zoneselect.mid", "extracted_assets/mid/bgm_12_st1_1.mid": "mid/bgm_12_st1_1.mid", "extracted_assets/mid/bgm_12_st1_1_fast.mid": "mid/bgm_12_st1_1_fast.mid", "extracted_assets/mid/bgm_14_st2_1.mid": "mid/bgm_14_st2_1.mid", "extracted_assets/mid/bgm_14_st2_1_fast.mid": "mid/bgm_14_st2_1_fast.mid", "extracted_assets/mid/bgm_16_st3_1.mid": "mid/bgm_16_st3_1.mid", "extracted_assets/mid/bgm_16_st3_1_fast.mid": "mid/bgm_16_st3_1_fast.mid", "extracted_assets/mid/bgm_20_st5_1.mid": "mid/bgm_20_st5_1.mid", "extracted_assets/mid/bgm_20_st5_1_fast.mid": "mid/bgm_20_st5_1_fast.mid", "extracted_assets/mid/bgm_29_boss1.mid": "mid/bgm_29_boss1.mid", "extracted_assets/mid/bgm_29_boss1_fast.mid": "mid/bgm_29_boss1_fast.mid", "extracted_assets/mid/bgm_305_NewRecord.mid": "mid/bgm_305_NewRecord.mid", "extracted_assets/mid/bgm_306_TimeAttackGoal.mid": "mid/bgm_306_TimeAttackGoal.mid", "extracted_assets/mid/bgm_307_1up.mid": "mid/bgm_307_1up.mid", "extracted_assets/mid/bgm_33_clear1.mid": "mid/bgm_33_clear1.mid", "extracted_assets/mid/bgm_37_gameover.mid": "mid/bgm_37_gameover.mid", "extracted_assets/mid/m_invincible.mid": "mid/m_invincible.mid", "extracted_assets/se/se_109.wav": "se/se_109.wav", "extracted_assets/se/se_110.wav": "se/se_110.wav", "extracted_assets/se/se_111.wav": "se/se_111.wav", "extracted_assets/se/se_112.wav": "se/se_112.wav", "extracted_assets/se/se_113.wav": "se/se_113.wav", "extracted_assets/se/se_115.wav": "se/se_115.wav", "extracted_assets/se/se_116.wav": "se/se_116.wav", "extracted_assets/se/se_117.wav": "se/se_117.wav", "extracted_assets/se/se_118.wav": "se/se_118.wav", "extracted_assets/se/se_135.wav": "se/se_135.wav", "extracted_assets/se/se_138.wav": "se/se_138.wav", "extracted_assets/se/se_141.wav": "se/se_141.wav", "extracted_assets/se/se_143.wav": "se/se_143.wav", "extracted_assets/se/se_148.wav": "se/se_148.wav", "extracted_assets/se/se_169.wav": "se/se_169.wav", "extracted_assets/se/se_172.wav": "se/se_172.wav", "extracted_assets/standard/bbx.png": "standard/bbx.png", "extracted_assets/standard/cp.png": "standard/cp.png", "extracted_assets/title/copyright.png": "title/copyright.png", "extracted_assets/title/gameloft_logo.png": "title/gameloft_logo.png", "extracted_assets/title/loading.png": "title/loading.png", "extracted_assets/title/menu_bg.png": "title/menu_bg.png", "extracted_assets/title/new.png": "title/new.png", "extracted_assets/title/softkey_skip.png": "title/softkey_skip.png", "extracted_assets/title/title_bg.png": "title/title_bg.png", "extracted_assets/title/title_copyright.png": "title/title_copyright.png", "extracted_assets/title/title_frame.png": "title/title_frame.png", "extracted_assets/title/title_logo.png": "title/title_logo.png", "extracted_assets/title/title_sonic.dat": "title/title_sonic.dat", "extracted_assets/title/title_sonic.png": "title/title_sonic.png", "extracted_assets/title/title_sonic_big.png": "title/title_sonic_big.png", "extracted_assets/title/title_sonic_patch.png": "title/title_sonic_patch.png", "extracted_assets/title/volume_pane.png": "title/volume_pane.png", "extracted_assets/tuch/touch_panel.dat": "tuch/touch_panel.dat", "extracted_assets/tuch/touch_panel.png": "tuch/touch_panel.png"}}, "cricket": {"file": "Sonic Cricket-2.jar", "sha256": "ec80b4e0f744095c1b3ffaf241567fe556523fd02a21a6a5273d0b26390568f4", "entries": {"extracted_assets/icon.png": "icon.png", "extracted_assets/RP1.rp": "RP1.rp", "extracted_assets/RP10.rp": "RP10.rp", "extracted_assets/RP11.rp": "RP11.rp", "extracted_assets/RP13.rp": "RP13.rp", "extracted_assets/RP14.rp": "RP14.rp", "extracted_assets/RP15.rp": "RP15.rp", "extracted_assets/RP18.rp": "RP18.rp", "extracted_assets/RP19.rp": "RP19.rp", "extracted_assets/RP2.rp": "RP2.rp", "extracted_assets/RP22.rp": "RP22.rp", "extracted_assets/RP24.rp": "RP24.rp", "extracted_assets/RP25.rp": "RP25.rp", "extracted_assets/RP26.rp": "RP26.rp", "extracted_assets/RP27.rp": "RP27.rp", "extracted_assets/RP28.rp": "RP28.rp", "extracted_assets/RP29.rp": "RP29.rp", "extracted_assets/RP3.rp": "RP3.rp", "extracted_assets/RP30.rp": "RP30.rp", "extracted_assets/RP31.rp": "RP31.rp", "extracted_assets/RP32.rp": "RP32.rp", "extracted_assets/RP4.rp": "RP4.rp", "extracted_assets/RP5.rp": "RP5.rp", "extracted_assets/RP6.rp": "RP6.rp", "extracted_assets/RP8.rp": "RP8.rp", "extracted_assets/RP9.rp": "RP9.rp"}}, "olympic": {"file": "sonic_at_the_olympic_games.jar", "sha256": "5fee3ca1035194fbfde28346a87f6dd90f439166a177d82a74344379081f954e", "entries": {"extracted_assets/2.lng": "2.lng", "extracted_assets/3.lng": "3.lng", "extracted_assets/4.lng": "4.lng", "extracted_assets/5.lng": "5.lng", "extracted_assets/7.lng": "7.lng", "extracted_assets/Accelerator.png": "Accelerator.png", "extracted_assets/ActionSpots_Ground.png": "ActionSpots_Ground.png", "extracted_assets/Adboard.png": "Adboard.png", "extracted_assets/Amy_Fall.png": "Amy_Fall.png", "extracted_assets/Amy_Javelin.png": "Amy_Javelin.png", "extracted_assets/Amy_Landing.png": "Amy_Landing.png", "extracted_assets/Amy_Run.png": "Amy_Run.png", "extracted_assets/Amy_Run_Rotations.png": "Amy_Run_Rotations.png", "extracted_assets/Amy_Spin_Rotations.png": "Amy_Spin_Rotations.png", "extracted_assets/Amy_Starting.png": "Amy_Starting.png", "extracted_assets/Amy_Stationary.png": "Amy_Stationary.png", "extracted_assets/arrows.png": "arrows.png", "extracted_assets/button.png": "button.png", "extracted_assets/c.png": "c.png", "extracted_assets/Characters.png": "Characters.png", "extracted_assets/Characters_demo.png": "Characters_demo.png", "extracted_assets/Cloud.png": "Cloud.png", "extracted_assets/Cursor.png": "Cursor.png", "extracted_assets/Dev.png": "Dev.png", "extracted_assets/Discus_Grass.png": "Discus_Grass.png", "extracted_assets/Discus_Pad.png": "Discus_Pad.png", "extracted_assets/down.png": "down.png", "extracted_assets/Eggman.png": "Eggman.png", "extracted_assets/events.png": "events.png", "extracted_assets/F1.fbd": "F1.fbd", "extracted_assets/F1.png": "F1.png", "extracted_assets/F2.fbd": "F2.fbd", "extracted_assets/F2.png": "F2.png", "extracted_assets/flag.png": "flag.png", "extracted_assets/Grass_1.png": "Grass_1.png", "extracted_assets/Grass_2.png": "Grass_2.png", "extracted_assets/Grass_3.png": "Grass_3.png", "extracted_assets/Ground_Sand.png": "Ground_Sand.png", "extracted_assets/Ground_Track.png": "Ground_Track.png", "extracted_assets/h.png": "h.png", "extracted_assets/Hub.png": "Hub.png", "extracted_assets/Hurdle_FootL.png": "Hurdle_FootL.png", "extracted_assets/Hurdle_FootR.png": "Hurdle_FootR.png", "extracted_assets/Hurdle_LegL.png": "Hurdle_LegL.png", "extracted_assets/Hurdle_LegR.png": "Hurdle_LegR.png", "extracted_assets/Hurdle_Top.png": "Hurdle_Top.png", "extracted_assets/icon.png": "icon.png", "extracted_assets/Icons.png": "Icons.png", "extracted_assets/J1.png": "J1.png", "extracted_assets/J2.png": "J2.png", "extracted_assets/janim.bin": "janim.bin", "extracted_assets/Javelin_Small.png": "Javelin_Small.png", "extracted_assets/Knuckles_Fall.png": "Knuckles_Fall.png", "extracted_assets/Knuckles_Javelin.png": "Knuckles_Javelin.png", "extracted_assets/Knuckles_Landing.png": "Knuckles_Landing.png", "extracted_assets/Knuckles_Run.png": "Knuckles_Run.png", "extracted_assets/Knuckles_Run_Rotations.png": "Knuckles_Run_Rotations.png", "extracted_assets/Knuckles_Spin_Rotations.png": "Knuckles_Spin_Rotations.png", "extracted_assets/Knuckles_Starting.png": "Knuckles_Starting.png", "extracted_assets/Knuckles_Stationary.png": "Knuckles_Stationary.png", "extracted_assets/Logo.png": "Logo.png", "extracted_assets/medals.png": "medals.png", "extracted_assets/MenuBG.png": "MenuBG.png", "extracted_assets/Pole.png": "Pole.png", "extracted_assets/PopupDistance.png": "PopupDistance.png", "extracted_assets/PowerBar.png": "PowerBar.png", "extracted_assets/powerCircle.png": "powerCircle.png", "extracted_assets/Pub.png": "Pub.png", "extracted_assets/records.bin": "records.bin", "extracted_assets/Ring.png": "Ring.png", "extracted_assets/rings.bin": "rings.bin", "extracted_assets/RingsCollected.png": "RingsCollected.png", "extracted_assets/RunSpots_Ground.png": "RunSpots_Ground.png", "extracted_assets/S1.png": "S1.png", "extracted_assets/S2.png": "S2.png", "extracted_assets/S2008.png": "S2008.png", "extracted_assets/Saucer.png": "Saucer.png", "extracted_assets/SaucerLanding.png": "SaucerLanding.png", "extracted_assets/Saucer_Glow.png": "Saucer_Glow.png", "extracted_assets/Saucer_Small.png": "Saucer_Small.png", "extracted_assets/Shadow.png": "Shadow.png", "extracted_assets/skills.bin": "skills.bin", "extracted_assets/Smoke.png": "Smoke.png", "extracted_assets/SND_1_2_3_GO.mid": "SND_POINT_TALLY.mid", "extracted_assets/SND_DISC_SELECT_GREEN.mid": "SND_POINT_TALLY.mid", "extracted_assets/SND_LAP_SIGNAL_FLASHES.mid": "SND_POINT_TALLY.mid", "extracted_assets/SND_POINT_TALLY.mid": "SND_POINT_TALLY.mid", "extracted_assets/SND_RING_COLLECTED.mid": "SND_RING_COLLECTED.mid", "extracted_assets/SND_YOU_ADVANCE__WIN_MEDAL.mid": "SND_YOU_ADVANCE__WIN_MEDAL.mid", "extracted_assets/SND_YOU_FAILED_TO_ADVANCE__FAILED_TO_MEDAL.mid": "SND_YOU_FAILED_TO_ADVANCE__FAILED_TO_MEDAL.mid", "extracted_assets/Sonic_Fall.png": "Sonic_Fall.png", "extracted_assets/Sonic_Javelin.png": "Sonic_Javelin.png", "extracted_assets/Sonic_Landing.png": "Sonic_Landing.png", "extracted_assets/Sonic_Run.png": "Sonic_Run.png", "extracted_assets/Sonic_Run_Rotations.png": "Sonic_Run_Rotations.png", "extracted_assets/Sonic_Spin_Rotations.png": "Sonic_Spin_Rotations.png", "extracted_assets/Sonic_Starting.png": "Sonic_Starting.png", "extracted_assets/Sonic_Stationary.png": "Sonic_Stationary.png", "extracted_assets/Tails_Fall.png": "Tails_Fall.png", "extracted_assets/Tails_Javelin.png": "Tails_Javelin.png", "extracted_assets/Tails_Landing.png": "Tails_Landing.png", "extracted_assets/Tails_Run.png": "Tails_Run.png", "extracted_assets/Tails_Run_Rotations.png": "Tails_Run_Rotations.png", "extracted_assets/Tails_Spin_Rotations.png": "Tails_Spin_Rotations.png", "extracted_assets/Tails_Starting.png": "Tails_Starting.png", "extracted_assets/Tails_Stationary.png": "Tails_Stationary.png", "extracted_assets/Title.mid": "Title.mid", "extracted_assets/Title.png": "Title.png", "extracted_assets/Track_00.png": "Track_00.png", "extracted_assets/Track_01.png": "Track_01.png", "extracted_assets/Track_02.png": "Track_02.png", "extracted_assets/Track_03.png": "Track_03.png", "extracted_assets/Track_04.png": "Track_04.png", "extracted_assets/Track_05.png": "Track_05.png", "extracted_assets/Track_06.png": "Track_06.png", "extracted_assets/Track_07.png": "Track_07.png", "extracted_assets/Track_08.png": "Track_08.png", "extracted_assets/Track_09.png": "Track_09.png", "extracted_assets/Track_10.png": "Track_10.png", "extracted_assets/Track_11.png": "Track_11.png", "extracted_assets/Track_12.png": "Track_12.png", "extracted_assets/Track_13.png": "Track_13.png", "extracted_assets/Track_14.png": "Track_14.png", "extracted_assets/Track_Start.png": "Track_Start.png", "extracted_assets/trsect.bin": "trsect.bin", "extracted_assets/up.png": "up.png", "extracted_assets/v.png": "v.png", "extracted_assets/Warning.png": "Warning.png"}}, "hopping2": {"file": "ENGLISH_PATCH__Sonic_Hopping_2.jar", "sha256": "9576165d8b99eb6e555412e9f14725cab21a2369c5dec616a88973bacc008376", "entries": {"160.gif": "160.gif", "48.gif": "48.gif", "96.gif": "96.gif", "copy.gif": "copy.gif", "logo.gif": "logo.gif", "logo_2.gif": "logo_2.gif"}}, "golfdx": {"file": "Sonic_Golf_3D_DX.jar", "sha256": "0dd795d58793ab153161ae03c7b546c86f2e58d9c9e0519a1a70270d5e9d1252", "entries": {}, "alternate": "efe0a634bab9700fdd02da35300e921134b84e546f9e728a47baaff46d88405d"}}
+{
+ "unleashed": {
+  "file": "unleashed.jar",
+  "sha256": "b46bff296395d38aafd659474d839eddd37a9b1a28a510ccf53e5b988f221874",
+  "entries": {
+   "res/0": "0",
+   "res/1": "1",
+   "res/10": "10",
+   "res/11": "11",
+   "res/11.1": "11.1",
+   "res/12": "12",
+   "res/13": "13",
+   "res/14": "14",
+   "res/15": "15",
+   "res/16": "16",
+   "res/17": "17",
+   "res/18": "18",
+   "res/19": "19",
+   "res/2": "2",
+   "res/20": "20",
+   "res/21": "21",
+   "res/22": "22",
+   "res/3": "3",
+   "res/4": "4",
+   "res/5": "5",
+   "res/5.1": "5.1",
+   "res/6": "6",
+   "res/7": "7",
+   "res/7.1": "7.1",
+   "res/7.2": "7.2",
+   "res/7.3": "7.3",
+   "res/7.4": "7.4",
+   "res/7.5": "7.5",
+   "res/8": "8",
+   "res/9": "9",
+   "res/999": "999",
+   "res/dataIGP": "dataIGP",
+   "res/EN": "EN",
+   "res/icon.png": "icon.png",
+   "res/new.png": "new.png"
+  }
+ },
+ "jump": {
+  "file": "sonicforno_ja9diknl.jar",
+  "sha256": "54ba274e78aa449442019c2d3a61fd2a2a8fc8f69d932f7d98dd5b66cc3891b6",
+  "entries": {
+   "extracted_assets/0.res": "0.res",
+   "extracted_assets/1.pak": "1.pak",
+   "extracted_assets/1.res": "1.res",
+   "extracted_assets/10.res": "10.res",
+   "extracted_assets/11.res": "11.res",
+   "extracted_assets/12.res": "12.res",
+   "extracted_assets/13.res": "13.res",
+   "extracted_assets/14.res": "14.res",
+   "extracted_assets/15.res": "15.res",
+   "extracted_assets/16.res": "16.res",
+   "extracted_assets/17.res": "17.res",
+   "extracted_assets/2.pak": "2.pak",
+   "extracted_assets/2.res": "2.res",
+   "extracted_assets/3.pak": "3.pak",
+   "extracted_assets/3.res": "3.res",
+   "extracted_assets/4.res": "4.res",
+   "extracted_assets/5.res": "5.res",
+   "extracted_assets/6.res": "6.res",
+   "extracted_assets/7.res": "7.res",
+   "extracted_assets/8.res": "8.res",
+   "extracted_assets/9.res": "9.res",
+   "extracted_assets/font.png": "font.png",
+   "extracted_assets/icon.png": "icon.png",
+   "extracted_assets/lang.dat": "lang.dat",
+   "extracted_assets/leftkey_0.png": "leftkey_0.png",
+   "extracted_assets/leftkey_1.png": "leftkey_1.png",
+   "extracted_assets/map.bin": "map.bin",
+   "extracted_assets/ok_key_0.png": "ok_key_0.png",
+   "extracted_assets/ok_key_1.png": "ok_key_1.png",
+   "extracted_assets/pause_0.png": "pause_0.png",
+   "extracted_assets/pause_1.png": "pause_1.png"
+  }
+ },
+ "jump2": {
+  "file": "sonic_jump_2_240x320_164217.jar",
+  "sha256": "3ab664e5016bdc0460ac472635bbf6899799fd7ca303726eebf7a67d20be3171",
+  "entries": {
+   "extracted_assets/0.res": "0.res",
+   "extracted_assets/1.pak": "1.pak",
+   "extracted_assets/1.res": "1.res",
+   "extracted_assets/10.res": "10.res",
+   "extracted_assets/11.res": "11.res",
+   "extracted_assets/12.res": "12.res",
+   "extracted_assets/13.res": "13.res",
+   "extracted_assets/14.res": "14.res",
+   "extracted_assets/15.res": "15.res",
+   "extracted_assets/16.res": "16.res",
+   "extracted_assets/17.res": "17.res",
+   "extracted_assets/2.pak": "2.pak",
+   "extracted_assets/2.res": "2.res",
+   "extracted_assets/3.pak": "3.pak",
+   "extracted_assets/3.res": "3.res",
+   "extracted_assets/4.res": "4.res",
+   "extracted_assets/5.res": "5.res",
+   "extracted_assets/6.res": "6.res",
+   "extracted_assets/7.res": "7.res",
+   "extracted_assets/8.res": "8.res",
+   "extracted_assets/9.res": "9.res",
+   "extracted_assets/cs27.png": "cs27.png",
+   "extracted_assets/es.dat": "es.dat",
+   "extracted_assets/font.png": "font.png",
+   "extracted_assets/icon.png": "icon.png",
+   "extracted_assets/map.bin": "map.bin",
+   "extracted_assets/pt.dat": "pt.dat"
+  },
+  "texts": [
+   {
+    "source": "extracted_assets/lang.dat",
+    "targets": [
+     "mods/lang.dat",
+     "mods/pt.dat",
+     "mods/es.dat"
+    ],
+    "ops": [
+     [
+      0,
+      3
+     ],
+     "\u00ce\u0000\f",
+     [
+      6,
+      10
+     ],
+     " 2",
+     [
+      16,
+      218
+     ],
+     "\rPRESS ANY KEY\u0000",
+     [
+      234,
+      39
+     ],
+     "PRESS ACTION_KEY",
+     [
+      289,
+      355
+     ],
+     "\u0000\u00a7",
+     [
+      646,
+      12
+     ],
+     "\n\nUS",
+     [
+      669,
+      6
+     ],
+     "/",
+     [
+      680,
+      6
+     ],
+     [
+      697,
+      3
+     ],
+     "STEER",
+     [
+      704,
+      13
+     ],
+     [
+      723,
+      9
+     ],
+     "PRESS",
+     [
+      735,
+      3
+     ],
+     "TION_KEY",
+     [
+      789,
+      8
+     ],
+     "TOP",
+     [
+      801,
+      4
+     ],
+     "A",
+     [
+      815,
+      5
+     ],
+     [
+      821,
+      3
+     ],
+     [
+      879,
+      12
+     ],
+     [
+      892,
+      16
+     ],
+     "\n\nUSE",
+     [
+      924,
+      5
+     ],
+     "BACK BUTT",
+     [
+      953,
+      16
+     ],
+     "GAME.\u00004PRESS ",
+     [
+      969,
+      6
+     ],
+     "_",
+     [
+      1138,
+      3
+     ],
+     [
+      1206,
+      8
+     ],
+     "TOP",
+     [
+      1218,
+      4
+     ],
+     "A",
+     [
+      1232,
+      5
+     ],
+     [
+      1238,
+      3
+     ],
+     [
+      1296,
+      13
+     ],
+     ",US",
+     [
+      1318,
+      6
+     ],
+     "/",
+     [
+      1329,
+      6
+     ],
+     [
+      1346,
+      3
+     ],
+     "STEER",
+     [
+      1353,
+      13
+     ],
+     [
+      1372,
+      9
+     ],
+     "t",
+     [
+      1382,
+      11
+     ],
+     "2",
+     [
+      1393,
+      5
+     ],
+     "SION",
+     [
+      1398,
+      3
+     ],
+     [
+      1403,
+      10
+     ],
+     "\nREGIONAL LOCALIZATION BY TECTOY MOBILE\nENGLISH TEXT ADAPTED FOR THIS FAN PC PORT.",
+     [
+      1413,
+      7348
+     ],
+     [
+      8765,
+      20
+     ],
+     "\u000260\u0000\f",
+     [
+      8799,
+      4
+     ],
+     " VERSION\u0000\tPLAY",
+     [
+      8809,
+      6
+     ],
+     "\u0001 \u0000\u0011",
+     [
+      8864,
+      5
+     ],
+     "TECTOY",
+     [
+      8872,
+      425
+     ],
+     "\u0000\u00a7",
+     [
+      9299,
+      12
+     ],
+     [
+      9312,
+      10
+     ],
+     "/",
+     [
+      9327,
+      9
+     ],
+     "STEER",
+     [
+      9340,
+      13
+     ],
+     [
+      9359,
+      9
+     ],
+     "PRESS",
+     [
+      9371,
+      3
+     ],
+     "TION_KEY",
+     [
+      9425,
+      8
+     ],
+     "TOP",
+     [
+      9437,
+      4
+     ],
+     "A",
+     [
+      9451,
+      5
+     ],
+     [
+      9503,
+      3
+     ],
+     [
+      9516,
+      28
+     ],
+     "\n\nUSE",
+     [
+      9560,
+      5
+     ],
+     "BACK BUTTON",
+     [
+      9594,
+      14
+     ],
+     "GAME."
+    ],
+    "game": "jump"
+   }
+  ]
+ },
+ "runners": {
+  "file": "sonic_runners_advent_256925.jar",
+  "sha256": "d913d62032f1e588a332eaae2eb1aa40bd0fadd269e440c78cd81efc1135d744",
+  "entries": {
+   "extracted_assets/0": "0",
+   "extracted_assets/1": "1",
+   "extracted_assets/1.1": "1.1",
+   "extracted_assets/1.10": "1.10",
+   "extracted_assets/1.11": "1.11",
+   "extracted_assets/1.12": "1.12",
+   "extracted_assets/1.13": "1.13",
+   "extracted_assets/1.2": "1.2",
+   "extracted_assets/1.3": "1.3",
+   "extracted_assets/1.4": "1.4",
+   "extracted_assets/1.5": "1.5",
+   "extracted_assets/1.6": "1.6",
+   "extracted_assets/1.7": "1.7",
+   "extracted_assets/1.8": "1.8",
+   "extracted_assets/1.9": "1.9",
+   "extracted_assets/10": "10",
+   "extracted_assets/100": "100",
+   "extracted_assets/101": "101",
+   "extracted_assets/102": "102",
+   "extracted_assets/103": "103",
+   "extracted_assets/104": "104",
+   "extracted_assets/105": "105",
+   "extracted_assets/106": "106",
+   "extracted_assets/107": "107",
+   "extracted_assets/108": "108",
+   "extracted_assets/109": "109",
+   "extracted_assets/11": "11",
+   "extracted_assets/110": "110",
+   "extracted_assets/111": "111",
+   "extracted_assets/112": "112",
+   "extracted_assets/113": "113",
+   "extracted_assets/114": "114",
+   "extracted_assets/115": "115",
+   "extracted_assets/116": "116",
+   "extracted_assets/117": "117",
+   "extracted_assets/118": "118",
+   "extracted_assets/119": "119",
+   "extracted_assets/12": "12",
+   "extracted_assets/120": "120",
+   "extracted_assets/121": "121",
+   "extracted_assets/122": "122",
+   "extracted_assets/123": "123",
+   "extracted_assets/124": "124",
+   "extracted_assets/125": "125",
+   "extracted_assets/126": "126",
+   "extracted_assets/127": "127",
+   "extracted_assets/128": "128",
+   "extracted_assets/129": "129",
+   "extracted_assets/13": "13",
+   "extracted_assets/14": "14",
+   "extracted_assets/15": "15",
+   "extracted_assets/16": "16",
+   "extracted_assets/17": "17",
+   "extracted_assets/18": "18",
+   "extracted_assets/19": "19",
+   "extracted_assets/2": "2",
+   "extracted_assets/20": "20",
+   "extracted_assets/21": "21",
+   "extracted_assets/22": "22",
+   "extracted_assets/23": "23",
+   "extracted_assets/24": "24",
+   "extracted_assets/25": "25",
+   "extracted_assets/26": "26",
+   "extracted_assets/27": "27",
+   "extracted_assets/28": "28",
+   "extracted_assets/29": "29",
+   "extracted_assets/3": "3",
+   "extracted_assets/30": "30",
+   "extracted_assets/31": "31",
+   "extracted_assets/32": "32",
+   "extracted_assets/33": "33",
+   "extracted_assets/34": "34",
+   "extracted_assets/35": "35",
+   "extracted_assets/36": "36",
+   "extracted_assets/37": "37",
+   "extracted_assets/38": "38",
+   "extracted_assets/39": "39",
+   "extracted_assets/4": "4",
+   "extracted_assets/40": "40",
+   "extracted_assets/41": "41",
+   "extracted_assets/42": "42",
+   "extracted_assets/43": "43",
+   "extracted_assets/44": "44",
+   "extracted_assets/45": "45",
+   "extracted_assets/46": "46",
+   "extracted_assets/47": "47",
+   "extracted_assets/48": "48",
+   "extracted_assets/49": "49",
+   "extracted_assets/5": "5",
+   "extracted_assets/50": "50",
+   "extracted_assets/51": "51",
+   "extracted_assets/52": "52",
+   "extracted_assets/53": "53",
+   "extracted_assets/54": "54",
+   "extracted_assets/55": "55",
+   "extracted_assets/56": "56",
+   "extracted_assets/57": "57",
+   "extracted_assets/58": "58",
+   "extracted_assets/59": "59",
+   "extracted_assets/6": "6",
+   "extracted_assets/6.1": "6.1",
+   "extracted_assets/60": "60",
+   "extracted_assets/61": "61",
+   "extracted_assets/62": "62",
+   "extracted_assets/63": "63",
+   "extracted_assets/64": "64",
+   "extracted_assets/65": "65",
+   "extracted_assets/66": "66",
+   "extracted_assets/67": "67",
+   "extracted_assets/68": "68",
+   "extracted_assets/69": "69",
+   "extracted_assets/7": "7",
+   "extracted_assets/70": "70",
+   "extracted_assets/71": "71",
+   "extracted_assets/72": "72",
+   "extracted_assets/73": "73",
+   "extracted_assets/74": "74",
+   "extracted_assets/75": "75",
+   "extracted_assets/76": "76",
+   "extracted_assets/77": "77",
+   "extracted_assets/78": "78",
+   "extracted_assets/79": "79",
+   "extracted_assets/8": "8",
+   "extracted_assets/80": "80",
+   "extracted_assets/81": "81",
+   "extracted_assets/82": "82",
+   "extracted_assets/83": "83",
+   "extracted_assets/84": "84",
+   "extracted_assets/85": "85",
+   "extracted_assets/86": "86",
+   "extracted_assets/87": "87",
+   "extracted_assets/88": "88",
+   "extracted_assets/888": "888",
+   "extracted_assets/89": "89",
+   "extracted_assets/9": "9",
+   "extracted_assets/90": "90",
+   "extracted_assets/91": "91",
+   "extracted_assets/92": "92",
+   "extracted_assets/93": "93",
+   "extracted_assets/94": "94",
+   "extracted_assets/95": "95",
+   "extracted_assets/96": "96",
+   "extracted_assets/97": "97",
+   "extracted_assets/98": "98",
+   "extracted_assets/99": "99",
+   "extracted_assets/dataIGP": "dataIGP",
+   "extracted_assets/dataIGPSprites": "dataIGPSprites",
+   "extracted_assets/icon.png": "icon.png"
+  }
+ },
+ "allstars": {
+  "file": "sonic_amp_sega_all_261109.jar",
+  "sha256": "7dbb8b5cdf159f9623dcb5901ef9c30f0dbb0bcd629e73d9cf38606a5298630c",
+  "entries": {
+   "extracted_assets/0": "0",
+   "extracted_assets/1": "1",
+   "extracted_assets/10": "10",
+   "extracted_assets/12": "12",
+   "extracted_assets/12.1": "12.1",
+   "extracted_assets/13": "13",
+   "extracted_assets/14": "14",
+   "extracted_assets/2": "5",
+   "extracted_assets/3": "3",
+   "extracted_assets/4": "4",
+   "extracted_assets/5": "5",
+   "extracted_assets/6": "6",
+   "extracted_assets/7": "7",
+   "extracted_assets/8": "8",
+   "extracted_assets/9": "9",
+   "extracted_assets/9.1": "9.1",
+   "extracted_assets/9.2": "9.2",
+   "extracted_assets/9.3": "9.3",
+   "extracted_assets/9.4": "9.4",
+   "extracted_assets/9.5": "9.5",
+   "extracted_assets/9.6": "9.6",
+   "extracted_assets/9.7": "9.7",
+   "extracted_assets/999": "999",
+   "extracted_assets/dataIGP": "dataIGP",
+   "extracted_assets/EN": "EN",
+   "extracted_assets/icon.png": "icon.png"
+  }
+ },
+ "kart": {
+  "file": "sonic_racing_kart_240x320_148163.jar",
+  "sha256": "46a971e0dbbc13db66346f312b68d6c6f01046a842bebd6636cbfd437bc3fcb0",
+  "entries": {
+   "extracted_assets/0.png": "0.png",
+   "extracted_assets/1.png": "1.png",
+   "extracted_assets/2.png": "2.png",
+   "extracted_assets/3.png": "3.png",
+   "extracted_assets/4.png": "4.png",
+   "extracted_assets/5.png": "5.png",
+   "extracted_assets/6.png": "6.png",
+   "extracted_assets/7.png": "7.png",
+   "extracted_assets/8.png": "8.png",
+   "extracted_assets/9.png": "9.png",
+   "extracted_assets/back_es.png": "back_es.png",
+   "extracted_assets/back_pt.png": "back_pt.png",
+   "extracted_assets/banner.png": "banner.png",
+   "extracted_assets/bgm1_full_wo_intro.mid": "bgm1_full_wo_intro.mid",
+   "extracted_assets/bigtree.png": "bigtree.png",
+   "extracted_assets/bin.png": "bin.png",
+   "extracted_assets/bunker.png": "bunker.png",
+   "extracted_assets/car0.png": "car0.png",
+   "extracted_assets/car1.png": "car1.png",
+   "extracted_assets/car10.png": "car10.png",
+   "extracted_assets/car11.png": "car11.png",
+   "extracted_assets/car12.png": "car12.png",
+   "extracted_assets/car13.png": "car13.png",
+   "extracted_assets/car14.png": "car14.png",
+   "extracted_assets/car15.png": "car15.png",
+   "extracted_assets/car2.png": "car2.png",
+   "extracted_assets/car3.png": "car3.png",
+   "extracted_assets/car4.png": "car4.png",
+   "extracted_assets/car5.png": "car5.png",
+   "extracted_assets/car6.png": "car6.png",
+   "extracted_assets/car7.png": "car7.png",
+   "extracted_assets/car8.png": "car8.png",
+   "extracted_assets/car9.png": "car9.png",
+   "extracted_assets/copy.png": "copy.png",
+   "extracted_assets/dot.png": "dot.png",
+   "extracted_assets/exit_es.png": "exit_es.png",
+   "extracted_assets/exit_pt.png": "exit_pt.png",
+   "extracted_assets/icon.png": "icon.png",
+   "extracted_assets/intro.mid": "intro.mid",
+   "extracted_assets/intro_long.mid": "intro_long.mid",
+   "extracted_assets/jingle1.mid": "jingle1.mid",
+   "extracted_assets/kart0.scr": "kart0.scr",
+   "extracted_assets/load_es.png": "load_es.png",
+   "extracted_assets/load_pt.png": "load_pt.png",
+   "extracted_assets/logo.png": "logo.png",
+   "extracted_assets/low_kart0.scr": "low_kart0.scr",
+   "extracted_assets/MAP.DAT": "MAP.DAT",
+   "extracted_assets/non.png": "non.png",
+   "extracted_assets/OBJECT.DAT": "OBJECT.DAT",
+   "extracted_assets/pause_es.png": "pause_pt.png",
+   "extracted_assets/pause_pt.png": "pause_pt.png",
+   "extracted_assets/press_start_es.png": "press_start_es.png",
+   "extracted_assets/press_start_es_touch.png": "press_start_es_touch.png",
+   "extracted_assets/press_start_pt.png": "press_start_pt.png",
+   "extracted_assets/press_start_pt_touch.png": "press_start_pt_touch.png",
+   "extracted_assets/resume_es.png": "resume_pt.png",
+   "extracted_assets/resume_pt.png": "resume_pt.png",
+   "extracted_assets/scale.png": "scale.png",
+   "extracted_assets/se01.mid": "se01.mid",
+   "extracted_assets/se02.mid": "se02.mid",
+   "extracted_assets/se03.mid": "se03.mid",
+   "extracted_assets/se04.mid": "se04.mid",
+   "extracted_assets/select_es.png": "select_pt.png",
+   "extracted_assets/select_pt.png": "select_pt.png",
+   "extracted_assets/sonicgo.png": "sonicgo.png",
+   "extracted_assets/splashTectoy.png": "splashTectoy.png",
+   "extracted_assets/standR.png": "standR.png",
+   "extracted_assets/start_es.png": "start_pt.png",
+   "extracted_assets/start_pt.png": "start_pt.png",
+   "extracted_assets/tail.png": "tail.png",
+   "extracted_assets/time_es.png": "time_es.png",
+   "extracted_assets/time_pt.png": "time_pt.png",
+   "extracted_assets/tire.png": "tire.png",
+   "extracted_assets/tire2.png": "tire2.png",
+   "extracted_assets/title.png": "title.png",
+   "extracted_assets/title_t_es.png": "title_t_pt.png",
+   "extracted_assets/title_t_pt.png": "title_t_pt.png",
+   "extracted_assets/tree.png": "tree.png",
+   "extracted_assets/t_goal_es.png": "t_goal_es.png",
+   "extracted_assets/t_goal_pt.png": "t_goal_pt.png",
+   "extracted_assets/t_go_es.png": "t_go_es.png",
+   "extracted_assets/t_go_pt.png": "t_go_pt.png",
+   "extracted_assets/t_start_es.png": "t_start_es.png",
+   "extracted_assets/t_start_pt.png": "t_start_pt.png"
+  }
+ },
+ "tennis": {
+  "file": "sonic_tennis.jar",
+  "sha256": "fad57757fb4949508451a55066bfb003c290e8f700e19149925765d127c86ac3",
+  "entries": {
+   "extracted_assets/0.mid": "0.mid",
+   "extracted_assets/1.mid": "1.mid",
+   "extracted_assets/2.mid": "2.mid",
+   "extracted_assets/3.mid": "4.mid",
+   "extracted_assets/4.mid": "4.mid",
+   "extracted_assets/a_b.png": "a_b.png",
+   "extracted_assets/a_m.png": "a_m.png",
+   "extracted_assets/a_s.png": "a_s.png",
+   "extracted_assets/banner.png": "sega.png",
+   "extracted_assets/bar.png": "bar.png",
+   "extracted_assets/court5.png": "court5.png",
+   "extracted_assets/d_off.png": "d_off.png",
+   "extracted_assets/d_on.png": "d_on.png",
+   "extracted_assets/face_a.png": "face_a.png",
+   "extracted_assets/face_k.png": "face_k.png",
+   "extracted_assets/face_s.png": "face_s.png",
+   "extracted_assets/face_t.png": "face_t.png",
+   "extracted_assets/font8px.png": "font8px.png",
+   "extracted_assets/font8pxMap.dat": "font8pxMap.dat",
+   "extracted_assets/header_p.dat": "header_p.dat",
+   "extracted_assets/icon.png": "icon.png",
+   "extracted_assets/k_b.png": "k_b.png",
+   "extracted_assets/k_m.png": "k_m.png",
+   "extracted_assets/k_s.png": "k_s.png",
+   "extracted_assets/lose.png": "pt/lose.png",
+   "extracted_assets/lose_es.png": "lose_es.png",
+   "extracted_assets/net.png": "net.png",
+   "extracted_assets/off.png": "off.png",
+   "extracted_assets/on.png": "on.png",
+   "extracted_assets/p_left.png": "p_left.png",
+   "extracted_assets/p_left1.png": "p_left1.png",
+   "extracted_assets/p_lspin.png": "p_lspin.png",
+   "extracted_assets/p_lstop.png": "p_lstop.png",
+   "extracted_assets/p_lstop1.png": "p_lstop1.png",
+   "extracted_assets/p_right.png": "p_right.png",
+   "extracted_assets/p_right1.png": "p_right1.png",
+   "extracted_assets/p_rspin.png": "p_rspin.png",
+   "extracted_assets/p_rstop.png": "p_rstop.png",
+   "extracted_assets/p_rstop1.png": "p_rstop1.png",
+   "extracted_assets/rake_b.png": "rake_b.png",
+   "extracted_assets/rake_b1.png": "rake_b1.png",
+   "extracted_assets/rake_b2.png": "rake_b2.png",
+   "extracted_assets/rake_m.png": "rake_m.png",
+   "extracted_assets/rake_m1.png": "rake_m1.png",
+   "extracted_assets/rake_m2.png": "rake_m2.png",
+   "extracted_assets/rake_s.png": "rake_s.png",
+   "extracted_assets/rake_s1.png": "rake_s1.png",
+   "extracted_assets/rake_s2.png": "rake_s2.png",
+   "extracted_assets/sega.png": "sega.png",
+   "extracted_assets/smash_s.png": "smash_s.png",
+   "extracted_assets/sonictennis.png": "sonictennis.png",
+   "extracted_assets/ttmobile.png": "ttmobile.png",
+   "extracted_assets/t_b.png": "t_b.png",
+   "extracted_assets/t_m.png": "t_m.png",
+   "extracted_assets/t_s.png": "t_s.png",
+   "extracted_assets/victory.png": "victory.png",
+   "extracted_assets/victory_es.png": "victory_es.png",
+   "extracted_assets/vs.png": "vs.png",
+   "extracted_assets/win.png": "win.png",
+   "extracted_assets/win_es.png": "win_es.png",
+   "extracted_assets/es/lose_es.png": "lose_es.png",
+   "extracted_assets/es/victory_es.png": "victory_es.png",
+   "extracted_assets/es/win_es.png": "win_es.png",
+   "extracted_assets/pt/lose.png": "pt/lose.png",
+   "extracted_assets/pt/victory.png": "victory.png",
+   "extracted_assets/pt/win.png": "win.png"
+  }
+ },
+ "golf": {
+  "file": "sonicgolf1_o2zod9sr.jar",
+  "sha256": "e98e150186aca9d6568c702f9eab909a00d90253af8c9dea2aa6afe5d018aee2",
+  "entries": {
+   "res/cUItext_de.bin": "res/cUItext_de.bin",
+   "res/cUItext_en.bin": "res/cUItext_en.bin",
+   "res/cUItext_es.bin": "res/cUItext_es.bin",
+   "res/cUItext_fr.bin": "res/cUItext_fr.bin",
+   "res/cUItext_it.bin": "res/cUItext_it.bin",
+   "res/data.spg": "res/data.spg",
+   "res/icon.png": "res/icon.png",
+   "extracted_assets/res/cUItext_de.bin": "res/cUItext_de.bin",
+   "extracted_assets/res/cUItext_en.bin": "res/cUItext_en.bin",
+   "extracted_assets/res/cUItext_es.bin": "res/cUItext_es.bin",
+   "extracted_assets/res/cUItext_fr.bin": "res/cUItext_fr.bin",
+   "extracted_assets/res/cUItext_it.bin": "res/cUItext_it.bin",
+   "extracted_assets/res/data.spg": "res/data.spg",
+   "extracted_assets/res/icon.png": "res/icon.png"
+  }
+ },
+ "hopping": {
+  "file": "sonic_hopping_240x320-135672.jar",
+  "sha256": "343207e75a233af3167ae9201eaaec4ef5ce6d2ab55577eeb52c4e0f325eeef3",
+  "entries": {
+   "extracted_assets/0.png": "0.png",
+   "extracted_assets/1.png": "1.png",
+   "extracted_assets/10.png": "10.png",
+   "extracted_assets/11.png": "11.png",
+   "extracted_assets/12.png": "12.png",
+   "extracted_assets/13.png": "13.png",
+   "extracted_assets/14.png": "14.png",
+   "extracted_assets/15.png": "15.png",
+   "extracted_assets/16.png": "16.png",
+   "extracted_assets/17.png": "17.png",
+   "extracted_assets/18.png": "18.png",
+   "extracted_assets/19.png": "19.png",
+   "extracted_assets/1st.png": "1st.png",
+   "extracted_assets/2.png": "2.png",
+   "extracted_assets/20.png": "20.png",
+   "extracted_assets/21.png": "21.png",
+   "extracted_assets/22.png": "22.png",
+   "extracted_assets/23.png": "23.png",
+   "extracted_assets/24.png": "24.png",
+   "extracted_assets/25.png": "25.png",
+   "extracted_assets/26.png": "26.png",
+   "extracted_assets/27.png": "27.png",
+   "extracted_assets/28.png": "28.png",
+   "extracted_assets/29.png": "29.png",
+   "extracted_assets/2nd.png": "2nd.png",
+   "extracted_assets/3.png": "3.png",
+   "extracted_assets/30.png": "30.png",
+   "extracted_assets/31.png": "31.png",
+   "extracted_assets/32.png": "32.png",
+   "extracted_assets/33.png": "33.png",
+   "extracted_assets/34.png": "34.png",
+   "extracted_assets/35.png": "35.png",
+   "extracted_assets/36.png": "36.png",
+   "extracted_assets/37.png": "37.png",
+   "extracted_assets/38.png": "38.png",
+   "extracted_assets/39.png": "39.png",
+   "extracted_assets/3rd.png": "3rd.png",
+   "extracted_assets/4.png": "4.png",
+   "extracted_assets/40.png": "40.png",
+   "extracted_assets/41.png": "41.png",
+   "extracted_assets/42.png": "42.png",
+   "extracted_assets/43.png": "43.png",
+   "extracted_assets/44.png": "44.png",
+   "extracted_assets/45.png": "45.png",
+   "extracted_assets/46.png": "46.png",
+   "extracted_assets/47.png": "47.png",
+   "extracted_assets/48.png": "48.png",
+   "extracted_assets/49.png": "49.png",
+   "extracted_assets/4th.png": "4th.png",
+   "extracted_assets/5.png": "5.png",
+   "extracted_assets/50.png": "50.png",
+   "extracted_assets/51.png": "51.png",
+   "extracted_assets/52.png": "52.png",
+   "extracted_assets/53.png": "53.png",
+   "extracted_assets/54.png": "54.png",
+   "extracted_assets/55.png": "55.png",
+   "extracted_assets/56.png": "56.png",
+   "extracted_assets/57.png": "57.png",
+   "extracted_assets/58.png": "58.png",
+   "extracted_assets/59.png": "59.png",
+   "extracted_assets/5th.png": "5th.png",
+   "extracted_assets/6.png": "6.png",
+   "extracted_assets/60.png": "60.png",
+   "extracted_assets/61.png": "61.png",
+   "extracted_assets/62.png": "62.png",
+   "extracted_assets/63.png": "63.png",
+   "extracted_assets/64.png": "64.png",
+   "extracted_assets/65.png": "65.png",
+   "extracted_assets/66.png": "66.png",
+   "extracted_assets/67.png": "67.png",
+   "extracted_assets/68.png": "68.png",
+   "extracted_assets/69.png": "69.png",
+   "extracted_assets/7.png": "7.png",
+   "extracted_assets/70.png": "70.png",
+   "extracted_assets/8.png": "8.png",
+   "extracted_assets/9.png": "9.png",
+   "extracted_assets/background.png": "background.png",
+   "extracted_assets/bgm.mid": "bgm.mid",
+   "extracted_assets/clear.mid": "clear.mid",
+   "extracted_assets/copy.png": "copy.png",
+   "extracted_assets/ending.mid": "ending.mid",
+   "extracted_assets/exit.png": "exit.png",
+   "extracted_assets/gameover.mid": "gameover.mid",
+   "extracted_assets/gametitle.png": "gametitle.png",
+   "extracted_assets/hopping.scr": "hopping.scr",
+   "extracted_assets/logo.png": "logo.png",
+   "extracted_assets/no_hiscore.png": "no_hiscore.png",
+   "extracted_assets/pause.png": "pause.png",
+   "extracted_assets/pause2.png": "pause2.png",
+   "extracted_assets/pause_x.png": "pause_x.png",
+   "extracted_assets/rank.png": "rank.png",
+   "extracted_assets/resume.png": "resume.png",
+   "extracted_assets/se01.mid": "se01.mid",
+   "extracted_assets/se02.mid": "se02.mid",
+   "extracted_assets/se03.mid": "se03.mid",
+   "extracted_assets/se04.mid": "se04.mid",
+   "extracted_assets/se05.mid": "se05.mid",
+   "extracted_assets/se06.mid": "se06.mid",
+   "extracted_assets/se07.mid": "se07.mid",
+   "extracted_assets/se08.mid": "se08.mid",
+   "extracted_assets/se09.mid": "se09.mid",
+   "extracted_assets/se10.mid": "se10.mid",
+   "extracted_assets/se11.mid": "se11.mid",
+   "extracted_assets/se12.mid": "se12.mid",
+   "extracted_assets/se13.mid": "se13.mid",
+   "extracted_assets/se14.mid": "se14.mid",
+   "extracted_assets/segalogo.png": "segalogo.png",
+   "extracted_assets/start.png": "start.png",
+   "extracted_assets/tile.png": "tile.png",
+   "extracted_assets/title.mid": "title.mid",
+   "extracted_assets/title.png": "title.png"
+  }
+ },
+ "shadow": {
+  "file": "sonicshado_yj53k9tz.jar",
+  "sha256": "b67d6d32a47d59304a0470087e75454cf9ac4e058ceb7fcc3a3ee898db5f967f",
+  "entries": {
+   "extracted_assets/data.pak": "data.pak",
+   "extracted_assets/icon.png": "icon.png",
+   "extracted_assets/image.pak": "image.pak",
+   "extracted_assets/sound.pak": "sound.pak",
+   "extracted_assets/str.pak": "str.pak",
+   "extracted_assets/Supplied by harpreet.txt": "Supplied by harpreet.txt",
+   "extracted_assets/standard/cp.png": "standard/cp.png"
+  }
+ },
+ "advance": {
+  "file": "SonicAdvance_Samsung_S8000_EN_IGP_EU_TS_135.jar",
+  "sha256": "6cda295532321406b44568f534d630270c8b65713d074de8e709bc735f1ab1ee",
+  "entries": {
+   "extracted_assets/about": "about",
+   "extracted_assets/all_strings": "all_strings",
+   "extracted_assets/dataIGP": "dataIGP",
+   "extracted_assets/icon.png": "icon.png",
+   "extracted_assets/SA_system_font.bmf": "SA_system_font.bmf",
+   "extracted_assets/staff": "staff",
+   "extracted_assets/animation/1up_effect.dat": "animation/1up_effect.dat",
+   "extracted_assets/animation/1up_effect.png": "animation/1up_effect.png",
+   "extracted_assets/animation/accelerate.dat": "animation/accelerate.dat",
+   "extracted_assets/animation/accelerate.png": "animation/accelerate.png",
+   "extracted_assets/animation/accelerate2.dat": "animation/accelerate2.dat",
+   "extracted_assets/animation/accelerate2.png": "animation/accelerate2.png",
+   "extracted_assets/animation/all_status.dat": "animation/all_status.dat",
+   "extracted_assets/animation/all_status.png": "animation/all_status.png",
+   "extracted_assets/animation/animal.dat": "animation/animal.dat",
+   "extracted_assets/animation/animal.png": "animation/animal.png",
+   "extracted_assets/animation/balloon.dat": "animation/balloon.dat",
+   "extracted_assets/animation/balloon.png": "animation/balloon.png",
+   "extracted_assets/animation/baria.dat": "animation/baria.dat",
+   "extracted_assets/animation/baria.png": "animation/baria.png",
+   "extracted_assets/animation/bat.dat": "animation/bat.dat",
+   "extracted_assets/animation/bat.png": "animation/bat.png",
+   "extracted_assets/animation/bat_bullet.dat": "animation/bat_bullet.dat",
+   "extracted_assets/animation/bat_bullet.png": "animation/bat_bullet.png",
+   "extracted_assets/animation/bee.dat": "animation/bee.dat",
+   "extracted_assets/animation/bee.png": "animation/bee.png",
+   "extracted_assets/animation/bee_bullet.dat": "animation/bee_bullet.dat",
+   "extracted_assets/animation/bee_bullet.png": "animation/bee_bullet.png",
+   "extracted_assets/animation/boom.dat": "animation/boom.dat",
+   "extracted_assets/animation/boom.png": "animation/boom.png",
+   "extracted_assets/animation/boss1_arm.dat": "animation/boss1_arm.dat",
+   "extracted_assets/animation/boss1_arm.png": "animation/boss1_arm.png",
+   "extracted_assets/animation/boss1_body.dat": "animation/boss1_body.dat",
+   "extracted_assets/animation/boss1_body.png": "animation/boss1_body.png",
+   "extracted_assets/animation/boss1_car.dat": "animation/boss1_car.dat",
+   "extracted_assets/animation/boss1_car.png": "animation/boss1_car.png",
+   "extracted_assets/animation/boss1_egg.dat": "animation/boss1_egg.dat",
+   "extracted_assets/animation/boss1_egg.png": "animation/boss1_egg.png",
+   "extracted_assets/animation/boss2_boat.dat": "animation/boss2_boat.dat",
+   "extracted_assets/animation/boss2_boat.png": "animation/boss2_boat.png",
+   "extracted_assets/animation/boss2_face.dat": "animation/boss2_face.dat",
+   "extracted_assets/animation/boss2_face.png": "animation/boss2_face.png",
+   "extracted_assets/animation/boss2_parts.dat": "animation/boss2_parts.dat",
+   "extracted_assets/animation/boss2_parts.png": "animation/boss2_parts.png",
+   "extracted_assets/animation/boss2_spring.dat": "animation/boss2_spring.dat",
+   "extracted_assets/animation/boss2_spring.png": "animation/boss2_spring.png",
+   "extracted_assets/animation/boss3_face.dat": "animation/boss3_face.dat",
+   "extracted_assets/animation/boss3_face.png": "animation/boss3_face.png",
+   "extracted_assets/animation/boss3_part.dat": "animation/boss3_part.dat",
+   "extracted_assets/animation/boss3_part.png": "animation/boss3_part.png",
+   "extracted_assets/animation/boss3_pipe.dat": "animation/boss3_pipe.dat",
+   "extracted_assets/animation/boss3_pipe.png": "animation/boss3_pipe.png",
+   "extracted_assets/animation/boss3_real.dat": "animation/boss3_real.dat",
+   "extracted_assets/animation/boss3_real.png": "animation/boss3_real.png",
+   "extracted_assets/animation/boss3_shadow.dat": "animation/boss3_shadow.dat",
+   "extracted_assets/animation/boss3_shadow.png": "animation/boss3_shadow.png",
+   "extracted_assets/animation/boss5.dat": "animation/boss5.dat",
+   "extracted_assets/animation/boss5.png": "animation/boss5.png",
+   "extracted_assets/animation/caterpillar.dat": "animation/caterpillar.dat",
+   "extracted_assets/animation/caterpillar.png": "animation/caterpillar.png",
+   "extracted_assets/animation/cave.dat": "animation/cave.dat",
+   "extracted_assets/animation/cave.png": "animation/cave.png",
+   "extracted_assets/animation/chameleon.dat": "animation/chameleon.dat",
+   "extracted_assets/animation/chameleon.png": "animation/chameleon.png",
+   "extracted_assets/animation/clown.dat": "animation/clown.dat",
+   "extracted_assets/animation/clown.png": "animation/clown.png",
+   "extracted_assets/animation/conveyor_2.dat": "animation/conveyor_2.dat",
+   "extracted_assets/animation/conveyor_2.png": "animation/conveyor_2.png",
+   "extracted_assets/animation/conveyor_3.dat": "animation/conveyor_3.dat",
+   "extracted_assets/animation/conveyor_3.png": "animation/conveyor_3.png",
+   "extracted_assets/animation/crab.dat": "animation/crab.dat",
+   "extracted_assets/animation/crab.png": "animation/crab.png",
+   "extracted_assets/animation/cursor_jia.dat": "animation/cursor_jia.dat",
+   "extracted_assets/animation/cursor_jia.png": "animation/cursor_jia.png",
+   "extracted_assets/animation/destroy_effect.dat": "animation/destroy_effect.dat",
+   "extracted_assets/animation/destroy_effect.png": "animation/destroy_effect.png",
+   "extracted_assets/animation/dgfa_bullet.dat": "animation/dgfa_bullet.dat",
+   "extracted_assets/animation/dgfa_bullet.png": "animation/dgfa_bullet.png",
+   "extracted_assets/animation/dgfn_bullet.dat": "animation/dgfn_bullet.dat",
+   "extracted_assets/animation/dgfn_bullet.png": "animation/dgfn_bullet.png",
+   "extracted_assets/animation/door.dat": "animation/door.dat",
+   "extracted_assets/animation/door.png": "animation/door.png",
+   "extracted_assets/animation/effect.dat": "animation/effect.dat",
+   "extracted_assets/animation/effect.png": "animation/effect.png",
+   "extracted_assets/animation/ending_bird.dat": "animation/ending_bird.dat",
+   "extracted_assets/animation/ending_bird.png": "animation/ending_bird.png",
+   "extracted_assets/animation/ending_cloud.dat": "animation/ending_cloud.dat",
+   "extracted_assets/animation/ending_cloud.png": "animation/ending_cloud.png",
+   "extracted_assets/animation/ending_plane.dat": "animation/ending_plane.dat",
+   "extracted_assets/animation/ending_plane.png": "animation/ending_plane.png",
+   "extracted_assets/animation/fall_flush.dat": "animation/fall_flush.dat",
+   "extracted_assets/animation/fall_flush.png": "animation/fall_flush.png",
+   "extracted_assets/animation/flip.dat": "animation/flip.dat",
+   "extracted_assets/animation/flip.png": "animation/flip.png",
+   "extracted_assets/animation/frog.dat": "animation/frog.dat",
+   "extracted_assets/animation/frog.png": "animation/frog.png",
+   "extracted_assets/animation/g_baria.dat": "animation/g_baria.dat",
+   "extracted_assets/animation/g_baria.png": "animation/g_baria.png",
+   "extracted_assets/animation/iwa_patch.dat": "animation/iwa_patch.dat",
+   "extracted_assets/animation/iwa_patch.png": "animation/iwa_patch.png",
+   "extracted_assets/animation/ladybug.dat": "animation/ladybug.dat",
+   "extracted_assets/animation/ladybug.png": "animation/ladybug.png",
+   "extracted_assets/animation/light_font.dat": "animation/light_font.dat",
+   "extracted_assets/animation/light_font_0.png": "animation/light_font_0.png",
+   "extracted_assets/animation/light_font_1.png": "animation/light_font_1.png",
+   "extracted_assets/animation/light_font_2.png": "animation/light_font_2.png",
+   "extracted_assets/animation/light_font_3.png": "animation/light_font_3.png",
+   "extracted_assets/animation/light_font_4.png": "animation/light_font_4.png",
+   "extracted_assets/animation/light_font_5.png": "animation/light_font_5.png",
+   "extracted_assets/animation/light_font_6.png": "animation/light_font_6.png",
+   "extracted_assets/animation/light_font_7.png": "animation/light_font_7.png",
+   "extracted_assets/animation/lizard.dat": "animation/lizard.dat",
+   "extracted_assets/animation/lizard.png": "animation/lizard.png",
+   "extracted_assets/animation/lizard_bullet.dat": "animation/lizard_bullet.dat",
+   "extracted_assets/animation/lizard_bullet.png": "animation/lizard_bullet.png",
+   "extracted_assets/animation/magma.dat": "animation/magma.dat",
+   "extracted_assets/animation/magma.png": "animation/magma.png",
+   "extracted_assets/animation/magma_bg.dat": "animation/magma_bg.dat",
+   "extracted_assets/animation/magma_bg.png": "animation/magma_bg.png",
+   "extracted_assets/animation/menu_bg_act.dat": "animation/menu_bg_act.dat",
+   "extracted_assets/animation/menu_bg_act.png": "animation/menu_bg_act.png",
+   "extracted_assets/animation/missile.dat": "animation/missile.dat",
+   "extracted_assets/animation/missile.png": "animation/missile.png",
+   "extracted_assets/animation/mole.dat": "animation/mole.dat",
+   "extracted_assets/animation/mole.png": "animation/mole.png",
+   "extracted_assets/animation/monkey.dat": "animation/monkey.dat",
+   "extracted_assets/animation/monkey.png": "animation/monkey.png",
+   "extracted_assets/animation/monkey_bullet.dat": "animation/monkey_bullet.dat",
+   "extracted_assets/animation/monkey_bullet.png": "animation/monkey_bullet.png",
+   "extracted_assets/animation/motor.dat": "animation/motor.dat",
+   "extracted_assets/animation/motor.png": "animation/motor.png",
+   "extracted_assets/animation/muteki.dat": "animation/muteki.dat",
+   "extracted_assets/animation/muteki.png": "animation/muteki.png",
+   "extracted_assets/animation/parts.dat": "animation/parts.dat",
+   "extracted_assets/animation/parts.png": "animation/parts.png",
+   "extracted_assets/animation/pipe_in.dat": "animation/pipe_in.dat",
+   "extracted_assets/animation/pipe_in.png": "animation/pipe_in.png",
+   "extracted_assets/animation/poal_1.dat": "animation/poal_1.dat",
+   "extracted_assets/animation/poal_1.png": "animation/poal_1.png",
+   "extracted_assets/animation/poal_3.dat": "animation/poal_3.dat",
+   "extracted_assets/animation/poal_3.png": "animation/poal_3.png",
+   "extracted_assets/animation/pod_boat.dat": "animation/pod_boat.dat",
+   "extracted_assets/animation/pod_boat.png": "animation/pod_boat.png",
+   "extracted_assets/animation/pod_face.dat": "animation/pod_face.dat",
+   "extracted_assets/animation/pod_face.png": "animation/pod_face.png",
+   "extracted_assets/animation/rabbit_fish.dat": "animation/rabbit_fish.dat",
+   "extracted_assets/animation/rabbit_fish.png": "animation/rabbit_fish.png",
+   "extracted_assets/animation/rail_flipper.dat": "animation/rail_flipper.dat",
+   "extracted_assets/animation/rail_flipper.png": "animation/rail_flipper.png",
+   "extracted_assets/animation/ring.dat": "animation/ring.dat",
+   "extracted_assets/animation/ring.png": "animation/ring.png",
+   "extracted_assets/animation/roll_island.dat": "animation/roll_island.dat",
+   "extracted_assets/animation/roll_island.png": "animation/roll_island.png",
+   "extracted_assets/animation/sand_01.dat": "animation/sand_01.dat",
+   "extracted_assets/animation/sand_01.png": "animation/sand_01.png",
+   "extracted_assets/animation/sand_03.dat": "animation/sand_03.dat",
+   "extracted_assets/animation/sand_03.png": "animation/sand_03.png",
+   "extracted_assets/animation/sand_04.dat": "animation/sand_04.dat",
+   "extracted_assets/animation/sand_04.png": "animation/sand_04.png",
+   "extracted_assets/animation/sand_06.dat": "animation/sand_06.dat",
+   "extracted_assets/animation/sand_06.png": "animation/sand_06.png",
+   "extracted_assets/animation/se_bane_kiro.dat": "animation/se_bane_kiro.dat",
+   "extracted_assets/animation/se_bane_kiro.png": "animation/se_bane_kiro.png",
+   "extracted_assets/animation/se_hari.dat": "animation/se_hari.dat",
+   "extracted_assets/animation/se_hari.png": "animation/se_hari.png",
+   "extracted_assets/animation/se_marker.dat": "animation/se_marker.dat",
+   "extracted_assets/animation/se_marker.png": "animation/se_marker.png",
+   "extracted_assets/animation/se_toramporin_1.dat": "animation/se_toramporin_1.dat",
+   "extracted_assets/animation/se_toramporin_1.png": "animation/se_toramporin_1.png",
+   "extracted_assets/animation/se_toramporin_2.dat": "animation/se_toramporin_2.dat",
+   "extracted_assets/animation/se_toramporin_2.png": "animation/se_toramporin_2.png",
+   "extracted_assets/animation/sonic_look.dat": "animation/sonic_look.dat",
+   "extracted_assets/animation/sonic_look.png": "animation/sonic_look.png",
+   "extracted_assets/animation/sonic_test.dat": "animation/sonic_test.dat",
+   "extracted_assets/animation/sonic_test.png": "animation/sonic_test.png",
+   "extracted_assets/animation/spring_00.dat": "animation/spring_00.dat",
+   "extracted_assets/animation/spring_00.png": "animation/spring_00.png",
+   "extracted_assets/animation/spring_01.dat": "animation/spring_01.dat",
+   "extracted_assets/animation/spring_01.png": "animation/spring_01.png",
+   "extracted_assets/animation/spring_02.dat": "animation/spring_02.dat",
+   "extracted_assets/animation/spring_02.png": "animation/spring_02.png",
+   "extracted_assets/animation/spring_03.dat": "animation/spring_03.dat",
+   "extracted_assets/animation/spring_03.png": "animation/spring_03.png",
+   "extracted_assets/animation/spring_04.dat": "animation/spring_04.dat",
+   "extracted_assets/animation/spring_04.png": "animation/spring_04.png",
+   "extracted_assets/animation/spring_island.dat": "animation/spring_island.dat",
+   "extracted_assets/animation/spring_island.png": "animation/spring_island.png",
+   "extracted_assets/animation/steam.dat": "animation/steam.dat",
+   "extracted_assets/animation/steam.png": "animation/steam.png",
+   "extracted_assets/animation/stone_ball.dat": "animation/stone_ball.dat",
+   "extracted_assets/animation/stone_ball.png": "animation/stone_ball.png",
+   "extracted_assets/animation/terminal.dat": "animation/terminal.dat",
+   "extracted_assets/animation/terminal.png": "animation/terminal.png",
+   "extracted_assets/animation/torch_fire.dat": "animation/torch_fire.dat",
+   "extracted_assets/animation/torch_fire.png": "animation/torch_fire.png",
+   "extracted_assets/animation/tutorial_icon.dat": "animation/tutorial_icon.dat",
+   "extracted_assets/animation/tutorial_icon.png": "animation/tutorial_icon.png",
+   "extracted_assets/animation/water_fall.dat": "animation/water_fall.dat",
+   "extracted_assets/animation/water_fall.png": "animation/water_fall.png",
+   "extracted_assets/animation/water_fall_01.dat": "animation/water_fall_01.dat",
+   "extracted_assets/animation/water_fall_01.png": "animation/water_fall_01.png",
+   "extracted_assets/animation/water_fall_02.dat": "animation/water_fall_02.dat",
+   "extracted_assets/animation/water_fall_02.png": "animation/water_fall_02.png",
+   "extracted_assets/animation/water_fall_03.dat": "animation/water_fall_03.dat",
+   "extracted_assets/animation/water_fall_03.png": "animation/water_fall_03.png",
+   "extracted_assets/animation/water_fall_5.png": "animation/water_fall_5.png",
+   "extracted_assets/animation/water_flush.dat": "animation/water_flush.dat",
+   "extracted_assets/animation/water_flush.png": "animation/water_flush.png",
+   "extracted_assets/animation/water_flush_5.png": "animation/water_flush_5.png",
+   "extracted_assets/animation/wind_parts.dat": "animation/wind_parts.dat",
+   "extracted_assets/animation/wind_parts.png": "animation/wind_parts.png",
+   "extracted_assets/gimmick/arm.png": "gimmick/arm.png",
+   "extracted_assets/gimmick/arm_bar.png": "gimmick/arm_bar.png",
+   "extracted_assets/gimmick/ball_hobin.png": "gimmick/ball_hobin.png",
+   "extracted_assets/gimmick/bar.png": "gimmick/bar.png",
+   "extracted_assets/gimmick/barCorner.png": "gimmick/barCorner.png",
+   "extracted_assets/gimmick/breakWall_3.png": "gimmick/breakWall_3.png",
+   "extracted_assets/gimmick/breakWall_5.png": "gimmick/breakWall_5.png",
+   "extracted_assets/gimmick/break_platform_1.png": "gimmick/break_platform_1.png",
+   "extracted_assets/gimmick/break_platform_2.png": "gimmick/break_platform_2.png",
+   "extracted_assets/gimmick/cage.png": "gimmick/cage.png",
+   "extracted_assets/gimmick/cage_button.png": "gimmick/cage_button.png",
+   "extracted_assets/gimmick/cage_door.png": "gimmick/cage_door.png",
+   "extracted_assets/gimmick/caper_block_1.png": "gimmick/caper_block_1.png",
+   "extracted_assets/gimmick/caper_block_2.png": "gimmick/caper_block_2.png",
+   "extracted_assets/gimmick/caper_block_5.png": "gimmick/caper_block_5.png",
+   "extracted_assets/gimmick/deka_platform_3.png": "gimmick/deka_platform_3.png",
+   "extracted_assets/gimmick/deka_platform_5.png": "gimmick/deka_platform_5.png",
+   "extracted_assets/gimmick/deka_platform_5_2.png": "gimmick/deka_platform_5_2.png",
+   "extracted_assets/gimmick/down_island.png": "gimmick/down_island.png",
+   "extracted_assets/gimmick/freefall_bar.png": "gimmick/freefall_bar.png",
+   "extracted_assets/gimmick/freefall_platform.png": "gimmick/freefall_platform.png",
+   "extracted_assets/gimmick/hari_island_down_5.png": "gimmick/hari_island_down_5.png",
+   "extracted_assets/gimmick/hari_island_up_3.png": "gimmick/hari_island_up_3.png",
+   "extracted_assets/gimmick/hari_island_up_5.png": "gimmick/hari_island_up_5.png",
+   "extracted_assets/gimmick/hex_hobin.png": "gimmick/hex_hobin.png",
+   "extracted_assets/gimmick/hook.png": "gimmick/hook.png",
+   "extracted_assets/gimmick/iron_ball.png": "gimmick/iron_ball.png",
+   "extracted_assets/gimmick/part_1_2.png": "gimmick/part_1_2.png",
+   "extracted_assets/gimmick/platform1.png": "gimmick/platform1.png",
+   "extracted_assets/gimmick/platform2.png": "gimmick/platform2.png",
+   "extracted_assets/gimmick/platform3.png": "gimmick/platform3.png",
+   "extracted_assets/gimmick/platform5.png": "gimmick/platform5.png",
+   "extracted_assets/gimmick/shatter.png": "gimmick/shatter.png",
+   "extracted_assets/gimmick/ship.png": "gimmick/ship.png",
+   "extracted_assets/gimmick/ship_base.png": "gimmick/ship_base.png",
+   "extracted_assets/gimmick/ship_ring.png": "gimmick/ship_ring.png",
+   "extracted_assets/gimmick/spring_platform.png": "gimmick/spring_platform.png",
+   "extracted_assets/gimmick/steam_platform.png": "gimmick/steam_platform.png",
+   "extracted_assets/gimmick/stone.png": "gimmick/stone.png",
+   "extracted_assets/gimmick/subeyuka_5.png": "gimmick/subeyuka_5.png",
+   "extracted_assets/gimmick/teacup_3.png": "gimmick/teacup_3.png",
+   "extracted_assets/gimmick/teacup_5.png": "gimmick/teacup_5.png",
+   "extracted_assets/gimmick/up_arm.png": "gimmick/up_arm.png",
+   "extracted_assets/item/item_box.png": "item/item_box.png",
+   "extracted_assets/item/item_content.png": "item/item_content.png",
+   "extracted_assets/map/1_1.ci": "map/1_1.ci",
+   "extracted_assets/map/1_1.co": "map/1_1.co",
+   "extracted_assets/map/1_1.en": "map/1_1.en",
+   "extracted_assets/map/1_1.gi": "map/1_1.gi",
+   "extracted_assets/map/1_1.it": "map/1_1.it",
+   "extracted_assets/map/1_1.pm": "map/1_1.pm",
+   "extracted_assets/map/1_1.ri": "map/1_1.ri",
+   "extracted_assets/map/1_2.ci": "map/1_2.ci",
+   "extracted_assets/map/1_2.co": "map/1_2.co",
+   "extracted_assets/map/1_2.en": "map/1_2.en",
+   "extracted_assets/map/1_2.gi": "map/1_2.gi",
+   "extracted_assets/map/1_2.it": "map/1_2.it",
+   "extracted_assets/map/1_2.pm": "map/1_2.pm",
+   "extracted_assets/map/1_2.ri": "map/1_2.ri",
+   "extracted_assets/map/2_1.ci": "map/2_1.ci",
+   "extracted_assets/map/2_1.co": "map/2_2.co",
+   "extracted_assets/map/2_1.en": "map/2_1.en",
+   "extracted_assets/map/2_1.gi": "map/2_1.gi",
+   "extracted_assets/map/2_1.it": "map/2_1.it",
+   "extracted_assets/map/2_1.pm": "map/2_1.pm",
+   "extracted_assets/map/2_1.ri": "map/2_1.ri",
+   "extracted_assets/map/2_2.ci": "map/2_2.ci",
+   "extracted_assets/map/2_2.co": "map/2_2.co",
+   "extracted_assets/map/2_2.en": "map/2_2.en",
+   "extracted_assets/map/2_2.gi": "map/2_2.gi",
+   "extracted_assets/map/2_2.it": "map/2_2.it",
+   "extracted_assets/map/2_2.pm": "map/2_2.pm",
+   "extracted_assets/map/2_2.ri": "map/2_2.ri",
+   "extracted_assets/map/3_1.ci": "map/3_1.ci",
+   "extracted_assets/map/3_1.co": "map/3_1.co",
+   "extracted_assets/map/3_1.en": "map/3_1.en",
+   "extracted_assets/map/3_1.gi": "map/3_1.gi",
+   "extracted_assets/map/3_1.it": "map/3_1.it",
+   "extracted_assets/map/3_1.pm": "map/3_1.pm",
+   "extracted_assets/map/3_1.ri": "map/3_1.ri",
+   "extracted_assets/map/3_2.ci": "map/3_2.ci",
+   "extracted_assets/map/3_2.co": "map/3_2.co",
+   "extracted_assets/map/3_2.en": "map/3_2.en",
+   "extracted_assets/map/3_2.gi": "map/3_2.gi",
+   "extracted_assets/map/3_2.it": "map/3_2.it",
+   "extracted_assets/map/3_2.pm": "map/3_2.pm",
+   "extracted_assets/map/3_2.ri": "map/3_2.ri",
+   "extracted_assets/map/5_1.ci": "map/5_1.ci",
+   "extracted_assets/map/5_1.co": "map/5_1.co",
+   "extracted_assets/map/5_1.en": "map/5_1.en",
+   "extracted_assets/map/5_1.gi": "map/5_1.gi",
+   "extracted_assets/map/5_1.it": "map/5_1.it",
+   "extracted_assets/map/5_1.pm": "map/5_1.pm",
+   "extracted_assets/map/5_1.ri": "map/5_1.ri",
+   "extracted_assets/map/5_2.ci": "map/5_2.ci",
+   "extracted_assets/map/5_2.co": "map/5_2.co",
+   "extracted_assets/map/5_2.en": "map/5_2.en",
+   "extracted_assets/map/5_2.gi": "map/5_2.gi",
+   "extracted_assets/map/5_2.it": "map/5_2.it",
+   "extracted_assets/map/5_2.pm": "map/5_2.pm",
+   "extracted_assets/map/5_2.ri": "map/5_2.ri",
+   "extracted_assets/map/stage1_1.png": "map/stage1_1.png",
+   "extracted_assets/map/stage1_2.png": "map/stage1_2.png",
+   "extracted_assets/map/stage1_bg.png": "map/stage1_bg.png",
+   "extracted_assets/map/stage2_1.png": "map/stage2_1.png",
+   "extracted_assets/map/stage2_2.png": "map/stage2_2.png",
+   "extracted_assets/map/stage2_bg_0.png": "map/stage2_bg_0.png",
+   "extracted_assets/map/stage2_bg_1.png": "map/stage2_bg_1.png",
+   "extracted_assets/map/stage3_1.png": "map/stage3_1.png",
+   "extracted_assets/map/stage3_2.png": "map/stage3_2.png",
+   "extracted_assets/map/stage3_bg.png": "map/stage3_bg.png",
+   "extracted_assets/map/stage4_bg_0.png": "map/stage4_bg_0.png",
+   "extracted_assets/map/stage4_bg_1.png": "map/stage4_bg_1.png",
+   "extracted_assets/map/stage5_1.png": "map/stage5_1.png",
+   "extracted_assets/map/stage5_2.png": "map/stage5_2.png",
+   "extracted_assets/mid/bgm_02_title.mid": "mid/bgm_02_title.mid",
+   "extracted_assets/mid/bgm_04_zoneselect.mid": "mid/bgm_04_zoneselect.mid",
+   "extracted_assets/mid/bgm_12_st1_1.mid": "mid/bgm_12_st1_1.mid",
+   "extracted_assets/mid/bgm_12_st1_1_fast.mid": "mid/bgm_12_st1_1_fast.mid",
+   "extracted_assets/mid/bgm_14_st2_1.mid": "mid/bgm_14_st2_1.mid",
+   "extracted_assets/mid/bgm_14_st2_1_fast.mid": "mid/bgm_14_st2_1_fast.mid",
+   "extracted_assets/mid/bgm_16_st3_1.mid": "mid/bgm_16_st3_1.mid",
+   "extracted_assets/mid/bgm_16_st3_1_fast.mid": "mid/bgm_16_st3_1_fast.mid",
+   "extracted_assets/mid/bgm_20_st5_1.mid": "mid/bgm_20_st5_1.mid",
+   "extracted_assets/mid/bgm_20_st5_1_fast.mid": "mid/bgm_20_st5_1_fast.mid",
+   "extracted_assets/mid/bgm_29_boss1.mid": "mid/bgm_29_boss1.mid",
+   "extracted_assets/mid/bgm_29_boss1_fast.mid": "mid/bgm_29_boss1_fast.mid",
+   "extracted_assets/mid/bgm_305_NewRecord.mid": "mid/bgm_305_NewRecord.mid",
+   "extracted_assets/mid/bgm_306_TimeAttackGoal.mid": "mid/bgm_306_TimeAttackGoal.mid",
+   "extracted_assets/mid/bgm_307_1up.mid": "mid/bgm_307_1up.mid",
+   "extracted_assets/mid/bgm_33_clear1.mid": "mid/bgm_33_clear1.mid",
+   "extracted_assets/mid/bgm_37_gameover.mid": "mid/bgm_37_gameover.mid",
+   "extracted_assets/mid/m_invincible.mid": "mid/m_invincible.mid",
+   "extracted_assets/se/se_109.wav": "se/se_109.wav",
+   "extracted_assets/se/se_110.wav": "se/se_110.wav",
+   "extracted_assets/se/se_111.wav": "se/se_111.wav",
+   "extracted_assets/se/se_112.wav": "se/se_112.wav",
+   "extracted_assets/se/se_113.wav": "se/se_113.wav",
+   "extracted_assets/se/se_115.wav": "se/se_115.wav",
+   "extracted_assets/se/se_116.wav": "se/se_116.wav",
+   "extracted_assets/se/se_117.wav": "se/se_117.wav",
+   "extracted_assets/se/se_118.wav": "se/se_118.wav",
+   "extracted_assets/se/se_135.wav": "se/se_135.wav",
+   "extracted_assets/se/se_138.wav": "se/se_138.wav",
+   "extracted_assets/se/se_141.wav": "se/se_141.wav",
+   "extracted_assets/se/se_143.wav": "se/se_143.wav",
+   "extracted_assets/se/se_148.wav": "se/se_148.wav",
+   "extracted_assets/se/se_169.wav": "se/se_169.wav",
+   "extracted_assets/se/se_172.wav": "se/se_172.wav",
+   "extracted_assets/standard/bbx.png": "standard/bbx.png",
+   "extracted_assets/standard/cp.png": "standard/cp.png",
+   "extracted_assets/title/copyright.png": "title/copyright.png",
+   "extracted_assets/title/gameloft_logo.png": "title/gameloft_logo.png",
+   "extracted_assets/title/loading.png": "title/loading.png",
+   "extracted_assets/title/menu_bg.png": "title/menu_bg.png",
+   "extracted_assets/title/new.png": "title/new.png",
+   "extracted_assets/title/softkey_skip.png": "title/softkey_skip.png",
+   "extracted_assets/title/title_bg.png": "title/title_bg.png",
+   "extracted_assets/title/title_copyright.png": "title/title_copyright.png",
+   "extracted_assets/title/title_frame.png": "title/title_frame.png",
+   "extracted_assets/title/title_logo.png": "title/title_logo.png",
+   "extracted_assets/title/title_sonic.dat": "title/title_sonic.dat",
+   "extracted_assets/title/title_sonic.png": "title/title_sonic.png",
+   "extracted_assets/title/title_sonic_big.png": "title/title_sonic_big.png",
+   "extracted_assets/title/title_sonic_patch.png": "title/title_sonic_patch.png",
+   "extracted_assets/title/volume_pane.png": "title/volume_pane.png",
+   "extracted_assets/tuch/touch_panel.dat": "tuch/touch_panel.dat",
+   "extracted_assets/tuch/touch_panel.png": "tuch/touch_panel.png"
+  },
+  "texts": [
+   {
+    "source": "help",
+    "targets": [
+     "extracted_assets/help"
+    ],
+    "ops": [
+     [
+      0,
+      23
+     ],
+     "LEFT OR RIGHT",
+     [
+      31,
+      7
+     ],
+     "SPACE OR UP",
+     [
+      63,
+      8
+     ],
+     "DOWN",
+     [
+      74,
+      21
+     ],
+     "PRESS UP IN",
+     [
+      132,
+      5
+     ],
+     "AIR|",
+     [
+      175,
+      4
+     ],
+     ": DOWN",
+     [
+      274,
+      7
+     ],
+     "MOV",
+     [
+      288,
+      3
+     ],
+     [
+      303,
+      12
+     ],
+     "PRESS LEFT OR RIGHT",
+     [
+      327,
+      3
+     ],
+     "ICE",
+     [
+      337,
+      19
+     ],
+     "ESC|",
+     [
+      356,
+      6
+     ],
+     "MENU: UP AND DOWN TO MOVE, ENTER TO SELECT, ESC TO RETURN.",
+     [
+      366,
+      1949
+     ]
+    ]
+   },
+   {
+    "source": "tips",
+    "targets": [
+     "extracted_assets/tips"
+    ],
+    "ops": [
+     [
+      0,
+      187
+     ],
+     "PRESS LEFT",
+     [
+      194,
+      4
+     ],
+     "RIGHT",
+     [
+      201,
+      47
+     ],
+     "PRESS DOWN WHILE MOVING",
+     [
+      262,
+      49
+     ],
+     "PRESS UP",
+     [
+      318,
+      4
+     ],
+     "DOWN",
+     [
+      325,
+      89
+     ],
+     "PRESS DOWN WHILE MOVING",
+     [
+      429,
+      26
+     ],
+     "PRESS DOWN WHILE MOVING",
+     [
+      469,
+      44
+     ],
+     "DOWN WHILE MOVING",
+     [
+      523,
+      265
+     ],
+     "PRESS UP",
+     [
+      795,
+      16
+     ],
+     "PRESS DOWN",
+     [
+      818,
+      357
+     ]
+    ]
+   }
+  ]
+ },
+ "cricket": {
+  "file": "Sonic Cricket-2.jar",
+  "sha256": "ec80b4e0f744095c1b3ffaf241567fe556523fd02a21a6a5273d0b26390568f4",
+  "entries": {
+   "extracted_assets/icon.png": "icon.png",
+   "extracted_assets/RP1.rp": "RP1.rp",
+   "extracted_assets/RP10.rp": "RP10.rp",
+   "extracted_assets/RP11.rp": "RP11.rp",
+   "extracted_assets/RP13.rp": "RP13.rp",
+   "extracted_assets/RP14.rp": "RP14.rp",
+   "extracted_assets/RP15.rp": "RP15.rp",
+   "extracted_assets/RP18.rp": "RP18.rp",
+   "extracted_assets/RP19.rp": "RP19.rp",
+   "extracted_assets/RP2.rp": "RP2.rp",
+   "extracted_assets/RP22.rp": "RP22.rp",
+   "extracted_assets/RP24.rp": "RP24.rp",
+   "extracted_assets/RP25.rp": "RP25.rp",
+   "extracted_assets/RP26.rp": "RP26.rp",
+   "extracted_assets/RP27.rp": "RP27.rp",
+   "extracted_assets/RP28.rp": "RP28.rp",
+   "extracted_assets/RP29.rp": "RP29.rp",
+   "extracted_assets/RP3.rp": "RP3.rp",
+   "extracted_assets/RP30.rp": "RP30.rp",
+   "extracted_assets/RP31.rp": "RP31.rp",
+   "extracted_assets/RP32.rp": "RP32.rp",
+   "extracted_assets/RP4.rp": "RP4.rp",
+   "extracted_assets/RP5.rp": "RP5.rp",
+   "extracted_assets/RP6.rp": "RP6.rp",
+   "extracted_assets/RP8.rp": "RP8.rp",
+   "extracted_assets/RP9.rp": "RP9.rp"
+  },
+  "texts": [
+   {
+    "source": "RP21.rp",
+    "targets": [
+     "input-labels.bin",
+     "extracted_assets/RP21.rp"
+    ],
+    "ops": [
+     [
+      0,
+      4
+     ],
+     "$",
+     [
+      5,
+      4
+     ],
+     "$",
+     [
+      10,
+      480
+     ],
+     "\u0085",
+     [
+      491,
+      683
+     ],
+     "Space",
+     [
+      1175,
+      70
+     ],
+     "X",
+     [
+      1246,
+      94
+     ],
+     "Space",
+     [
+      1341,
+      80
+     ],
+     "X",
+     [
+      1422,
+      31
+     ],
+     "Space",
+     [
+      1463,
+      199
+     ],
+     "Space",
+     [
+      1663,
+      56
+     ],
+     "Left/Right",
+     [
+      1722,
+      31
+     ],
+     "Arrows",
+     [
+      1760,
+      31
+     ],
+     "Space",
+     [
+      1796,
+      34
+     ],
+     "Space",
+     [
+      1831,
+      23
+     ],
+     "Space",
+     [
+      1855,
+      2068
+     ],
+     "\u0015",
+     [
+      3924,
+      6
+     ],
+     "Space",
+     [
+      3937,
+      20
+     ],
+     "X",
+     [
+      3958,
+      17
+     ],
+     "\u0016",
+     [
+      3976,
+      6
+     ],
+     "Space",
+     [
+      3989,
+      12
+     ],
+     "\u0013",
+     [
+      4002,
+      6
+     ],
+     "Space",
+     [
+      4015,
+      33
+     ],
+     "\u0016",
+     [
+      4049,
+      6
+     ],
+     "Space",
+     [
+      4062,
+      12
+     ],
+     "\u0014",
+     [
+      4075,
+      6
+     ],
+     "Space",
+     [
+      4088,
+      10
+     ],
+     "\u0016",
+     [
+      4099,
+      6
+     ],
+     "Space",
+     [
+      4106,
+      12
+     ],
+     "\u0015",
+     [
+      4119,
+      6
+     ],
+     "Space",
+     [
+      4126,
+      11
+     ],
+     "\u0015",
+     [
+      4138,
+      6
+     ],
+     "Space",
+     [
+      4145,
+      2951
+     ],
+     "F",
+     [
+      7097,
+      22
+     ],
+     "(",
+     [
+      7120,
+      21
+     ],
+     "F",
+     [
+      7142,
+      12
+     ],
+     "Space.\u0000\u001d",
+     [
+      7164,
+      6
+     ],
+     "Space",
+     [
+      7172,
+      18
+     ]
+    ]
+   }
+  ]
+ },
+ "olympic": {
+  "file": "sonic_at_the_olympic_games.jar",
+  "sha256": "5fee3ca1035194fbfde28346a87f6dd90f439166a177d82a74344379081f954e",
+  "entries": {
+   "extracted_assets/2.lng": "2.lng",
+   "extracted_assets/3.lng": "3.lng",
+   "extracted_assets/4.lng": "4.lng",
+   "extracted_assets/5.lng": "5.lng",
+   "extracted_assets/7.lng": "7.lng",
+   "extracted_assets/Accelerator.png": "Accelerator.png",
+   "extracted_assets/ActionSpots_Ground.png": "ActionSpots_Ground.png",
+   "extracted_assets/Adboard.png": "Adboard.png",
+   "extracted_assets/Amy_Fall.png": "Amy_Fall.png",
+   "extracted_assets/Amy_Javelin.png": "Amy_Javelin.png",
+   "extracted_assets/Amy_Landing.png": "Amy_Landing.png",
+   "extracted_assets/Amy_Run.png": "Amy_Run.png",
+   "extracted_assets/Amy_Run_Rotations.png": "Amy_Run_Rotations.png",
+   "extracted_assets/Amy_Spin_Rotations.png": "Amy_Spin_Rotations.png",
+   "extracted_assets/Amy_Starting.png": "Amy_Starting.png",
+   "extracted_assets/Amy_Stationary.png": "Amy_Stationary.png",
+   "extracted_assets/arrows.png": "arrows.png",
+   "extracted_assets/button.png": "button.png",
+   "extracted_assets/c.png": "c.png",
+   "extracted_assets/Characters.png": "Characters.png",
+   "extracted_assets/Characters_demo.png": "Characters_demo.png",
+   "extracted_assets/Cloud.png": "Cloud.png",
+   "extracted_assets/Cursor.png": "Cursor.png",
+   "extracted_assets/Dev.png": "Dev.png",
+   "extracted_assets/Discus_Grass.png": "Discus_Grass.png",
+   "extracted_assets/Discus_Pad.png": "Discus_Pad.png",
+   "extracted_assets/down.png": "down.png",
+   "extracted_assets/Eggman.png": "Eggman.png",
+   "extracted_assets/events.png": "events.png",
+   "extracted_assets/F1.fbd": "F1.fbd",
+   "extracted_assets/F1.png": "F1.png",
+   "extracted_assets/F2.fbd": "F2.fbd",
+   "extracted_assets/F2.png": "F2.png",
+   "extracted_assets/flag.png": "flag.png",
+   "extracted_assets/Grass_1.png": "Grass_1.png",
+   "extracted_assets/Grass_2.png": "Grass_2.png",
+   "extracted_assets/Grass_3.png": "Grass_3.png",
+   "extracted_assets/Ground_Sand.png": "Ground_Sand.png",
+   "extracted_assets/Ground_Track.png": "Ground_Track.png",
+   "extracted_assets/h.png": "h.png",
+   "extracted_assets/Hub.png": "Hub.png",
+   "extracted_assets/Hurdle_FootL.png": "Hurdle_FootL.png",
+   "extracted_assets/Hurdle_FootR.png": "Hurdle_FootR.png",
+   "extracted_assets/Hurdle_LegL.png": "Hurdle_LegL.png",
+   "extracted_assets/Hurdle_LegR.png": "Hurdle_LegR.png",
+   "extracted_assets/Hurdle_Top.png": "Hurdle_Top.png",
+   "extracted_assets/icon.png": "icon.png",
+   "extracted_assets/Icons.png": "Icons.png",
+   "extracted_assets/J1.png": "J1.png",
+   "extracted_assets/J2.png": "J2.png",
+   "extracted_assets/janim.bin": "janim.bin",
+   "extracted_assets/Javelin_Small.png": "Javelin_Small.png",
+   "extracted_assets/Knuckles_Fall.png": "Knuckles_Fall.png",
+   "extracted_assets/Knuckles_Javelin.png": "Knuckles_Javelin.png",
+   "extracted_assets/Knuckles_Landing.png": "Knuckles_Landing.png",
+   "extracted_assets/Knuckles_Run.png": "Knuckles_Run.png",
+   "extracted_assets/Knuckles_Run_Rotations.png": "Knuckles_Run_Rotations.png",
+   "extracted_assets/Knuckles_Spin_Rotations.png": "Knuckles_Spin_Rotations.png",
+   "extracted_assets/Knuckles_Starting.png": "Knuckles_Starting.png",
+   "extracted_assets/Knuckles_Stationary.png": "Knuckles_Stationary.png",
+   "extracted_assets/Logo.png": "Logo.png",
+   "extracted_assets/medals.png": "medals.png",
+   "extracted_assets/MenuBG.png": "MenuBG.png",
+   "extracted_assets/Pole.png": "Pole.png",
+   "extracted_assets/PopupDistance.png": "PopupDistance.png",
+   "extracted_assets/PowerBar.png": "PowerBar.png",
+   "extracted_assets/powerCircle.png": "powerCircle.png",
+   "extracted_assets/Pub.png": "Pub.png",
+   "extracted_assets/records.bin": "records.bin",
+   "extracted_assets/Ring.png": "Ring.png",
+   "extracted_assets/rings.bin": "rings.bin",
+   "extracted_assets/RingsCollected.png": "RingsCollected.png",
+   "extracted_assets/RunSpots_Ground.png": "RunSpots_Ground.png",
+   "extracted_assets/S1.png": "S1.png",
+   "extracted_assets/S2.png": "S2.png",
+   "extracted_assets/S2008.png": "S2008.png",
+   "extracted_assets/Saucer.png": "Saucer.png",
+   "extracted_assets/SaucerLanding.png": "SaucerLanding.png",
+   "extracted_assets/Saucer_Glow.png": "Saucer_Glow.png",
+   "extracted_assets/Saucer_Small.png": "Saucer_Small.png",
+   "extracted_assets/Shadow.png": "Shadow.png",
+   "extracted_assets/skills.bin": "skills.bin",
+   "extracted_assets/Smoke.png": "Smoke.png",
+   "extracted_assets/SND_1_2_3_GO.mid": "SND_POINT_TALLY.mid",
+   "extracted_assets/SND_DISC_SELECT_GREEN.mid": "SND_POINT_TALLY.mid",
+   "extracted_assets/SND_LAP_SIGNAL_FLASHES.mid": "SND_POINT_TALLY.mid",
+   "extracted_assets/SND_POINT_TALLY.mid": "SND_POINT_TALLY.mid",
+   "extracted_assets/SND_RING_COLLECTED.mid": "SND_RING_COLLECTED.mid",
+   "extracted_assets/SND_YOU_ADVANCE__WIN_MEDAL.mid": "SND_YOU_ADVANCE__WIN_MEDAL.mid",
+   "extracted_assets/SND_YOU_FAILED_TO_ADVANCE__FAILED_TO_MEDAL.mid": "SND_YOU_FAILED_TO_ADVANCE__FAILED_TO_MEDAL.mid",
+   "extracted_assets/Sonic_Fall.png": "Sonic_Fall.png",
+   "extracted_assets/Sonic_Javelin.png": "Sonic_Javelin.png",
+   "extracted_assets/Sonic_Landing.png": "Sonic_Landing.png",
+   "extracted_assets/Sonic_Run.png": "Sonic_Run.png",
+   "extracted_assets/Sonic_Run_Rotations.png": "Sonic_Run_Rotations.png",
+   "extracted_assets/Sonic_Spin_Rotations.png": "Sonic_Spin_Rotations.png",
+   "extracted_assets/Sonic_Starting.png": "Sonic_Starting.png",
+   "extracted_assets/Sonic_Stationary.png": "Sonic_Stationary.png",
+   "extracted_assets/Tails_Fall.png": "Tails_Fall.png",
+   "extracted_assets/Tails_Javelin.png": "Tails_Javelin.png",
+   "extracted_assets/Tails_Landing.png": "Tails_Landing.png",
+   "extracted_assets/Tails_Run.png": "Tails_Run.png",
+   "extracted_assets/Tails_Run_Rotations.png": "Tails_Run_Rotations.png",
+   "extracted_assets/Tails_Spin_Rotations.png": "Tails_Spin_Rotations.png",
+   "extracted_assets/Tails_Starting.png": "Tails_Starting.png",
+   "extracted_assets/Tails_Stationary.png": "Tails_Stationary.png",
+   "extracted_assets/Title.mid": "Title.mid",
+   "extracted_assets/Title.png": "Title.png",
+   "extracted_assets/Track_00.png": "Track_00.png",
+   "extracted_assets/Track_01.png": "Track_01.png",
+   "extracted_assets/Track_02.png": "Track_02.png",
+   "extracted_assets/Track_03.png": "Track_03.png",
+   "extracted_assets/Track_04.png": "Track_04.png",
+   "extracted_assets/Track_05.png": "Track_05.png",
+   "extracted_assets/Track_06.png": "Track_06.png",
+   "extracted_assets/Track_07.png": "Track_07.png",
+   "extracted_assets/Track_08.png": "Track_08.png",
+   "extracted_assets/Track_09.png": "Track_09.png",
+   "extracted_assets/Track_10.png": "Track_10.png",
+   "extracted_assets/Track_11.png": "Track_11.png",
+   "extracted_assets/Track_12.png": "Track_12.png",
+   "extracted_assets/Track_13.png": "Track_13.png",
+   "extracted_assets/Track_14.png": "Track_14.png",
+   "extracted_assets/Track_Start.png": "Track_Start.png",
+   "extracted_assets/trsect.bin": "trsect.bin",
+   "extracted_assets/up.png": "up.png",
+   "extracted_assets/v.png": "v.png",
+   "extracted_assets/Warning.png": "Warning.png"
+  },
+  "texts": [
+   {
+    "source": "1.lng",
+    "targets": [
+     "input-labels.bin",
+     "extracted_assets/1.lng"
+    ],
+    "ops": [
+     [
+      0,
+      664
+     ],
+     "\u0014",
+     [
+      665,
+      6
+     ],
+     "Space",
+     [
+      673,
+      10
+     ],
+     "\u0017",
+     [
+      684,
+      6
+     ],
+     "Space",
+     [
+      692,
+      381
+     ],
+     "\u00cc",
+     [
+      1074,
+      130
+     ],
+     "Space",
+     [
+      1210,
+      17
+     ],
+     "Space",
+     [
+      1229,
+      65
+     ],
+     "Space",
+     [
+      1296,
+      154
+     ],
+     [
+      1470,
+      80
+     ],
+     "E",
+     [
+      1551,
+      134
+     ],
+     "Space",
+     [
+      1691,
+      43
+     ],
+     "p",
+     [
+      1745,
+      186
+     ],
+     "Space",
+     [
+      1937,
+      41
+     ],
+     "Space",
+     [
+      1980,
+      162
+     ],
+     "\u0015",
+     [
+      2143,
+      146
+     ],
+     "Space",
+     [
+      2295,
+      42
+     ],
+     "Up",
+     [
+      2341,
+      83
+     ],
+     "\u00e1",
+     [
+      2425,
+      205
+     ],
+     "Space",
+     [
+      2636,
+      272
+     ],
+     "\u00c1",
+     [
+      2909,
+      30
+     ],
+     "Space",
+     [
+      2941,
+      59
+     ],
+     "Space",
+     [
+      3002,
+      121
+     ],
+     "Space",
+     [
+      3125,
+      131
+     ],
+     "Space",
+     [
+      3262,
+      1713
+     ]
+    ]
+   }
+  ]
+ },
+ "hopping2": {
+  "file": "ENGLISH_PATCH__Sonic_Hopping_2.jar",
+  "sha256": "9576165d8b99eb6e555412e9f14725cab21a2369c5dec616a88973bacc008376",
+  "entries": {
+   "160.gif": "160.gif",
+   "48.gif": "48.gif",
+   "96.gif": "96.gif",
+   "copy.gif": "copy.gif",
+   "logo.gif": "logo.gif",
+   "logo_2.gif": "logo_2.gif"
+  },
+  "companion": {
+   "extension": ".sp",
+   "sha256": "6a61a55042f8512235381270b6b3a1cde5af109f6a319e21a825305df8b39a31",
+   "target": "scratch.bin",
+   "skip": 64
+  }
+ },
+ "golfdx": {
+  "file": "Sonic_Golf_3D_DX.jar",
+  "sha256": "0dd795d58793ab153161ae03c7b546c86f2e58d9c9e0519a1a70270d5e9d1252",
+  "entries": {},
+  "alternate": "efe0a634bab9700fdd02da35300e921134b84e546f9e728a47baaff46d88405d"
+ }
+}
