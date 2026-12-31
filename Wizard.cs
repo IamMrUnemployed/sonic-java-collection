@@ -31,7 +31,7 @@ class Setup{
  DispatcherTimer timer=new DispatcherTimer();
  int current=-1;
  static BitmapSource Read(ZipArchive z,string n){
-  using(var src=z.GetEntry("assets/"+n).Open())using(var s=new MemoryStream()){src.CopyTo(s);s.Position=0;
+  using(var src=(z.GetEntry("assets/"+n)??z.GetEntry("assets/collection.ico")).Open())using(var s=new MemoryStream()){src.CopyTo(s);s.Position=0;
    var b=new BitmapImage();b.BeginInit();b.CacheOption=BitmapCacheOption.OnLoad;b.StreamSource=s;b.EndInit();b.Freeze();return b;
   }
  }

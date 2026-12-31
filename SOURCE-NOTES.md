@@ -33,7 +33,7 @@ Sonic Golf DX is a separate Windows adaptation written for this project; it only
 
 ## Importing
 
-The launcher checks each JAR and copies or converts what the game needs into its own folder. Sonic Hopping 2 also needs the `.sp` file that belongs to it; keep it next to the JAR. Sonic Jump 2 was only released in Portuguese and Spanish: its English text appears once Sonic Jump is imported too.
+The launcher checks each JAR and copies or converts what the game needs into its own folder. Sonic Hopping 2 also needs the `.sp` file that belongs to it; keep it next to the JAR. Sonic Jump 2 was only released in Portuguese and Spanish; its English text in `mods/jump2/lang.json` was written for this project.
 
 `runtime/stb_image.h` is public domain. SDL3 is under the zlib license (`licenses/SDL3.txt`).
 

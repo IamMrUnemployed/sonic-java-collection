@@ -97,12 +97,12 @@ def main():
         work = build/'work'/ident
         exe, host = out/game['exe'], Path('games', game['host'])
         icon = Path('assets', ident + '.ico')
-        res = []
-        if icon.exists():
-            work.mkdir(parents=True, exist_ok=True)
-            (work/'icon.rc').write_text(f'101 ICON "{icon.as_posix()}"\n')
-            res = [work/'icon.o']
-            run(['windres', '-i', work/'icon.rc', '-o', res[0]], work/'icon.log')
+        if not icon.exists():
+            icon = Path('assets/collection.ico')
+        work.mkdir(parents=True, exist_ok=True)
+        (work/'icon.rc').write_text(f'101 ICON "{icon.as_posix()}"\n')
+        res = [work/'icon.o']
+        run(['windres', '-i', work/'icon.rc', '-o', res[0]], work/'icon.log')
         libs = [sdl/'lib/libSDL3.dll.a', '-static', '-s', '-lwinmm', '-lgdi32', '-lole32', '-lgdiplus']
         if ident == 'golfdx':  # written for Windows from scratch; the JAR only supplies its data
             links.append(([*base, '-O2', *inc, host, *res, *libs, '-o', exe], work, exe))

@@ -108,279 +108,7 @@
    "extracted_assets/icon.png": "icon.png",
    "extracted_assets/map.bin": "map.bin",
    "extracted_assets/pt.dat": "pt.dat"
-  },
-  "texts": [
-   {
-    "source": "extracted_assets/lang.dat",
-    "targets": [
-     "mods/lang.dat",
-     "mods/pt.dat",
-     "mods/es.dat"
-    ],
-    "ops": [
-     [
-      0,
-      3
-     ],
-     "\u00ce\u0000\f",
-     [
-      6,
-      10
-     ],
-     " 2",
-     [
-      16,
-      218
-     ],
-     "\rPRESS ANY KEY\u0000",
-     [
-      234,
-      39
-     ],
-     "PRESS ACTION_KEY",
-     [
-      289,
-      355
-     ],
-     "\u0000\u00a7",
-     [
-      646,
-      12
-     ],
-     "\n\nUS",
-     [
-      669,
-      6
-     ],
-     "/",
-     [
-      680,
-      6
-     ],
-     [
-      697,
-      3
-     ],
-     "STEER",
-     [
-      704,
-      13
-     ],
-     [
-      723,
-      9
-     ],
-     "PRESS",
-     [
-      735,
-      3
-     ],
-     "TION_KEY",
-     [
-      789,
-      8
-     ],
-     "TOP",
-     [
-      801,
-      4
-     ],
-     "A",
-     [
-      815,
-      5
-     ],
-     [
-      821,
-      3
-     ],
-     [
-      879,
-      12
-     ],
-     [
-      892,
-      16
-     ],
-     "\n\nUSE",
-     [
-      924,
-      5
-     ],
-     "BACK BUTT",
-     [
-      953,
-      16
-     ],
-     "GAME.\u00004PRESS ",
-     [
-      969,
-      6
-     ],
-     "_",
-     [
-      1138,
-      3
-     ],
-     [
-      1206,
-      8
-     ],
-     "TOP",
-     [
-      1218,
-      4
-     ],
-     "A",
-     [
-      1232,
-      5
-     ],
-     [
-      1238,
-      3
-     ],
-     [
-      1296,
-      13
-     ],
-     ",US",
-     [
-      1318,
-      6
-     ],
-     "/",
-     [
-      1329,
-      6
-     ],
-     [
-      1346,
-      3
-     ],
-     "STEER",
-     [
-      1353,
-      13
-     ],
-     [
-      1372,
-      9
-     ],
-     "t",
-     [
-      1382,
-      11
-     ],
-     "2",
-     [
-      1393,
-      5
-     ],
-     "SION",
-     [
-      1398,
-      3
-     ],
-     [
-      1403,
-      10
-     ],
-     "\nREGIONAL LOCALIZATION BY TECTOY MOBILE\nENGLISH TEXT ADAPTED FOR THIS FAN PC PORT.",
-     [
-      1413,
-      7348
-     ],
-     [
-      8765,
-      20
-     ],
-     "\u000260\u0000\f",
-     [
-      8799,
-      4
-     ],
-     " VERSION\u0000\tPLAY",
-     [
-      8809,
-      6
-     ],
-     "\u0001 \u0000\u0011",
-     [
-      8864,
-      5
-     ],
-     "TECTOY",
-     [
-      8872,
-      425
-     ],
-     "\u0000\u00a7",
-     [
-      9299,
-      12
-     ],
-     [
-      9312,
-      10
-     ],
-     "/",
-     [
-      9327,
-      9
-     ],
-     "STEER",
-     [
-      9340,
-      13
-     ],
-     [
-      9359,
-      9
-     ],
-     "PRESS",
-     [
-      9371,
-      3
-     ],
-     "TION_KEY",
-     [
-      9425,
-      8
-     ],
-     "TOP",
-     [
-      9437,
-      4
-     ],
-     "A",
-     [
-      9451,
-      5
-     ],
-     [
-      9503,
-      3
-     ],
-     [
-      9516,
-      28
-     ],
-     "\n\nUSE",
-     [
-      9560,
-      5
-     ],
-     "BACK BUTTON",
-     [
-      9594,
-      14
-     ],
-     "GAME."
-    ],
-    "game": "jump"
-   }
-  ]
+  }
  },
  "runners": {
   "file": "sonic_runners_advent_256925.jar",
@@ -533,7 +261,8 @@
    "extracted_assets/99": "99",
    "extracted_assets/dataIGP": "dataIGP",
    "extracted_assets/dataIGPSprites": "dataIGPSprites",
-   "extracted_assets/icon.png": "icon.png"
+   "extracted_assets/icon.png": "icon.png",
+   "app.png": "icon.png"
   }
  },
  "allstars": {
@@ -565,7 +294,8 @@
    "extracted_assets/999": "999",
    "extracted_assets/dataIGP": "dataIGP",
    "extracted_assets/EN": "EN",
-   "extracted_assets/icon.png": "icon.png"
+   "extracted_assets/icon.png": "icon.png",
+   "app.png": "icon.png"
   }
  },
  "kart": {
@@ -1262,7 +992,8 @@
    "extracted_assets/title/title_sonic_patch.png": "title/title_sonic_patch.png",
    "extracted_assets/title/volume_pane.png": "title/volume_pane.png",
    "extracted_assets/tuch/touch_panel.dat": "tuch/touch_panel.dat",
-   "extracted_assets/tuch/touch_panel.png": "tuch/touch_panel.png"
+   "extracted_assets/tuch/touch_panel.png": "tuch/touch_panel.png",
+   "app.png": "icon.png"
   },
   "texts": [
    {
@@ -1429,7 +1160,8 @@
    "extracted_assets/RP5.rp": "RP5.rp",
    "extracted_assets/RP6.rp": "RP6.rp",
    "extracted_assets/RP8.rp": "RP8.rp",
-   "extracted_assets/RP9.rp": "RP9.rp"
+   "extracted_assets/RP9.rp": "RP9.rp",
+   "app.png": "icon.png"
   },
   "texts": [
    {
@@ -1904,7 +1636,8 @@
    "96.gif": "96.gif",
    "copy.gif": "copy.gif",
    "logo.gif": "logo.gif",
-   "logo_2.gif": "logo_2.gif"
+   "logo_2.gif": "logo_2.gif",
+   "app.png": "96.gif"
   },
   "companion": {
    "extension": ".sp",
@@ -1916,7 +1649,10 @@
  "golfdx": {
   "file": "Sonic_Golf_3D_DX.jar",
   "sha256": "0dd795d58793ab153161ae03c7b546c86f2e58d9c9e0519a1a70270d5e9d1252",
-  "entries": {},
+  "entries": {
+   "app.png": "160x160.gif",
+   "logo.png": "title_logo.gif"
+  },
   "alternate": "efe0a634bab9700fdd02da35300e921134b84e546f9e728a47baaff46d88405d"
  }
 }

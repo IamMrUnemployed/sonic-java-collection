@@ -1,0 +1,142 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "repo": "IamMrUnemployed/sonic-java-collection",
+  "name": "Sonic Java Collection",
+  "start": {
+    "program": [
+      "Sonic Java Collection.exe"
+    ],
+    "opens": "launcher"
+  },
+  "saves": [
+    "{install}/settings.ini"
+  ],
+  "games": [
+    {
+      "id": "unleashed",
+      "name": "Sonic Unleashed",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/unleashed/save"
+      ]
+    },
+    {
+      "id": "jump",
+      "name": "Sonic Jump",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/jump/save"
+      ]
+    },
+    {
+      "id": "jump2",
+      "name": "Sonic Jump 2",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/jump2/save"
+      ]
+    },
+    {
+      "id": "runners",
+      "name": "Sonic Runners Adventure",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/runners/save"
+      ]
+    },
+    {
+      "id": "allstars",
+      "name": "Sonic & All-Stars Racing",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/allstars/save"
+      ]
+    },
+    {
+      "id": "kart",
+      "name": "Sonic Racing Kart",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/kart/save"
+      ]
+    },
+    {
+      "id": "tennis",
+      "name": "Sonic Tennis",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/tennis/save"
+      ]
+    },
+    {
+      "id": "golf",
+      "name": "Sonic Golf",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/golf/save"
+      ]
+    },
+    {
+      "id": "hopping",
+      "name": "Sonic Hopping",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/hopping/save"
+      ]
+    },
+    {
+      "id": "shadow",
+      "name": "Shadow Shoot",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/shadow/save"
+      ]
+    },
+    {
+      "id": "advance",
+      "name": "Sonic Advance",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/advance/save"
+      ]
+    },
+    {
+      "id": "cricket",
+      "name": "Sonic Cricket",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/cricket/save"
+      ]
+    },
+    {
+      "id": "olympic",
+      "name": "Sonic at the Olympic Games",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/olympic/save"
+      ]
+    },
+    {
+      "id": "hopping2",
+      "name": "Sonic Hopping 2",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/hopping2/save"
+      ]
+    },
+    {
+      "id": "golfdx",
+      "name": "Sonic Golf 3D DX",
+      "opens": "launcher",
+      "saves": [
+        "{install}/games/golfdx/save"
+      ]
+    }
+  ],
+  "system": {
+    "windows": {
+      "version": "10"
+    }
+  }
+}

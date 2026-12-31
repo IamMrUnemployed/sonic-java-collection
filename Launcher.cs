@@ -62,7 +62,6 @@ public sealed class CollectionApp {
         public CompanionFile companion { get; set; }
     }
     public sealed class TextEdit {
-        public string game { get; set; }
         public string source { get; set; }
         public List<string> targets { get; set; }
         public object[] ops { get; set; }
@@ -135,14 +134,6 @@ public sealed class CollectionApp {
             File.WriteAllBytes(path,text);
         }
     }
-    // Jump 2 only shipped in Portuguese and Spanish; its English text comes from the player's own Sonic Jump.
-    void ShareTexts() {
-        foreach(Game g in games.Where(Installed))
-            foreach(TextEdit edit in (importSpecs[g.id].texts??new List<TextEdit>()).Where(t=>t.game!=null)) {
-                string source=Path.Combine(Root,"games",edit.game,edit.source);
-                if(File.Exists(source))WriteTexts(edit,File.ReadAllBytes(source),GamePath(g));
-            }
-    }
     static bool Matches(CompanionFile want,string path) {
         using(var file=File.OpenRead(path))return Sha256(file)==want.sha256;
     }
@@ -175,7 +166,7 @@ public sealed class CollectionApp {
                 using(var archive=new ZipArchive(file,ZipArchiveMode.Read,true)) {
                     if(g.id=="golfdx")GolfData(archive,stage);
                     GameData.Convert(g.id,archive,stage,Path.Combine(Root,"installers",g.id));
-                    foreach(TextEdit edit in (spec.texts??new List<TextEdit>()).Where(t=>t.game==null))
+                    foreach(TextEdit edit in spec.texts??new List<TextEdit>())
                         WriteTexts(edit,GameData.Read(archive,edit.source),stage);
                     foreach(var item in spec.entries) {
                         if(spec.texts!=null&&spec.texts.Any(t=>t.targets.Contains(item.Key)))continue;
@@ -211,8 +202,7 @@ public sealed class CollectionApp {
         importing=true;Find<Button>("Play").IsEnabled=false;
         try{
             InstallGame(g,dialog.FileName,FindCompanion(g,dialog.FileName));
-            ShareTexts();
-            RefreshSelection();SetStatus(g.id=="jump2"&&!File.Exists(Path.Combine(GamePath(g),"mods","lang.dat"))?"Ready to play. Import Sonic Jump too for English text.":"Ready to play.");
+            FillLibrary(Find<TextBox>("Search").Text);RefreshSelection();SetStatus("Ready to play.");
         }catch(Exception e){SetStatus(e.Message);}
         finally{importing=false;Find<Button>("Play").IsEnabled=child==null;}
     }
@@ -231,7 +221,8 @@ public sealed class CollectionApp {
 
     void LoadSettings() {
         settings.Clear();
-        string path=Path.Combine(Root,"settings.ini");
+        string path=Path.Combine(Root,"settings.ini"), defaults=Path.Combine(Root,"settings.default.ini");
+        if(!File.Exists(path)&&File.Exists(defaults)) File.Copy(defaults,path);
         if(File.Exists(path)) foreach(string line in File.ReadAllLines(path)) {
             int eq=line.IndexOf('=');
             if(eq>0) settings[line.Substring(0,eq)]=line.Substring(eq+1);
@@ -292,7 +283,7 @@ public sealed class CollectionApp {
     ImageSource Artwork(string id, bool logo) {
         string[] order={"allstars","golf","hopping","jump","jump2","kart","runners","shadow","tennis","unleashed"};
         int index=Array.IndexOf(order,id);
-        if(index<0)return Picture("assets/"+id+(logo?"-logo.png":"-hero.png"));
+        if(index<0)return Picture("assets/"+id+(logo?"-logo.png":"-hero.png"))??Picture("games/"+id+"/logo.png");
         string name="assets/"+(logo?"sheet":"hero")+(index<5?"0":"5")+".png";
         BitmapSource source;
         if(!sheets.TryGetValue(name,out source)){
@@ -324,7 +315,7 @@ public sealed class CollectionApp {
 {"unleashed","#357FE5"}, {"runners","#0C9F8C"}, {"jump","#3867DF"}, {"jump2","#9A4DCC"}, {"allstars","#CB492E"}, {"kart","#BC7419"}, {"tennis","#438C38"}, {"golf","#008584"}, {"hopping","#629127"}, {"golfdx","#00745A"},{"advance","#1263CE"},{"olympic","#E75418"},{"hopping2","#396F28"},{"cricket","#B32718"},{"shadow","#A63253"}};
     Color Accent(Game g) { return (Color)ColorConverter.ConvertFromString(colors[g.id]); }
     Image GameIcon(Game g,int size) {
-        return new Image{Source=Picture("assets/"+g.id+"-app.png"),Width=size,Height=size,Stretch=Stretch.Uniform};
+        return new Image{Source=Picture("assets/"+g.id+"-app.png")??Picture("games/"+g.id+"/app.png")??Picture("assets/collection.ico"),Width=size,Height=size,Stretch=Stretch.Uniform};
     }
     void GuideRow(Grid grid,string action,string key,string pad,bool heading=false) {
         int row=grid.RowDefinitions.Count;
@@ -423,7 +414,8 @@ public sealed class CollectionApp {
         shade.GradientStops.Add(new GradientStop(Color.FromArgb(8,ink.R,ink.G,ink.B),0.64));
         shade.GradientStops.Add(new GradientStop(Color.FromArgb(0,ink.R,ink.G,ink.B),1));
         Find<System.Windows.Shapes.Rectangle>("HeroShade").Fill=shade;
-        Find<ContentControl>("HeroIcon").Content=new Image{Source=Artwork(g.id,true),Height=119,MaxWidth=250,Stretch=Stretch.Uniform,HorizontalAlignment=HorizontalAlignment.Left};
+        ImageSource logo=Artwork(g.id,true);
+        Find<ContentControl>("HeroIcon").Content=logo==null?(object)new TextBlock{Text=g.title,FontSize=30,FontWeight=FontWeights.Bold,Foreground=Brushes.White}:new Image{Source=logo,Height=119,MaxWidth=250,Stretch=Stretch.Uniform,HorizontalAlignment=HorizontalAlignment.Left};
         DrawGuide(g);
         bool hasScreenshots=false;
         for(int i=1;i<=3;i++) {
