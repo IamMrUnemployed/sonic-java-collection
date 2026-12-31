@@ -1,0 +1,26 @@
+name: Attach release files
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/attach.yml']
+permissions:
+  contents: write
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      Z: Sonic-Java-Collection-Windows-x64.zip
+      S: Sonic-Java-Collection-Setup.exe
+    steps:
+      - run: |
+          set -eu
+          gh release download v1.0.0 -p 'part-*.bin'
+          cat part-[0-6].bin > "$Z"
+          cat part-head.bin "$Z" part-tail.bin > "$S"
+          echo "456a53037ee36c3c5c96dd07be1d7b687d966a2d0c4f0199d6b0d82ba1f509e8  $Z" | sha256sum -c
+          echo "c0222a61431eccef8a99369a33ca1a691b8da04d3bdb5e296fc1c23593172314  $S" | sha256sum -c
+          gh release upload v1.0.0 "$Z" "$S"
+          for f in part-*.bin; do gh release delete-asset v1.0.0 "$f" --yes; done
