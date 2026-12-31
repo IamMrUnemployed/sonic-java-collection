@@ -1,0 +1,261 @@
+{
+ "di.cpp": {
+  "sha256": "320801aea734068be9ce8971851ea04eb2ee067e8f03e380a508929c8909a4fc",
+  "edits": [
+   [
+    6219,
+    1,
+    [
+     "    extern bool pcPause(); if (!pcPause() && v1179 == v1180) goto bb_2506; else goto bb_2468;"
+    ]
+   ]
+  ]
+ },
+ "fp.cpp": {
+  "sha256": "e0d528879e937f083f097836ae938f4977ba78cf6a392e07dc32f964bbd428c4",
+  "edits": [
+   [
+    0,
+    0,
+    [
+     "#include <cstdio>",
+     "#include <cstdlib>"
+    ]
+   ],
+   [
+    420,
+    0,
+    [
+     "    if(getenv(\"TRACEKEYS\"))fprintf(stderr,\"PRESS %d\\n\",p0);"
+    ]
+   ]
+  ]
+ },
+ "ah.cpp": {
+  "sha256": "b040d23cfeadb910d716124721d8aa1193f3ce56b7c6f78540d8ad453a44c06b",
+  "edits": [
+   [
+    2310,
+    1,
+    [
+     "    return; v29 = 7;"
+    ]
+   ],
+   [
+    3345,
+    0,
+    [
+     "    extern int pcAnswer();int a=pcAnswer();if(a!=-2)return a;"
+    ]
+   ],
+   [
+    6089,
+    0,
+    [
+     " return;",
+     "    if(std::getenv(\"SJC_AUDIO_LOG\")){static int seen[128]={};if(p1>=0&&p1<128&&!seen[p1]++)fprintf(stderr,\"touch e %d %d %d\\n\",p1,p2,p3);}",
+     "    "
+    ]
+   ],
+   [
+    6158,
+    0,
+    [
+     " return;",
+     "    if(std::getenv(\"SJC_AUDIO_LOG\")){static int seen[128]={};if(p1>=0&&p1<128&&!seen[p1]++)fprintf(stderr,\"touch g %d %d %d\\n\",p1,p2,p3);}"
+    ]
+   ],
+   [
+    6227,
+    0,
+    [
+     "    {auto buttons=sjc_vector(j2me_get_static_jref(\"be.a:Ljava/util/Vector;\"));if((j2me_get_static_jint(\"es.Z:I\")==16||j2me_get_static_jint(\"es.Z:I\")==7)&&j2me_get_static_jint(\"di.a:B\")==0)return;}"
+    ]
+   ]
+  ]
+ },
+ "al.cpp": {
+  "sha256": "0e7d6d539691047c7c3d3f57b20b94ced31dbc382c1c485c72cb597be309d794",
+  "edits": [
+   [
+    0,
+    0,
+    [
+     "extern int BASE_H;"
+    ]
+   ],
+   [
+    316,
+    1,
+    [
+     "    v0 = BASE_H;"
+    ]
+   ],
+   [
+    458,
+    1,
+    [
+     "    v81 = BASE_H;"
+    ]
+   ],
+   [
+    483,
+    1,
+    [
+     "    v98 = BASE_H;"
+    ]
+   ],
+   [
+    508,
+    1,
+    [
+     "    v115 = BASE_H;"
+    ]
+   ],
+   [
+    533,
+    1,
+    [
+     "    v132 = BASE_H;"
+    ]
+   ],
+   [
+    558,
+    1,
+    [
+     "    v149 = BASE_H;"
+    ]
+   ],
+   [
+    583,
+    1,
+    [
+     "    v166 = BASE_H;"
+    ]
+   ]
+  ]
+ },
+ "bl.cpp": {
+  "sha256": "8160c08df679c48c5358b20e4c3452553d89b467836d398c7161727fb8517381",
+  "edits": [
+   [
+    0,
+    0,
+    [
+     "extern int BASE_H;"
+    ]
+   ],
+   [
+    210,
+    1,
+    [
+     "    v3 = BASE_H;"
+    ]
+   ],
+   [
+    366,
+    0,
+    [
+     "    if(p0==0&&p1==0&&p2==800&&p3==480)p2=BASE_H;"
+    ]
+   ],
+   [
+    1547,
+    0,
+    [
+     "    if(p0==0&&p1==0&&p2==800&&p3==480)p2=BASE_H;"
+    ]
+   ]
+  ]
+ },
+ "br.cpp": {
+  "sha256": "9ae850e09497d90921a69bcbe11de1500824099021c9e067bd6b9e25c6a9ec03",
+  "edits": [
+   [
+    0,
+    0,
+    [
+     "extern int BASE_H;"
+    ]
+   ],
+   [
+    2580,
+    1,
+    [
+     "    v2 = BASE_H;"
+    ]
+   ]
+  ]
+ },
+ "ci.cpp": {
+  "sha256": "6497280fcd30ad6d1d2891796b8d2af368951ca51b7a299fb73ae22b6b1bb73d",
+  "edits": [
+   [
+    0,
+    0,
+    [
+     "extern int BASE_H;"
+    ]
+   ],
+   [
+    3412,
+    1,
+    [
+     "    v153 = BASE_H;"
+    ]
+   ]
+  ]
+ },
+ "fj.cpp": {
+  "sha256": "72eba8f862a025f9f5841947fd248443866b703119d89da9db079325e9579c55",
+  "edits": [
+   [
+    0,
+    0,
+    [
+     "extern int BASE_H;"
+    ]
+   ],
+   [
+    104,
+    1,
+    [
+     "    v3 = BASE_H;"
+    ]
+   ]
+  ]
+ },
+ "j2me_glue.h": {
+  "sha256": "762536050368cd59c397ae582ea2f65f87264ba224abe615cff18e5229aae75c",
+  "edits": [
+   [
+    5862,
+    0,
+    [
+     "",
+     "#include \"expansion_extensions.h\""
+    ]
+   ]
+  ]
+ },
+ "be.cpp": {
+  "sha256": "8327f297436687507755c8e7a39a28b2cdb85db4623339b049fad6e781de0882",
+  "edits": [
+   [
+    1535,
+    1,
+    [
+     "    java_io_DataOutputStream__write____B_V((jref)(intptr_t)(v32), (jref)(intptr_t)(v33));"
+    ]
+   ],
+   [
+    1901,
+    0,
+    [
+     "    if(v39<=0 && v38>0){sjc_raise(\"java/io/EOFException\");goto sjc_unwind;}",
+     "    v39 = v35 + (v38 ? v39 : 0);"
+    ]
+   ]
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "z.cpp": {
+  "sha256": "03a5fd998ab9ab0fe43cb094ff653000e41f1181b0ac7cf243dd7d1379ee6463",
+  "edits": [
+   [
+    9542,
+    1,
+    [
+     "    {extern void sjc_commit();sjc_commit();}javax_microedition_lcdui_game_GameCanvas__flushGraphics____V((jref)(intptr_t)(v50));"
+    ]
+   ]
+  ]
+ },
+ "j2me_glue.h": {
+  "sha256": "55eee88911127c949cfeb927acf5e259382cb70555ab0118b1606665bce5467c",
+  "edits": [
+   [
+    2716,
+    0,
+    [
+     "",
+     "#include \"expansion_extensions.h\""
+    ]
+   ]
+  ]
+ }
+}

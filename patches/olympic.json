@@ -1,0 +1,537 @@
+{
+ "b.cpp": {
+  "sha256": "03ca371bf041a09ff2b18f5bc94eba5fdb780061e33d1d49539eccf80fb4bd3f",
+  "edits": [
+   [
+    3,
+    1,
+    [
+     "#include <algorithm>",
+     "extern void tileDraw(int,jref,jref,int,int,int);",
+     "extern void skyBand(int,int,int);",
+     "extern void wideFlight(jref,int,int,int,int,int,int,jref,int);",
+     "extern void futureSpots(int,int,jref);",
+     "extern void worldSprite(jref,int,int,int,int,int,int,jref);"
+    ]
+   ],
+   [
+    2168,
+    1,
+    [
+     "    tileDraw(2171,(jref)(intptr_t)(v1445), (jref)(intptr_t)(v1446), (jint)(v1455), (jint)(v1456), (jint)(v1457));"
+    ]
+   ],
+   [
+    2398,
+    1,
+    [
+     "    wideFlight((jref)(intptr_t)(v1538), (jint)(v1539), (jint)(v1540), (jint)(v1541), (jint)(v1542), (jint)(v1543), (jint)(v1544), (jref)(intptr_t)(v1545), (jint)(v1546));"
+    ]
+   ],
+   [
+    2536,
+    1,
+    [
+     "    wideFlight((jref)(intptr_t)(v1593), (jint)(v1594), (jint)(v1595), (jint)(v1596), (jint)(v1597), (jint)(v1598), (jint)(v1599), (jref)(intptr_t)(v1600), (jint)(v1601));"
+    ]
+   ],
+   [
+    2707,
+    1,
+    [
+     "    worldSprite((jref)(intptr_t)(v1389), (jint)(v1392), (jint)(v1407), (jint)(v1408), (jint)(v1409), (jint)(v1410), (jint)(v1411), (jref)(intptr_t)(v1412));"
+    ]
+   ],
+   [
+    2916,
+    1,
+    [
+     "    worldSprite((jref)(intptr_t)(v1277), (jint)(v1286), (jint)(v1303), (jint)(v1304), (jint)(v1305), (jint)(v1306), (jint)(v1307), (jref)(intptr_t)(v1308));"
+    ]
+   ],
+   [
+    3279,
+    1,
+    [
+     "    tileDraw(3282,(jref)(intptr_t)(v1155), (jref)(intptr_t)(v1156), (jint)(v1165), (jint)(v1170), (jint)(v1171));"
+    ]
+   ],
+   [
+    3397,
+    1,
+    [
+     "    tileDraw(3400,(jref)(intptr_t)(v1070), (jref)(intptr_t)(v1071), (jint)(v1074), (jint)(v1089), (jint)(v1090));"
+    ]
+   ],
+   [
+    3703,
+    1,
+    [
+     "    tileDraw(3706,(jref)(intptr_t)(v743), (jref)(intptr_t)(v744), (jint)(v745), (jint)(v746), (jint)(v747));"
+    ]
+   ],
+   [
+    3749,
+    1,
+    [
+     "    tileDraw(3752,(jref)(intptr_t)(v763), (jref)(intptr_t)(v764), (jint)(v765), (jint)(v766), (jint)(v767));"
+    ]
+   ],
+   [
+    3812,
+    1,
+    [
+     "    tileDraw(3815,(jref)(intptr_t)(v787), (jref)(intptr_t)(v788), (jint)(v797), (jint)(v802), (jint)(v803));"
+    ]
+   ],
+   [
+    4006,
+    1,
+    [
+     "    tileDraw(4009,(jref)(intptr_t)(v885), (jref)(intptr_t)(v886), (jint)(v893), (jint)(v894), (jint)(v895));"
+    ]
+   ],
+   [
+    4425,
+    1,
+    [
+     "    v19 = v17 + std::max(v18,5);"
+    ]
+   ],
+   [
+    4473,
+    1,
+    [
+     "    if (v43 < v44-164) goto bb_994; else goto bb_140;"
+    ]
+   ],
+   [
+    4478,
+    1,
+    [
+     "    v47 = 404;"
+    ]
+   ],
+   [
+    4947,
+    1,
+    [
+     "    tileDraw(4950,(jref)(intptr_t)(v341), (jref)(intptr_t)(v346), (jint)(v349), (jint)(v354), (jint)(v355));"
+    ]
+   ],
+   [
+    5088,
+    1,
+    [
+     "    tileDraw(5091,(jref)(intptr_t)(v257), (jref)(intptr_t)(v258), (jint)(v264), (jint)(v265), (jint)(v266));"
+    ]
+   ],
+   [
+    5201,
+    1,
+    [
+     "    v399 = v397 + std::max(v398,5);"
+    ]
+   ],
+   [
+    5246,
+    1,
+    [
+     "    if (v423 < v424-164) goto bb_1308; else goto bb_1101;"
+    ]
+   ],
+   [
+    5251,
+    1,
+    [
+     "    v427 = 404;"
+    ]
+   ],
+   [
+    5295,
+    1,
+    [
+     "    worldSprite((jref)(intptr_t)(v442), (jint)(v447), (jint)(v448), (jint)(v449), (jint)(v450), (jint)(v451), (jint)(v456), (jref)(intptr_t)(v457));"
+    ]
+   ],
+   [
+    5330,
+    1,
+    [
+     "    worldSprite((jref)(intptr_t)(v464), (jint)(v469), (jint)(v470), (jint)(v471), (jint)(v472), (jint)(v473), (jint)(v478), (jref)(intptr_t)(v479));"
+    ]
+   ],
+   [
+    5361,
+    1,
+    [
+     "    worldSprite((jref)(intptr_t)(v486), (jint)(v491), (jint)(v492), (jint)(v493), (jint)(v494), (jint)(v495), (jint)(v496), (jref)(intptr_t)(v497));"
+    ]
+   ],
+   [
+    5408,
+    1,
+    [
+     "    tileDraw(5411,(jref)(intptr_t)(v514), (jref)(intptr_t)(v515), (jint)(v518), (jint)(v519), (jint)(v520));"
+    ]
+   ],
+   [
+    9319,
+    1,
+    [
+     "    worldSprite((jref)(intptr_t)(v50), (jint)(v63), (jint)(v86), (jint)(v87), (jint)(v88), (jint)(v89), (jint)(v90), (jref)(intptr_t)(v91));"
+    ]
+   ],
+   [
+    11571,
+    1,
+    [
+     "    v27 = 428;"
+    ]
+   ],
+   [
+    11593,
+    1,
+    [
+     "    worldSprite((jref)(intptr_t)(v30), (jint)(v33), (jint)(v40), (jint)(v41), (jint)(v42), (jint)(v43), (jint)(v44), (jref)(intptr_t)(v45));"
+    ]
+   ],
+   [
+    11599,
+    1,
+    [
+     "    v7 = 428;"
+    ]
+   ],
+   [
+    11621,
+    1,
+    [
+     "    worldSprite((jref)(intptr_t)(v10), (jint)(v13), (jint)(v20), (jint)(v21), (jint)(v22), (jint)(v23), (jint)(v24), (jref)(intptr_t)(v25));"
+    ]
+   ],
+   [
+    20215,
+    1,
+    [
+     "    javax_microedition_lcdui_Graphics__fillRect___IIII_V((jref)(intptr_t)(v38), (jint)(v39), (jint)(v40), (jint)(v41), (jint)(v42)); skyBand(v40,v42,v37);"
+    ]
+   ],
+   [
+    20290,
+    1,
+    [
+     "    tileDraw(20293,(jref)(intptr_t)(v75), (jref)(intptr_t)(v76), (jint)(v81), (jint)(v84), (jint)(v85));"
+    ]
+   ],
+   [
+    20319,
+    1,
+    [
+     "    tileDraw(20322,(jref)(intptr_t)(v91), (jref)(intptr_t)(v92), (jint)(v97), (jint)(v100), (jint)(v101));"
+    ]
+   ],
+   [
+    20531,
+    1,
+    [
+     "    tileDraw(20534,(jref)(intptr_t)(v213), (jref)(intptr_t)(v216), (jint)(v219), (jint)(v230), (jint)(v231));"
+    ]
+   ],
+   [
+    20571,
+    1,
+    [
+     "    tileDraw(20574,(jref)(intptr_t)(v242), (jref)(intptr_t)(v245), (jint)(v248), (jint)(v255), (jint)(v256));"
+    ]
+   ],
+   [
+    20607,
+    1,
+    [
+     "    tileDraw(20610,(jref)(intptr_t)(v267), (jref)(intptr_t)(v270), (jint)(v273), (jint)(v276), (jint)(v277));"
+    ]
+   ],
+   [
+    20693,
+    1,
+    [
+     "    tileDraw(20696,(jref)(intptr_t)(v324), (jref)(intptr_t)(v325), (jint)(v326), (jint)(v327), (jint)(v328));"
+    ]
+   ],
+   [
+    20709,
+    1,
+    [
+     "    tileDraw(20712,(jref)(intptr_t)(v331), (jref)(intptr_t)(v332), (jint)(v335), (jint)(v338), (jint)(v339));"
+    ]
+   ],
+   [
+    20730,
+    1,
+    [
+     "    tileDraw(20733,(jref)(intptr_t)(v343), (jref)(intptr_t)(v344), (jint)(v345), (jint)(v348), (jint)(v349));"
+    ]
+   ],
+   [
+    20743,
+    1,
+    [
+     "    tileDraw(20746,(jref)(intptr_t)(v350), (jref)(intptr_t)(v351), (jint)(v356), (jint)(v359), (jint)(v360));"
+    ]
+   ],
+   [
+    20756,
+    1,
+    [
+     "    tileDraw(20759,(jref)(intptr_t)(v361), (jref)(intptr_t)(v362), (jint)(v367), (jint)(v370), (jint)(v371));"
+    ]
+   ],
+   [
+    20765,
+    1,
+    [
+     "    tileDraw(20768,(jref)(intptr_t)(v372), (jref)(intptr_t)(v373), (jint)(v374), (jint)(v377), (jint)(v378));"
+    ]
+   ],
+   [
+    20824,
+    1,
+    [
+     "    tileDraw(20827,(jref)(intptr_t)(v399), (jref)(intptr_t)(v400), (jint)(v401), (jint)(v404), (jint)(v405));"
+    ]
+   ],
+   [
+    20883,
+    1,
+    [
+     "    v446 = 404;"
+    ]
+   ],
+   [
+    20916,
+    1,
+    [
+     "    tileDraw(20919,(jref)(intptr_t)(v451), (jref)(intptr_t)(v452), (jint)(v459), (jint)(v466), (jint)(v467));"
+    ]
+   ],
+   [
+    21264,
+    1,
+    [
+     "    worldSprite((jref)(intptr_t)(v12), (jint)(v24), (jint)(v31), (jint)(v32), (jint)(v33), (jint)(v34), (jint)(v39), (jref)(intptr_t)(v40));"
+    ]
+   ],
+   [
+    21306,
+    1,
+    [
+     "    worldSprite((jref)(intptr_t)(v44), (jint)(v56), (jint)(v63), (jint)(v64), (jint)(v65), (jint)(v66), (jint)(v67), (jref)(intptr_t)(v68));",
+     "    futureSpots(v41,v63,v68);"
+    ]
+   ],
+   [
+    21437,
+    1,
+    [
+     "    v5 = 0;"
+    ]
+   ],
+   [
+    21461,
+    1,
+    [
+     "    v17 = 428;"
+    ]
+   ],
+   [
+    21694,
+    0,
+    [
+     "    extern void hurdleExtra(jref,int,int,int);",
+     "    hurdleExtra(p0,p1,p2,p3);"
+    ]
+   ],
+   [
+    21739,
+    1,
+    [
+     "    tileDraw(21744,(jref)(intptr_t)(v5), (jref)(intptr_t)(v8), (jint)(v19), (jint)(v32), (jint)(v33));"
+    ]
+   ],
+   [
+    21765,
+    1,
+    [
+     "    tileDraw(21770,(jref)(intptr_t)(v34), (jref)(intptr_t)(v37), (jint)(v44), (jint)(v53), (jint)(v54));"
+    ]
+   ],
+   [
+    21812,
+    1,
+    [
+     "    tileDraw(21817,(jref)(intptr_t)(v64), (jref)(intptr_t)(v67), (jint)(v72), (jint)(v77), (jint)(v78));"
+    ]
+   ],
+   [
+    21902,
+    1,
+    [
+     "    tileDraw(21907,(jref)(intptr_t)(v5), (jref)(intptr_t)(v6), (jint)(v14), (jint)(v17), (jint)(v18));"
+    ]
+   ],
+   [
+    21989,
+    1,
+    [
+     "    tileDraw(21994,(jref)(intptr_t)(v8), (jref)(intptr_t)(v9), (jint)(v10), (jint)(v13), (jint)(v14));"
+    ]
+   ],
+   [
+    22080,
+    0,
+    [
+     "    extern void noteGauge(int,int,int);",
+     "    noteGauge(p1,p2,p3);"
+    ]
+   ],
+   [
+    22100,
+    1,
+    [
+     "    tileDraw(22107,(jref)(intptr_t)(v7), (jref)(intptr_t)(v8), (jint)(v9), (jint)(v16), (jint)(v17));"
+    ]
+   ],
+   [
+    22122,
+    1,
+    [
+     "    tileDraw(22129,(jref)(intptr_t)(v25), (jref)(intptr_t)(v26), (jint)(v27), (jint)(v34), (jint)(v35));"
+    ]
+   ],
+   [
+    22291,
+    1,
+    [
+     "    tileDraw(22298,(jref)(intptr_t)(v0), (jref)(intptr_t)(v9), (jint)(v10), (jint)(v11), (jint)(v12));"
+    ]
+   ],
+   [
+    22382,
+    1,
+    [
+     "    tileDraw(22389,(jref)(intptr_t)(v12), (jref)(intptr_t)(v13), (jint)(v14), (jint)(v15), (jint)(v16));"
+    ]
+   ],
+   [
+    22820,
+    1,
+    [
+     "    tileDraw(22827,(jref)(intptr_t)(v101), (jref)(intptr_t)(v102), (jint)(v116), (jint)(v121), (jint)(v122));"
+    ]
+   ],
+   [
+    27535,
+    1,
+    [
+     "    worldSprite((jref)(intptr_t)(v17), (jint)(v20), (jint)(v25), (jint)(v26), (jint)(v27), (jint)(v28), (jint)(v29), (jref)(intptr_t)(v30));"
+    ]
+   ],
+   [
+    27553,
+    1,
+    [
+     "    tileDraw(27560,(jref)(intptr_t)(v33), (jref)(intptr_t)(v34), (jint)(v37), (jint)(v42), (jint)(v43));"
+    ]
+   ],
+   [
+    27569,
+    1,
+    [
+     "    tileDraw(27576,(jref)(intptr_t)(v44), (jref)(intptr_t)(v45), (jint)(v48), (jint)(v53), (jint)(v54));"
+    ]
+   ],
+   [
+    27710,
+    1,
+    [
+     "    tileDraw(27717,(jref)(intptr_t)(v27), (jref)(intptr_t)(v28), (jint)(v31), (jint)(v40), (jint)(v41));"
+    ]
+   ],
+   [
+    27909,
+    1,
+    [
+     "    v34 = 428;"
+    ]
+   ],
+   [
+    27932,
+    1,
+    [
+     "    v50 = -210;"
+    ]
+   ],
+   [
+    27967,
+    1,
+    [
+     "    worldSprite((jref)(intptr_t)(v61), (jint)(v62), (jint)(v63), (jint)(v64), (jint)(v65), (jint)(v66), (jint)(v67), (jref)(intptr_t)(v68));"
+    ]
+   ],
+   [
+    28435,
+    1,
+    [
+     "    tileDraw(28442,(jref)(intptr_t)(v29), (jref)(intptr_t)(v30), (jint)(v33), (jint)(v49), (jint)(v50));"
+    ]
+   ],
+   [
+    28952,
+    1,
+    [
+     "    tileDraw(28959,(jref)(intptr_t)(v17), (jref)(intptr_t)(v18), (jint)(v23), (jint)(v28), (jint)(v29));"
+    ]
+   ],
+   [
+    29608,
+    1,
+    [
+     "    tileDraw(29615,(jref)(intptr_t)(v29), (jref)(intptr_t)(v30), (jint)(v31), (jint)(v32), (jint)(v33));"
+    ]
+   ]
+  ]
+ },
+ "d.cpp": {
+  "sha256": "90528b0328b16af4b453633c4677d34742f7efaa7e01476e481063808e534814",
+  "edits": [
+   [
+    0,
+    0,
+    [
+     "extern void olympicKeys();"
+    ]
+   ],
+   [
+    14260,
+    0,
+    [
+     "    olympicKeys();"
+    ]
+   ]
+  ]
+ },
+ "j2me_glue.h": {
+  "sha256": "ceeb8dd84dbeece1147abc611afd357a8e20a255cb727c311cc5d5c1d014362c",
+  "edits": [
+   [
+    875,
+    0,
+    [
+     "",
+     "#include \"expansion_extensions.h\""
+    ]
+   ]
+  ]
+ }
+}

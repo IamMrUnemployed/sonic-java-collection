@@ -1,0 +1,98 @@
+{
+ "hopping2_screen.cpp": {
+  "sha256": "728608648df8caf402f78fd32750c85b41dd6b4c0400212b13dd6df18cbb3f3d",
+  "edits": [
+   [
+    0,
+    0,
+    [
+     "extern void hopTick();extern void hopAudio(void*,bool);"
+    ]
+   ],
+   [
+    320,
+    1,
+    [
+     "    hopAudio((jref)(intptr_t)(v24),false);"
+    ]
+   ],
+   [
+    351,
+    1,
+    [
+     "    hopAudio((jref)(intptr_t)(v40),true);"
+    ]
+   ],
+   [
+    366,
+    1,
+    [
+     "    hopAudio((jref)(intptr_t)(v47),false);"
+    ]
+   ],
+   [
+    4368,
+    0,
+    [
+     "    hopTick();"
+    ]
+   ],
+   [
+    7830,
+    1,
+    [
+     "    hopAudio((jref)(intptr_t)(v2451),false);"
+    ]
+   ],
+   [
+    7895,
+    1,
+    [
+     "    hopAudio((jref)(intptr_t)(v2481),true);"
+    ]
+   ],
+   [
+    7971,
+    1,
+    [
+     "    hopAudio((jref)(intptr_t)(v2512),false);"
+    ]
+   ],
+   [
+    8036,
+    1,
+    [
+     "    hopAudio((jref)(intptr_t)(v2542),true);"
+    ]
+   ],
+   [
+    8145,
+    0,
+    [
+     "    hopTick();"
+    ]
+   ]
+  ]
+ },
+ "j2me_glue.h": {
+  "sha256": "466869b57f83e4fa10ee273ef81532efcfcd4045b1fcbe4ebfdcede02bf2f698",
+  "edits": [
+   [
+    168,
+    0,
+    [
+     "#include \"expansion_extensions.h\"",
+     ""
+    ]
+   ],
+   [
+    172,
+    0,
+    [
+     "",
+     "#include \"doja.h\""
+    ]
+   ]
+  ]
+ }
+}
