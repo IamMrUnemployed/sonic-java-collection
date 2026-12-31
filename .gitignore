@@ -1,0 +1,7 @@
+build/
+*.exe
+*.zip
+*.jar
+*.sp
+compile.cs
+__pycache__/
