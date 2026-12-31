@@ -1,0 +1,21 @@
+{
+  "~Move: Touch Left/Right": "Move: LEFT/RIGHT",
+  "~Jump: Touch Above": "Jump: ACTION_KEY",
+  "~Crouch: Touch Below": "Crouch: DOWN_KEY",
+  "~Sonic Ball: Touch And Hold Below": "Sonic Ball: Hold DOWN_KEY",
+  "~Sonic Boost: Touch Twice Quickly": "Sonic Boost: SECONDARY_KEY",
+  "~Attack: Touch The Enemy": "Attack: ATTACK_KEY",
+  "~Touch Below While In The Air": "DOWN_KEY While In The Air",
+  "~Touch Enemy While Running": "ATTACK_KEY While Running",
+  "~You can also use D-Pad to play the game": "You can also use a controller to play the game",
+  "~Touch left or right to move Sonic.": "Use LEFT/RIGHT to move Sonic.",
+  "~Touch Above Sonic to Jump.": "Press ACTION_KEY to Jump.",
+  "~Touch Below Sonic to Crouch.": "Press DOWN_KEY to Crouch.",
+  "~Quickly touch the same position twice to use Sonic Boost.": "Press SECONDARY_KEY to use Sonic Boost.",
+  "~Touch Left or Right to move Werehog.": "Use LEFT/RIGHT to move Werehog.",
+  "~Touch Above Werehog to Jump.": "Press ACTION_KEY to Jump.",
+  "~Touch an Enemy to attack.": "Press ATTACK_KEY to attack.",
+  "~Touch below Werehog while in the air to use a heavy attack.": "Press DOWN_KEY while in the air to use a heavy attack.",
+  "~TOUCH SCREEN TO CONTINUE": "PRESS ACTION_KEY TO CONTINUE",
+  "~Touch screen to skip to next text": "Press ACTION_KEY to skip to next text"
+}
