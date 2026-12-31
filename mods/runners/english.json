@@ -1,0 +1,13 @@
+{
+  "~Tap the screen to continue": "Press ACTION_KEY to continue",
+  "~TAP THE SCREEN TO CONTINUE": "PRESS ACTION_KEY TO CONTINUE",
+  "~Tap and hold the screen to ascend": "Hold ACTION_KEY to ascend",
+  "~Tap the screen 3 times": "Press ACTION_KEY 3 times",
+  "~Tap the screen twice": "Press ACTION_KEY twice",
+  "~Stop holding on the screen": "Release ACTION_KEY",
+  "~Tap the screen to Jump, then tap again": "Press ACTION_KEY to Jump, then press again",
+  "~Tap the screen to jump, then tap again": "Press ACTION_KEY to jump, then press again",
+  "~Tap the screen to Jump": "Press ACTION_KEY to Jump",
+  "~Tap and hold the screen": "Hold ACTION_KEY",
+  "~Tap the booster icon": "Click the booster icon"
+}
